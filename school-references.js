@@ -20,7 +20,7 @@
   const dialog = document.createElement('dialog');
   dialog.className = 'reference-library';
   dialog.setAttribute('aria-labelledby','reference-library-title');
-  dialog.innerHTML = '<button type="button" aria-label="ปิด">×</button><h2 id="reference-library-title">แหล่งข้อมูลและแนวทางการเรียบเรียง</h2><p>Bird School เรียบเรียงเพื่อการเรียนรู้จากแหล่งข้อมูลสัตวแพทย์และองค์กรด้านสวัสดิภาพนก เลือกอ่านแหล่งที่มาของคำแนะนำแต่ละเรื่องได้ในบทเรียนนั้น</p><p>วันที่ตรวจแหล่งข้อมูลและข้อจำกัดระบุในบทเรียนตามที่มีบันทึกไว้ บทเรียบเรียงยังรอตรวจโดยสัตวแพทย์ การมีแหล่งอ้างอิงไม่ได้หมายถึงการรับรองเนื้อหาโดยองค์กรนั้น</p><ul></ul>';
+  dialog.innerHTML = '<button type="button" aria-label="ปิด">×</button><h2 id="reference-library-title">แหล่งข้อมูลและแนวทางการเรียบเรียง</h2><p>บทเรียนใน Bird School เรียบเรียงเพื่อการเรียนรู้ โดยอ้างอิงข้อมูลจากสัตวแพทย์และองค์กรด้านสวัสดิภาพนก เลือกอ่านแหล่งที่มาของคำแนะนำแต่ละเรื่องได้ในบทเรียนนั้น</p><p>วันที่ตรวจแหล่งข้อมูลและข้อจำกัดระบุไว้ในบทเรียนตามบันทึกที่มี บทเรียบเรียงยังรอตรวจโดยสัตวแพทย์ การมีแหล่งอ้างอิงไม่ได้หมายความว่าองค์กรนั้นรับรองเนื้อหา</p><ul></ul>';
   const list = dialog.querySelector('ul');
   [...sources].sort((a,b)=>a[1].localeCompare(b[1])).forEach(([url,name]) => {
     const item = document.createElement('li'); const link = document.createElement('a');
@@ -39,7 +39,7 @@
     const view = document.querySelector('#route-view');
     if (!location.hash.startsWith('#/learn') || view.querySelector('.reference-method')) return;
     const block = document.createElement('details'); block.className = 'reference-method';
-    block.innerHTML = '<summary>แหล่งข้อมูลและแนวทางการเรียบเรียง</summary><p>แหล่งอ้างอิงเฉพาะเรื่องอยู่ใกล้คำตอบหรือท้ายบท เพื่อให้อ่านตรวจสอบบริบทได้โดยตรง สถานะการตรวจและวันที่อ้างอิงคงตามบันทึกของแต่ละบท</p><a href="#bird-school-sources">ดูแหล่งข้อมูล Bird School ทั้งหมด</a>';
+    block.innerHTML = '<summary>แหล่งข้อมูลและแนวทางการเรียบเรียง</summary><p>แหล่งอ้างอิงเฉพาะเรื่องอยู่ใกล้คำตอบหรือท้ายบท เพื่อให้อ่านและตรวจสอบบริบทได้โดยตรง สถานะการตรวจและวันที่อ้างอิงเป็นไปตามบันทึกของแต่ละบท</p><a href="#bird-school-sources">ดูแหล่งข้อมูล Bird School ทั้งหมด</a>';
     block.querySelector('a').addEventListener('click',open); view.append(block);
   }
   window.addEventListener('hashchange',mount); mount();

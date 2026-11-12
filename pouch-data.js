@@ -120,7 +120,7 @@ window.BirbestPouchProducts = [
   },
   {
     "slug": "budgie-blue-pouch",
-    "title": "Budgie Blue Pouch",
+    "title": "Blue Budgie Pouch",
     "keywords": "หงส์หยก สีฟ้า",
     "kind": "pouch",
     "group": "กระเป๋าโครเชต์",
@@ -179,7 +179,7 @@ window.BirbestPouchProducts = [
   },
   {
     "slug": "budgie-purple-pouch",
-    "title": "Budgie Purple Pouch",
+    "title": "Purple Budgie Pouch",
     "keywords": "หงส์หยก สีม่วง",
     "kind": "pouch",
     "group": "กระเป๋าโครเชต์",
@@ -533,7 +533,7 @@ window.BirbestPouchProducts = [
   },
   {
     "slug": "greencheek-pouch",
-    "title": "Green-cheek Pouch",
+    "title": "Green-cheeked Conure Pouch",
     "keywords": "กรีนชีค",
     "kind": "pouch",
     "group": "กระเป๋าโครเชต์",
@@ -651,7 +651,7 @@ window.BirbestPouchProducts = [
   },
   {
     "slug": "blue-gold-macaw-pouch",
-    "title": "Blue Gold Macaw Pouch",
+    "title": "Blue-and-gold Macaw Pouch",
     "keywords": "มาคอว์ บลูโกลด์",
     "kind": "pouch",
     "group": "กระเป๋าโครเชต์",
@@ -829,7 +829,7 @@ window.BirbestPouchProducts = [
   {
     "slug": "sun-conure-pouch",
     "title": "Sun Conure Pouch",
-    "keywords": "ซันคอนัวร์",
+    "keywords": "ซันคอนัว",
     "kind": "pouch",
     "group": "กระเป๋าโครเชต์",
     "price": 149,

@@ -24,7 +24,7 @@
 
 const friends = {
   millet: {name:'อุด้ง',species:'COCKATIEL / ค็อกคาเทล',image:'mascot-udon.webp',story:'นักสำรวจช่างคิด เห็นมิลเลตทีไรตาวาวทุกที',action:'ทักอุด้ง',reply:'จิ๊บ จิ๊บ ♪',motion:'bounce'},
-  sunny: {name:'แร้บเตอร์',species:'SUN CONURE / ซันคอนัว',image:'mascot-raptor.webp',story:'ซันคอนัวเสียงดัง ชอบเต้นและฟังเพลง',action:'ทักแร้บเตอร์',reply:'แร้บเตอร์ค้าบ',motion:'sing'}
+  sunny: {name:'แรปเตอร์',species:'SUN CONURE / ซันคอนัว',image:'mascot-raptor.webp',story:'ซันคอนัวเสียงดัง ชอบเต้นและฟังเพลง',action:'ทักแรปเตอร์',reply:'แรปเตอร์ค้าบ',motion:'sing'}
 };
 const dialog = document.querySelector('#friend-dialog');
 let currentFriend;
@@ -33,7 +33,6 @@ document.querySelectorAll('[data-friend]').forEach(button => button.addEventList
   window.location.hash = '/characters/' + button.dataset.friend;
 }));
 document.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
-dialog.addEventListener('click', event => {if(event.target === dialog){const bounds=dialog.getBoundingClientRect();if(event.clientX<bounds.left||event.clientX>bounds.right||event.clientY<bounds.top||event.clientY>bounds.bottom)dialog.close();}});
 document.querySelector('#friend-action').addEventListener('click', () => {
   const portrait=document.querySelector('.dialog-portrait');
   portrait.className='dialog-portrait';
@@ -64,7 +63,7 @@ function updateQuizHost(message, celebrate=false){
 }
 function renderQuestion(){
   answered=false;
-  updateQuizHost(questionIndex===0?'แร้บเตอร์ค้าบ! มาเล่นด้วยกัน':'มาลองอีกเรื่องด้วยกันค้าบ');
+  updateQuizHost(questionIndex===0?'แรปเตอร์ค้าบ! มาเล่นด้วยกัน':'มาลองอีกเรื่องด้วยกันค้าบ');
   const q=questions[questionIndex];
   document.querySelector('#quiz-count').textContent=`0${questionIndex+1} / 03`;
   const content=document.querySelector('#quiz-content');
@@ -112,9 +111,9 @@ next.addEventListener('click',()=>{
   if(quizComplete){quizComplete=false;questionIndex=0;renderQuestion();}
   else if(questionIndex===questions.length-1){
     quizComplete=true;
-    updateQuizHost('แร้บเตอร์ค้าบ! ขอบคุณที่มาเล่นด้วยกัน',true);
+    updateQuizHost('แรปเตอร์ค้าบ! ขอบคุณที่มาเล่นด้วยกัน',true);
     document.querySelector('#quiz-count').textContent='ครบ 3 เรื่องแล้ว';
-    document.querySelector('#quiz-content').innerHTML='<h3>ขอบคุณที่มาเล่นกับแร้บเตอร์!</h3><p>วันนี้ได้รู้จักนิสัยของน้อง การค้นหาอาหาร และการสังเกตสิ่งที่น้องสนใจแล้ว</p><a class="route-link" href="#/learn/cockatiel">เรียนรู้ต่อใน Bird School →</a>';
+    document.querySelector('#quiz-content').innerHTML='<h3>ขอบคุณที่มาเล่นกับแรปเตอร์!</h3><p>วันนี้ได้รู้จักนิสัยของน้อง การค้นหาอาหาร และการสังเกตสิ่งที่น้องสนใจแล้ว</p><a class="route-link" href="#/learn/cockatiel">เรียนรู้ต่อใน Bird School →</a>';
     document.querySelector('.quiz-result').textContent='';
     next.textContent='เล่นอีกครั้ง ↻';
   }else{questionIndex++;renderQuestion();}

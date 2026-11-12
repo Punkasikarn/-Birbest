@@ -1,5 +1,6 @@
 /* The scene holds during native scrolling; the original city art is unchanged. */
 .city-cloud-edge{display:none}
+.opening-cloud[class*="fill-"]{display:none}
 /* Sticky travel belongs inside the containing content box, not bottom padding. */
 #home-view .cloud-journey{position:relative;height:calc(var(--scene-height,100svh) + 70svh);padding-bottom:0}
 /* The next chapter enters over the last 40% of the cloud-opening journey.
@@ -47,6 +48,11 @@
 .site-header[data-cloud-nav='hidden']{transform:translateY(-105%);opacity:0;visibility:hidden;pointer-events:none}
 .site-header[data-cloud-nav='visible']{transform:translateY(0);opacity:1;visibility:visible}
 @media(max-width:600px){
+  #home-view .cloud-journey .opening-cloud[class*="fill-"] {display:block;width:220%;height:auto;aspect-ratio:1600/533;object-fit:contain;bottom:auto}
+  #home-view .cloud-journey .opening-cloud.fill-upper-left {top:0;left:-70%;transform:translateX(calc(-1 * var(--reveal-shift,0%)))}
+  #home-view .cloud-journey .opening-cloud.fill-upper-right {top:0;right:-70%;transform:translateX(var(--reveal-shift,0%)) scaleX(-1)}
+  #home-view .cloud-journey .opening-cloud.fill-lower-left {top:auto;bottom:12%;left:-70%;transform:translateX(calc(-1 * var(--reveal-shift,0%)))}
+  #home-view .cloud-journey .opening-cloud.fill-lower-right {top:auto;bottom:12%;right:-70%;transform:translateX(var(--reveal-shift,0%)) scaleX(-1)}
   #home-view .cloud-journey .hero .hero-copy{top:48%}
   #home-view .cloud-journey .hero h1 .rainbow-logo{width:min(320px,100%)}
   #home-view .cloud-journey .city-cloud-edge{display:block;position:absolute;left:0;bottom:-2px;width:100%;height:58px;max-width:none;z-index:6;pointer-events:none;object-fit:fill}

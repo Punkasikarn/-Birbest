@@ -8,7 +8,7 @@
   journey.className = 'cloud-journey';
   hero.before(journey);
   journey.append(hero);
-  ['upper-left', 'upper-right'].forEach(side => {
+  ['upper-left', 'upper-right', 'fill-upper-left', 'fill-upper-right', 'fill-lower-left', 'fill-lower-right'].forEach(side => {
     const cloud = document.createElement('img');
     cloud.className = 'opening-cloud ' + side;
     cloud.src = 'assets/hero-cloud.webp';
@@ -19,7 +19,7 @@
   const skip = document.createElement('button');
   skip.type = 'button';
   skip.className = 'cloud-enter';
-  skip.textContent = 'เข้าเมือง ↓';
+  skip.textContent = 'เลื่อนลง เพื่อเข้าเมือง ↓';
   hero.append(skip);
   // Keep the phone seam in the city's own clipped layer, not above a sibling.
   const edge = document.createElement('img');
@@ -43,6 +43,7 @@
     const travel = journey.offsetHeight - height;
     const paused = home.dataset.motion === 'paused';
     const p = paused || focused ? 1 : progress(journey.getBoundingClientRect().top, travel);
+    hero.dataset.speechReady = String(paused || p > 0);
     // Smoothstep preserves exact fully covered / fully open endpoints.
     const eased = p * p * (3 - 2 * p);
     hero.style.setProperty('--reveal-shift', (eased * 85) + '%');

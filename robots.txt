@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://birbest.vercel.app/sitemap.xml

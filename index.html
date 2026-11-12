@@ -5,6 +5,18 @@
   <meta name="theme-color" content="#eff8f1">
   <meta name="description" content="เดินเล่นในโลกเล็ก ๆ ของ Birbest พบเพื่อนนก ชวนกันสงสัย และสนุกกับเรื่องราวการดูแลนก">
   <title>Birbest — โลกเล็ก ๆ ที่มีความสุขตัวเบ้อเริ่ม</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="canonical" href="https://birbest.vercel.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Birbest">
+  <meta property="og:title" content="Birbest — โลกของคนรักนก">
+  <meta property="og:description" content="เรียนรู้เรื่องนก พบเพื่อนตัวเล็ก และแวะชมของจากโลก Birbest">
+  <meta property="og:url" content="https://birbest.vercel.app/">
+  <meta property="og:image" content="https://birbest.vercel.app/assets/social-preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="อุด้งและแรปเตอร์บนม้านั่งในเมือง Birbest">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
   <script src="home-mascots.js" defer></script>
@@ -24,6 +36,7 @@
   <script src="school-scene.js" defer></script>
   <script src="learn-menu.js" defer></script>
   <script src="home-chapters.js" defer></script>
+  <script src="real-friends.js" defer></script>
   <script src="marketplace-links.js" defer></script>
   <script src="home-products.js" defer></script>
   <script src="home-motion.js" defer></script>
@@ -44,13 +57,18 @@
   <link rel="stylesheet" href="crochet-catalog.css">
   <link rel="stylesheet" href="language.css">
   <link rel="stylesheet" href="footer-social.css">
+  <script src="mobile-primary-nav.js" defer></script>
   <script src="language-commerce.js" defer></script>
   <script src="language-stories.js" defer></script>
   <script src="language.js" defer></script>
   <script src="school-references.js" defer></script>
+  <link rel="stylesheet" href="product-preview.css">
+  <link rel="stylesheet" href="real-friends.css">
+  <link rel="stylesheet" href="story-comics.css">
+  <link rel="stylesheet" href="characters.css">
 </head>
 <body>
-<a class="skip" href="#friends">ข้ามไปเนื้อหา</a>
+<a class="skip" href="#friends">ข้ามไปยังเนื้อหา</a>
 <header class="site-header">
   <a class="brand" href="#home" aria-label="Birbest หน้าแรก"><span class="rainbow-logo"><img src="assets/birbest-rainbow-original.webp" alt="Birbest — Chirp Up Your Life!"></span></a>
   <nav aria-label="เมนูหลัก">
@@ -67,29 +85,30 @@
         <div class="learn-species-identify"><p class="learn-species-heading">ยังไม่แน่ใจสายพันธุ์? คู่มือดูสายพันธุ์กำลังเตรียมอยู่เช่นกัน</p></div>
       </div>
     </div>
-    <a href="#/stories">เรื่องเล่า</a><a href="#/shop">ร้านค้า</a><a href="#/about">รู้จัก Birbest</a><a href="#/search" aria-label="ค้นหาในเว็บไซต์">ค้นหา</a>
+    <a href="#/stories">เรื่องเล่า</a><a href="#/shop">ร้านค้า</a><a href="#home" data-bird-match>คุณเป็นนกชนิดไหน?</a><a href="#/about">รู้จัก Birbest</a><a href="#/search" aria-label="ค้นหาในเว็บไซต์">ค้นหา</a>
   </nav>
   <a class="header-cta" href="#friends">เข้าไปทักเพื่อน <span aria-hidden="true">↗</span></a>
-  <button class="menu-toggle" aria-expanded="false" aria-label="เปิดเมนู"><span></span><span></span></button>
+  <button class="menu-toggle" aria-expanded="false" aria-label="เปิดเมนู"><span></span><span></span><em>เมนู</em></button>
 </header>
+<nav class="mobile-primary-nav" aria-label="เมนูหลักบนมือถือ"><button type="button" data-mobile-learn aria-expanded="false" aria-controls="mobile-learn-panel">เรียนรู้ ▾</button><button type="button" data-bird-match aria-haspopup="dialog">เล่นควิซ</button><a href="#/stories" data-mobile-section="stories">เรื่องเล่า</a><a href="#/shop" data-mobile-section="shop">ร้านค้า</a><div id="mobile-learn-panel" hidden></div></nav>
 <main id="home-view" tabindex="-1">
   <section class="hero" id="home" aria-labelledby="hero-title">
     <div class="hero-copy"><p class="eyebrow">WELCOME TO OUR LITTLE WORLD</p><h1 id="hero-title"><span class="rainbow-logo"><img src="assets/birbest-rainbow-original.webp" alt="Birbest — Chirp Up Your Life!"></span></h1><p class="hero-tagline">โลกของคนรักนก</p></div>
     <a class="scene-spot spot-millet" data-mascot="millet" href="#/learn/cockatiel" aria-label="อุด้ง · เรียนรู้การดูแลค็อกคาเทล"><span>เรียนรู้การดูแลค็อกคาเทล</span></a>
-    <a class="scene-spot spot-sunny" data-mascot="sunny" href="#wonder" aria-label="แร้บเตอร์ · เล่นตอบคำถาม"><span>เล่นตอบคำถาม</span></a>
+    <a class="scene-spot spot-sunny" data-mascot="sunny" href="#wonder" aria-label="แรปเตอร์ · เล่นตอบคำถาม"><span>เล่นตอบคำถาม</span></a>
     <span class="scene-caption">A LITTLE WORLD. A LOT OF HAPPINESS.</span>
   </section>
   <div class="welcome-ribbon"><span>ยินดีต้อนรับคนรักนก</span><i aria-hidden="true">✦</i><span>ความรู้ก็สนุกได้</span><i aria-hidden="true">✦</i><span>ความสุขอยู่ในเรื่องเล็ก ๆ</span><i aria-hidden="true">✦</i><span>CHIRP UP YOUR LIFE!</span></div>
   <section class="friends section" id="friends">
-    <div class="section-heading"><p class="eyebrow">MEET YOUR LITTLE FRIENDS</p><h2>ตัวเล็ก แต่คาแรคเตอร์ใหญ่</h2><p>อุด้งกับแร้บเตอร์ สองเพื่อนตัวเล็กที่ทำให้ทุกวันยิ้มได้</p></div>
+    <div class="section-heading"><p class="eyebrow">MEET YOUR LITTLE FRIENDS</p><h2>ตัวเล็ก แต่คาแรกเตอร์ใหญ่</h2><p>อุด้งกับแรปเตอร์ สองเพื่อนตัวเล็กที่ทำให้ทุกวันยิ้มได้</p></div>
     <div class="friend-grid">
       <article class="friend yellow"><div class="friend-top"><span class="number">01 / THE SNACK LOVER</span><span class="tiny-tag">ค็อกคาเทล</span></div><button class="portrait-button" data-friend="millet" aria-label="รู้จักอุด้ง"><img src="assets/mascot-udon.webp" width="1254" height="1254" alt="ค็อกคาเทลยิ้มแก้มส้ม" loading="lazy"><span class="portrait-note">มิลเลตอยู่ไหน เราอยู่นั่น</span></button><div class="friend-copy"><h3>อุด้ง</h3><p>นักสำรวจช่างคิด เห็นมิลเลตทีไรตาวาวทุกที</p><button class="text-link" data-friend="millet">มารู้จักกัน <span aria-hidden="true">↗</span></button></div></article>
-      <article class="friend pink"><div class="friend-top"><span class="number">02 / THE BIG VOICE</span><span class="tiny-tag">ซันคอนัว</span></div><button class="portrait-button" data-friend="sunny" aria-label="รู้จักแร้บเตอร์"><img src="assets/mascot-raptor.webp" width="1254" height="1254" alt="ซันคอนัวสีส้มเหลืองยิ้มร่า" loading="lazy"><span class="portrait-note">ตัวแค่นี้ เสียงเท่าบ้าน!</span></button><div class="friend-copy"><h3>แร้บเตอร์</h3><p>ชอบเต้น ฟังเพลง และพูดว่าแร้บเตอร์ค้าบ</p><button class="text-link" data-friend="sunny">มารู้จักกัน <span aria-hidden="true">↗</span></button></div></article>
+      <article class="friend pink"><div class="friend-top"><span class="number">02 / THE BIG VOICE</span><span class="tiny-tag">ซันคอนัว</span></div><button class="portrait-button" data-friend="sunny" aria-label="รู้จักแรปเตอร์"><img src="assets/mascot-raptor.webp" width="1254" height="1254" alt="ซันคอนัวสีส้มเหลืองยิ้มร่า" loading="lazy"><span class="portrait-note">ตัวแค่นี้ เสียงเท่าบ้าน!</span></button><div class="friend-copy"><h3>แรปเตอร์</h3><p>ชอบเต้น ฟังเพลง และพูดว่าแรปเตอร์ค้าบ</p><button class="text-link" data-friend="sunny">มารู้จักกัน <span aria-hidden="true">↗</span></button></div></article>
     </div>
-    <p class="footnote">เพื่อน ๆ เป็นคาแรคเตอร์ในโลก Birbest นกแต่ละตัวในชีวิตจริงมีนิสัยของตัวเองนะ</p>
+    <p class="footnote">เพื่อน ๆ เป็นคาแรกเตอร์ในโลก Birbest นกแต่ละตัวในชีวิตจริงมีนิสัยของตัวเองนะ</p>
   </section>
   <section class="wonder section" id="wonder">
-    <div class="wonder-intro"><p class="eyebrow">LITTLE QUESTIONS, HAPPY DISCOVERIES</p><h2>เล่นคำถาม<br>กับแร้บเตอร์</h2><p>คำถามเล็ก ๆ 3 เรื่อง<br>มารู้จักเพื่อนตัวเล็กไปด้วยกัน</p><div class="quiz-host" aria-hidden="true"><div class="art-placeholder quiz-host-art" data-art-needed="home-quiz-raptor"><div><p class="label">ภาพประกอบกำลังเตรียม</p><p>แร้บเตอร์ชวนเล่นคำถาม</p></div></div><p class="quiz-host-speech">แร้บเตอร์ค้าบ! มาเล่นด้วยกัน</p></div></div>
+    <div class="wonder-intro"><p class="eyebrow">LITTLE QUESTIONS, HAPPY DISCOVERIES</p><h2>เล่นคำถาม<br>กับแรปเตอร์</h2><p>คำถามเล็ก ๆ 3 เรื่อง<br>มารู้จักเพื่อนตัวเล็กไปด้วยกัน</p><div class="quiz-host" aria-hidden="true"><div class="art-placeholder quiz-host-art" data-art-needed="home-quiz-raptor"><div><p class="label">ภาพประกอบกำลังเตรียม</p><p>แรปเตอร์ชวนเล่นคำถาม</p></div></div><p class="quiz-host-speech">แรปเตอร์ค้าบ! มาเล่นด้วยกัน</p></div></div>
     <div class="quiz"><div class="quiz-meta"><span>ห้องเรียนของอุด้ง</span><span id="quiz-count">01 / 03</span></div><div id="quiz-content"></div><div class="quiz-result" aria-live="polite"></div><button class="pill quiz-next" hidden>เรื่องต่อไป <span aria-hidden="true">→</span></button></div>
   </section>
   <section class="postcards section" id="postcards">
@@ -104,5 +123,12 @@
 </main>
 <footer><a class="brand" href="#home" aria-label="Birbest หน้าแรก"><span class="rainbow-logo"><img src="assets/birbest-rainbow-original.webp" alt="Birbest — Chirp Up Your Life!"></span></a><p>โลกเล็ก ๆ ของคนรักนก</p><span>© 2026 Birbest</span></footer>
 <dialog id="friend-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="ปิด">×</button><div class="dialog-portrait"><img id="dialog-image" src="assets/mascot-udon.webp" alt=""></div><p class="eyebrow" id="dialog-species"></p><h2 id="dialog-title"></h2><p id="dialog-story"></p><button class="pill coral" id="friend-action"></button><p id="friend-response" role="status"></p></dialog>
+<dialog id="bird-match" aria-labelledby="match-title"><form method="dialog"><button aria-label="ปิดเกม">×</button></form><div id="match-step"></div></dialog>
+<script src="bird-match-scoring.js" defer></script>
+<script src="bird-match.js" defer></script>
+<script src="banner-carousel.js" defer></script>
+<script src="hero-speech.js" defer></script>
+<script src="dialog-dismiss.js" defer></script>
+<script src="story-comics.js" defer></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
   // Exact editorial translations preserve the existing DOM and its live controls.
   const copy = {
     'เรียนรู้':'Bird School', 'เรื่องเล่า':'Stories', 'ร้านค้า':'Shop', 'รู้จัก Birbest':'About Birbest',
-    'ค้นหา':'Search', 'หน้าแรก':'Home', 'ข้ามไปเนื้อหา':'Skip to content', 'เข้าไปทักเพื่อน':'Meet our friends',
+    'ค้นหา':'Search', 'หน้าแรก':'Home', 'ข้ามไปยังเนื้อหา':'Skip to content', 'เข้าไปทักเพื่อน':'Meet our friends',
     'เมนูหลัก':'Main navigation', 'เปิดเมนู':'Open menu', 'ปิดเมนู':'Close menu', 'Birbest หน้าแรก':'Birbest home',
     'ค้นหาในเว็บไซต์':'Search this website', 'เพื่อนของเรา':'Our friends', 'ติดต่อและติดตาม':'Contact & follow',
     'ข้อมูลและความเป็นส่วนตัว':'Privacy', 'โลกของคนรักนก':'A world for bird lovers',
@@ -11,8 +11,8 @@
     'มีอะไรอยู่ใน Birbest?':'Explore Birbest', 'เรียนรู้ · หัวเราะ · ใช้ชีวิตกับนกได้ง่ายขึ้น':'Learn, smile, and enjoy life with birds.',
     'เข้า Bird School':'Explore Bird School', 'ดูเรื่องเล่าทั้งหมด':'All stories', 'ดูสินค้าทั้งหมด':'All products',
     'ดูสินค้าทั้งหมด →':'All products →', 'สิ่งเล็ก ๆ สำหรับคนรักนก':'Little things for bird lovers',
-    'แวะดูของจากร้าน Birbest':'Discover the Birbest shop', 'ตัวเล็ก แต่คาแรคเตอร์ใหญ่':'Little birds. Big personalities.',
-    'มารู้จักอุด้ง →':'Meet Udon →', 'มารู้จักแร้บเตอร์ →':'Meet Raptor →',
+    'แวะดูของจากร้าน Birbest':'Discover the Birbest shop', 'ตัวเล็ก แต่คาแรกเตอร์ใหญ่':'Little birds. Big personalities.',
+    'มารู้จักอุด้ง →':'Meet Udon →', 'มารู้จักแรปเตอร์ →':'Meet Raptor →',
     'ชีวิตกับนก เริ่มจากการเข้าใจกัน':'Life with birds starts with understanding',
     'ตั้งแต่วันแรกที่กลับบ้าน ไปจนถึงเรื่องเล็ก ๆ ที่เจอกันทุกวัน':'From the first day home to everyday discoveries.',
     'ของเล็ก ๆ สำหรับวันดี ๆ':'Little things for brighter days',
@@ -22,10 +22,10 @@
     'สินค้าทั้งหมด':'All products', 'นกชนิดอื่น ๆ':'Other birds', 'ยังไม่พบสินค้าที่ตรงกัน':'No matching products.',
     'สำหรับค็อกคาเทล · 1 / 7 / 30 ซอง':'For cockatiels · 1 / 7 / 30 sachets',
     'พวงกุญแจโครเชต์':'Crochet keychain', 'พวงกุญแจโครเชต์ Birbest':'Birbest crochet keychain',
-    'กระเป๋าโครเชต์ลายนก':'Bird crochet pouch', 'พวงกุญแจภาพนก':'Bird photo keychain',
+    'กระเป๋าโครเชต์ลายนก':'Bird-themed crochet pouch', 'พวงกุญแจภาพนก':'Bird photo keychain',
     'สติกเกอร์แพ็กคู่':'Sticker pair', 'หมวกนก':'Bird hat',
     'เมล็ดผสมแบ่งซองสำหรับค็อกคาเทล':'Portioned mixed seeds for cockatiels',
-    'พวงกุญแจค็อกคาเทล':'Cockatiel keychain', 'พวงกุญแจซันคอนัวร์':'Sun Conure keychain',
+    'พวงกุญแจค็อกคาเทล':'Cockatiel keychain', 'พวงกุญแจซันคอนัว':'Sun Conure keychain',
     'ดูราคาและสั่งซื้อบน Shopee ↗':'Shop on Shopee ↗', 'ดูราคาและสั่งซื้อบน Etsy ↗':'Shop on Etsy ↗',
     'ดูราคาที่ร้าน Shopee ↗':'Visit our Shopee shop ↗', 'สอบถามสินค้า':'Ask about this product',
     'ราคา ค่าจัดส่ง และโปรโมชันเป็นไปตามแต่ละช่องทาง':'Prices, shipping and offers vary by marketplace.',
@@ -35,7 +35,7 @@
     'Mixed Seed สำหรับค็อกคาเทลโตเต็มวัย':'Mixed Seed for adult cockatiels',
     'เมล็ดผสมแบ่งซองสำหรับค็อกคาเทลโตเต็มวัย ซองละ 12 กรัม หยิบใช้สะดวก ลดขั้นตอนการตวง และช่วยเตรียมอาหารให้คนที่มาดูแลน้องแทนได้ง่ายขึ้น':'Mixed seeds in individual 12 g sachets for adult cockatiels. Easy to portion and convenient when someone else is helping with daily care.',
     '12 กรัมคือน้ำหนักบรรจุ ไม่ใช่ปริมาณอาหารครบวันสำหรับนกทุกตัว สูตรเมล็ดผสมนี้ไม่ใช่อาหารครบถ้วน และไม่รับประกันการแก้ปัญหาเลือกกิน':'12 g is the pack weight, not a full-day feeding recommendation for every bird. This seed mix is not a complete diet and does not guarantee a solution to selective eating.',
-    'เปิดซอง · เทลงชาม · สังเกตการกิน':'Open · Pour · Observe eating',
+    'เปิดซอง · เทลงชาม · สังเกตการกิน':'Open · Pour · Watch your bird eat',
     'เก็บในที่แห้งและเย็น พ้นแดดและความชื้น ตรวจวันผลิตและวันหมดอายุบนบรรจุภัณฑ์':'Store in a cool, dry place away from sunlight and moisture. Check the production and expiry dates on the pack.',
     'พวงกุญแจจากคอลเลกชัน Birbest Little Goods':'A keychain from the Birbest Little Goods collection.',
     'การดูแลนกสนุกกว่าที่คิด':'Discover the joy of caring for birds',
@@ -44,8 +44,17 @@
     'โลกที่เชื่อมโยงคนรักนก':'Connecting a world of bird lovers',
     'แหล่งข้อมูลอ่านต่อ':'Sources & further reading', 'แหล่งข้อมูลและแนวทางการเรียบเรียง':'Sources & editorial approach',
     'ดูแหล่งข้อมูล Bird School ทั้งหมด':'Browse Bird School sources',
-    'เลือกสายพันธุ์ของน้อง':'Choose your bird species', 'ค็อกคาเทล':'Cockatiel', 'ซันคอนัว':'Sun Conure',
-    'อ่านบทเรียน':'Read lessons', 'บทเรียนฉบับร่าง':'Draft lessons', 'กำลังเตรียมเนื้อหา':'Coming later'
+    'เลือกสายพันธุ์ของน้อง':"Choose your bird's species", 'ค็อกคาเทล':'Cockatiel', 'ซันคอนัว':'Sun Conure',
+    'อ่านบทเรียน':'Read lessons', 'บทเรียนฉบับร่าง':'Draft lessons', 'กำลังเตรียมเนื้อหา':'Coming soon',
+    'เมนู':'Menu', 'เมนูหลักบนมือถือ':'Mobile navigation', 'เล่นควิซ':'Take the quiz',
+    'เรียนรู้ ▾':'Bird School ▾', 'ดู Bird School ทั้งหมด →':'Explore all of Bird School →',
+    'คุณเป็นนกชนิดไหน?':'Which bird are you?', 'ปิดเกม':'Close quiz',
+    'เลื่อนลง เพื่อเข้าเมือง ↓':'Scroll down to explore Birbest ↓',
+    'สินค้าเด่น Birbest':'Featured Birbest products', 'เลือกแบนเนอร์สินค้า':'Choose a product banner',
+    'เล่นแบนเนอร์อัตโนมัติ':'Start banner slideshow', 'พักแบนเนอร์อัตโนมัติ':'Pause banner slideshow',
+    'ดูหมวกค็อกคาเทล Chirpy Fluffy Hat':'View the Cockatiel Chirpy Fluffy Hat',
+    'ดูฮู้ดสำหรับนก':'View the bird hood', 'ฟอพัส':'Parrotlet', 'กรีนชีคคอนัว':'Green-cheeked Conure',
+    'ยังไม่แน่ใจสายพันธุ์? คู่มือดูสายพันธุ์กำลังเตรียมอยู่เช่นกัน':"Not sure of your bird's species? Our identification guide is on its way."
   };
   let language = 'th';
   Object.assign(copy, window.BirbestEnglishCopy || {});
@@ -56,8 +65,12 @@
   function translate(text) {
     if (Object.hasOwn(copy, text)) return copy[text];
     if (/^ฉาก \d+ \/ \d+$/.test(text)) return text.replace('ฉาก','Scene');
-    if (/^\d+ รายการ$/.test(text)) return text.replace('รายการ','products');
-    if (/^\d+ ซอง(?: · \d+ กรัม)?$/.test(text)) return text.replace('ซอง','sachets').replace('กรัม','g');
+    if (/^ช่องที่ \d+$/.test(text)) return text.replace('ช่องที่','Panel');
+    const products = text.match(/^(\d+) รายการ$/);
+    if (products) return `${products[1]} ${Number(products[1])===1?'product':'products'}`;
+    const sachets = text.match(/^(\d+) ซอง(?: · (\d+) กรัม)?$/);
+    if (sachets) return `${sachets[1]} ${Number(sachets[1])===1?'sachet':'sachets'}${sachets[2]?' · '+sachets[2]+' g':''}`;
+    if (/^(?:ดู)?แบนเนอร์ที่ \d+$/.test(text)) return text.replace('ดูแบนเนอร์ที่','View banner').replace('แบนเนอร์ที่','Banner');
     if (/^\d+ กรัม$/.test(text)) return text.replace('กรัม','g');
     return text;
   }

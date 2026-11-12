@@ -2,7 +2,7 @@
 window.BirbestStickerProducts = [
   {
     "slug": "green-cheek-stickers",
-    "title": "Green-cheek Stickers",
+    "title": "Green-cheeked Conure Stickers",
     "keywords": "กรีนชีค",
     "group": "สติกเกอร์",
     "kind": "sticker",
@@ -165,7 +165,7 @@ window.BirbestStickerProducts = [
   {
     "slug": "sun-conure-stickers",
     "title": "Sun Conure Stickers",
-    "keywords": "ซันคอนัวร์",
+    "keywords": "ซันคอนัว",
     "group": "สติกเกอร์",
     "kind": "sticker",
     "price": 29,

@@ -1,7 +1,8 @@
 (() => {
   // Keep existing route IDs compatible while adopting the founder's real mascots.
   Object.assign(friends.millet, {name:'อุด้ง',image:'mascot-udon.webp',story:'ค็อกคาเทลนักสำรวจ ช่างคิด ฉลาด และมีมุมระแวงนิด ๆ เหมือนกำลังคิดอะไรอยู่ตลอดเวลา แต่ถ้าเห็นมิลเลตเมื่อไร ตาจะเป็นประกายแล้ววิ่งมาหาทันที',intro:'นักสำรวจช่างคิด เห็นมิลเลตทีไรตาวาวทุกที',details:[['ของโปรดที่ทำให้ตาวาว','มิลเลตคือของโปรดมาก ๆ ของอุด้ง เห็นเมื่อไรก็พร้อมวิ่งมาหา'],['เรื่องเล็ก ๆ ที่เป็นอุด้ง','กินเสร็จแล้วต้องเช็ดปาก เป็นนักสำรวจที่รักความสะอาดด้วย'],['ช่วงเวลาที่ชอบ','ชอบให้เกาหัว ชอบร้องเพลง และจุ๊บ ๆ']],action:'ทักอุด้ง'});
-  Object.assign(friends.sunny, {name:'แร้บเตอร์',image:'mascot-raptor.webp',story:'ซันคอนัวเสียงดังตัวจริง ชอบเต้นและฟังเพลง มีเมล็ดทานตะวันกับเมล็ดกัญชงเป็นของโปรด และมีวีรกรรมเอาของกินไปกวนกับน้ำจนน้ำเละ',intro:'เสียงดัง ชอบเต้น ฟังเพลง และมีวีรกรรมกับชามน้ำ',details:[['ของโปรด','เมล็ดทานตะวันกับเมล็ดกัญชง (Hemp Seed) คือของโปรดของแร้บเตอร์'],['วีรกรรมประจำตัว','ชอบเอาของกินไปกวนกับน้ำ จนชามน้ำเละไปด้วย'],['ช่วงเวลาที่ชอบ','ชอบฟังเพลงและเต้น พร้อมเสียงร้องดังมากแบบแร้บเตอร์']],action:'ทักแร้บเตอร์'});
+  Object.assign(friends.sunny, {name:'แรปเตอร์',image:'mascot-raptor.webp',story:'ซันคอนัวเสียงดังตัวจริง ชอบเต้นและฟังเพลง มีเมล็ดทานตะวันกับเมล็ดกัญชงเป็นของโปรด และมีวีรกรรมเอาของกินไปกวนกับน้ำจนน้ำเละ',intro:'เสียงดัง ชอบเต้น ฟังเพลง และมีวีรกรรมกับชามน้ำ',details:[['ของโปรด','เมล็ดทานตะวันกับเมล็ดกัญชง (Hemp Seed) คือของโปรดของแรปเตอร์'],['วีรกรรมประจำตัว','ชอบเอาของกินไปกวนกับน้ำ จนชามน้ำเละไปด้วย'],['ช่วงเวลาที่ชอบ','ชอบฟังเพลงและเต้น พร้อมเสียงร้องดังมากแบบแรปเตอร์']],action:'ทักแรปเตอร์'});
+  friends.sunny.image='mascot-raptor-wide-20261111.webp';
   const hero=document.querySelector('.hero');
   hero.classList.add('layered-village');
   hero.querySelector('.spot-roll')?.remove();
@@ -12,20 +13,20 @@
     millet:{label:'เรียนรู้ค็อกคาเทล',href:'#/learn/cockatiel'},
     sunny:{label:'เล่นตอบคำถาม',href:'#wonder'}
   };
-  document.querySelector('.quiz-meta span').textContent='คำถามชวนเล่นกับแร้บเตอร์';
-  [['millet','udon','อุด้ง'],['sunny','raptor','แร้บเตอร์']].forEach(([id,file,name])=>{
+  document.querySelector('.quiz-meta span').textContent='คำถามชวนเล่นกับแรปเตอร์';
+  [['millet','อุด้ง'],['sunny','แรปเตอร์']].forEach(([id,name])=>{
     const button=hero.querySelector(`[data-mascot="${id}"]`);
     button.classList.add('mascot-spot');
     const activity=activities[id];
     button.href=activity.href;
     button.setAttribute('aria-label',name+' · '+activity.label);
-    button.innerHTML=`<img src="assets/mascot-${file}.webp" alt="" draggable="false"><span>${name}<small>${activity.label}</small></span>`;
+    button.innerHTML=`<img src="assets/${friends[id].image}" alt="" draggable="false"><span>${name}<small>${activity.label}</small></span>`;
     stage.append(button);
     const card=document.querySelector(`.friend [data-friend="${id}"]`)?.closest('.friend');
     if(card){
       card.querySelector('h3').textContent=name;
       card.querySelector('.friend-copy p').textContent=friends[id].intro;
-      card.querySelector('img').src=`assets/mascot-${file}.webp`;
+      card.querySelector('img').src=`assets/${friends[id].image}`;
       card.querySelector('img').alt=name;
       card.querySelector('.portrait-note').textContent=name;
       card.querySelectorAll('[data-friend]').forEach(b=>b.setAttribute('aria-label','รู้จัก'+name));
@@ -64,6 +65,6 @@
   const sceneImage=new Image();sceneImage.src='assets/home-village-layer.webp';
   sceneImage.decode().catch(()=>{}).then(()=>requestAnimationFrame(reveal));
   document.querySelector('.friend [data-friend="roll"]')?.closest('.friend').remove();
-  document.querySelector('#friends .section-heading>p:last-child').textContent='อุด้งกับแร้บเตอร์ สองเพื่อนตัวจริงของ Birbest';
+  document.querySelector('#friends .section-heading>p:last-child').textContent='อุด้งกับแรปเตอร์ สองเพื่อนตัวจริงของ Birbest';
   document.querySelector('#friends .footnote').textContent='มาสคอตได้แรงบันดาลใจจากนกตัวจริง ภาพและท่าทางเป็นการเล่าเรื่องในโลก Birbest';
 })();

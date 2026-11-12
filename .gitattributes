@@ -1,0 +1,7 @@
+# Keep release bytes identical across Windows and Linux checksum validation.
+*.js -text
+*.css -text
+*.html -text
+*.svg -text
+robots.txt -text
+sitemap.xml -text

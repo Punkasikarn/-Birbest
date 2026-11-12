@@ -1,0 +1,3014 @@
+{
+  "createdAt": "2026-11-12T18:12:45.291Z",
+  "testsPassed": 50,
+  "sourceBytes": 496354025,
+  "publicBytes": 126629353,
+  "optimized": 509,
+  "excluded": [
+    "assets/quiz-journey/intro.png",
+    "assets/quiz-journey/scene-1.png",
+    "assets/quiz-journey/scene-2.png",
+    "assets/quiz-journey/scene-3.png",
+    "assets/quiz-journey/scene-4.png",
+    "assets/quiz-journey/scene-5.png",
+    "assets/quiz-journey/scene-6.png",
+    "assets/quiz-journey/scene-7.png",
+    "assets/quiz-journey/scene-8.png",
+    "assets/quiz-results/ENFJ.png",
+    "assets/quiz-results/ENFP.png",
+    "assets/quiz-results/ENTJ.png",
+    "assets/quiz-results/ENTP.png",
+    "assets/quiz-results/ESFJ.png",
+    "assets/quiz-results/ESFP.png",
+    "assets/quiz-results/ESTJ.png",
+    "assets/quiz-results/ESTP.png",
+    "assets/quiz-results/INFJ.png",
+    "assets/quiz-results/INFP.png",
+    "assets/quiz-results/INTJ.png",
+    "assets/quiz-results/INTP.png",
+    "assets/quiz-results/ISFJ.png",
+    "assets/quiz-results/ISFP.png",
+    "assets/quiz-results/ISTJ.png",
+    "assets/quiz-results/ISTP.png",
+    "assets/shop-animal-hood-banner.png",
+    "assets/shop-cockatiel-hat-banner.png",
+    "assets/story-art-v1.md"
+  ],
+  "files": [
+    {
+      "path": "banner-carousel.js",
+      "bytes": 5174,
+      "sha256": "a6cb9a4049845bf5b9c6b9ba8794ccc42b04a138882ac79d6b032cb72c7af6b3"
+    },
+    {
+      "path": "bird-match-scoring.js",
+      "bytes": 615,
+      "sha256": "33f8c22dc295c5d1fc4aa774196ca9b002a549bf0567176e940e0952024d9b02"
+    },
+    {
+      "path": "bird-match.js",
+      "bytes": 50162,
+      "sha256": "2f2f101a800095c42832240ebf6ff9ee743b1b80fa3f9ef7b0227574c7e8766a"
+    },
+    {
+      "path": "bird-toy-data.js",
+      "bytes": 8826,
+      "sha256": "44e67f90f87ba3c7754ab1f745600b5503e15a6b571891a9613eb6750d4877e3"
+    },
+    {
+      "path": "brand-fonts.css",
+      "bytes": 2784,
+      "sha256": "e5e964546a4b1aaf55f987936d607c25d45a9e56c239ba01a48955958a63459c"
+    },
+    {
+      "path": "characters.css",
+      "bytes": 4816,
+      "sha256": "e4f7d5120694d6d5410b2757aa89dbda942669c8bca408ab822b278ca8dfab6e"
+    },
+    {
+      "path": "crochet-catalog.css",
+      "bytes": 1529,
+      "sha256": "4dc5897c7ac06c021ec94ab8a017bcdc11aa7a1014ff35ea8fdd889561fa1ce9"
+    },
+    {
+      "path": "crochet-catalog.js",
+      "bytes": 10467,
+      "sha256": "85cfabd2f192984f6b86ee76161636df29e2afd20b7e59bea9323fa33f46c560"
+    },
+    {
+      "path": "crochet-data.js",
+      "bytes": 68678,
+      "sha256": "fbe33be27c297607ebc6b70882dc49249b3af3766611f8d2081a68b3306f3b2b"
+    },
+    {
+      "path": "dialog-dismiss.js",
+      "bytes": 897,
+      "sha256": "791e800d4341f9704f4367ffea373d48601de26c6dbd6e31674144db68e67cf9"
+    },
+    {
+      "path": "flow.css",
+      "bytes": 30232,
+      "sha256": "9eaeb7ad344194e1dcbd68a8a2123fa4221140017a777b0f13e049cdb54d63d4"
+    },
+    {
+      "path": "flow.js",
+      "bytes": 118554,
+      "sha256": "30df2b0a70eb8d2d32ef60f24fbaa289eb8258b3836d76a9f65248b59ae50626"
+    },
+    {
+      "path": "footer-social.css",
+      "bytes": 1773,
+      "sha256": "a9a75a8ec86986d37a62db8b167f94530b0ee5c550f625418355c452d6e60e2c"
+    },
+    {
+      "path": "hat-data.js",
+      "bytes": 3658,
+      "sha256": "48f94c4576f83ce2352b8ba7e77bc66bad635c1635862e2f88c0ce7bbc55176d"
+    },
+    {
+      "path": "hero-speech.js",
+      "bytes": 2133,
+      "sha256": "85d1d668253dd13ac2346a431dffb32d69e59ecafba79773e84415b5db10829e"
+    },
+    {
+      "path": "home-chapters-brand-accents.css",
+      "bytes": 3063,
+      "sha256": "e259e57367a6184ad0bbe265479be8a4cd84f724a8ed267890cdf6c86fcbe2d3"
+    },
+    {
+      "path": "home-chapters.css",
+      "bytes": 16955,
+      "sha256": "0dac0dc1f60b5e1fc94151b1a8f5ce550ed5151d7a04176cd5b68369e80922a9"
+    },
+    {
+      "path": "home-chapters.js",
+      "bytes": 9734,
+      "sha256": "5d92062dcbda6b0d7e4a42791bbc13c80e90a9691e3a9b99f769a1a7fd213a44"
+    },
+    {
+      "path": "home-cloud-reveal.css",
+      "bytes": 7175,
+      "sha256": "1a4627234f4dfd13a870b54fceb146152e6eb689dfb12dff91bf86f0ed6516a4"
+    },
+    {
+      "path": "home-cloud-reveal.js",
+      "bytes": 4445,
+      "sha256": "fd26eb91c91a148234d230273f0d7b168be60e499160f6c9061ad185884abb22"
+    },
+    {
+      "path": "home-explore-brand-preview.css",
+      "bytes": 2012,
+      "sha256": "5e8c98c90598f0085c110a09f9d9b51d263eee47612eab0380ab6aaa59d5f9ae"
+    },
+    {
+      "path": "home-journey.css",
+      "bytes": 4512,
+      "sha256": "93a43d6a906af97aa48f3c2c8e74a4c4a2210e862ad5fca18f4abafc12ccfb3e"
+    },
+    {
+      "path": "home-mascots.css",
+      "bytes": 6208,
+      "sha256": "eb0a9aee357a1fb5e20978fb530e1b316aade1eba35e1cbb303bfe1b8a3b1e36"
+    },
+    {
+      "path": "home-mascots.js",
+      "bytes": 7096,
+      "sha256": "b67c2a8032e80aa488f2d695698cc0942bfc6bf562d4796c15ae5c441b912088"
+    },
+    {
+      "path": "home-motion.css",
+      "bytes": 1651,
+      "sha256": "10bfdd3f5bd18c1b6fed163a45ef3d4d5af112e356d2b7b870a922e66b445722"
+    },
+    {
+      "path": "home-motion.js",
+      "bytes": 3383,
+      "sha256": "98f321c578d9f617b83115aacd30b679109e62c53b473332380e6135c27e346c"
+    },
+    {
+      "path": "home-products-brand-preview.css",
+      "bytes": 2524,
+      "sha256": "d299dea3343d04641979c62f74f754d9ad997b500f0637f99ae79f97f6c9e83c"
+    },
+    {
+      "path": "home-products.css",
+      "bytes": 11032,
+      "sha256": "6487e40b17590a7adb8c3dc5b39b60f1d5f6325ee96a99fb7b284897119fe6c6"
+    },
+    {
+      "path": "home-products.js",
+      "bytes": 23735,
+      "sha256": "d3537582245043437509e6345c6d47c4d0ff898c0b7dd24430cbe8c27bd812b2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 15916,
+      "sha256": "0873705bd7c6d24146dfbb2b714513272441806596c34e472502e5af01324592"
+    },
+    {
+      "path": "keychain-data.js",
+      "bytes": 6159,
+      "sha256": "289f27fc2624d4ae7799860aa663a963b7e39dc9f9e0d7ad5a984eacd7560b68"
+    },
+    {
+      "path": "language-commerce.js",
+      "bytes": 29968,
+      "sha256": "3605f4a36cc815e41b92c72697e2b383eeb0541dba0e0222163cacf132dd3ebc"
+    },
+    {
+      "path": "language-stories.js",
+      "bytes": 29729,
+      "sha256": "790a2489d49cf227a1eae6f7615ecefabf6e4b2c3c575f1b3ef5ac298d2dc36c"
+    },
+    {
+      "path": "language.css",
+      "bytes": 1461,
+      "sha256": "f0af54ee5d385a2b4912e409e5234b0b859de1e0ea0ddb28f69a5632e0f47211"
+    },
+    {
+      "path": "language.js",
+      "bytes": 14031,
+      "sha256": "635330fcc4bde46ad5c427a25df590b780466e49db1330ffa50f0d55e46b7076"
+    },
+    {
+      "path": "learn-menu.js",
+      "bytes": 1742,
+      "sha256": "521add5969e2dadd3324dbe4509fce21fc94e5b6a985750e71f9d3fd03372c44"
+    },
+    {
+      "path": "learning-catalog.js",
+      "bytes": 3510,
+      "sha256": "8ddf41830ef80b63443679d5944a95283c1e3037bab7edbb07ebd7ce51bb538c"
+    },
+    {
+      "path": "learning-content.js",
+      "bytes": 111286,
+      "sha256": "c1fceb46071ce2a845b4f216b82e73f5d86ee7429f81628e2820e0d182e1ba79"
+    },
+    {
+      "path": "learning-reader.css",
+      "bytes": 1470,
+      "sha256": "6e9bcf33421d31db8d8c52cf0ecf6fea66472dbf0f15a1e5e4fea176b30cb34e"
+    },
+    {
+      "path": "learning-reader.js",
+      "bytes": 12695,
+      "sha256": "5bfbc0035ca9a8461f56d50517b89872659d4d613e6e0c0fd66c470ca64485f5"
+    },
+    {
+      "path": "marketplace-links.js",
+      "bytes": 11841,
+      "sha256": "3280c6e5fd966674a69526455938e4a0702516379f44218600fd74b90f463947"
+    },
+    {
+      "path": "mobile-primary-nav.js",
+      "bytes": 3572,
+      "sha256": "19e59bf9bac0d984fb27ecb5c47d11a972f9880ada0ca7c6b09c2a19d5b7014f"
+    },
+    {
+      "path": "pouch-data.js",
+      "bytes": 31566,
+      "sha256": "57b0981244f72078b05de9f5434a4f92ec30df52a6287c7c2f05d057b809dcd9"
+    },
+    {
+      "path": "product-preview.css",
+      "bytes": 20095,
+      "sha256": "67a4ec75f8908495266a9e14a4d355a885edbfdce6eafa671de075b509845c41"
+    },
+    {
+      "path": "real-friends.css",
+      "bytes": 2385,
+      "sha256": "5ecb1def4a752907d180cbcb10d01e235b2b12521390c9e8bc67906bcae6ca3e"
+    },
+    {
+      "path": "real-friends.js",
+      "bytes": 3344,
+      "sha256": "487c95ffefba7ac95c22f03efe4e41f1789385f8bac8a088658e7a7e8ce41c7c"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 71,
+      "sha256": "b348e8ab39a671264fcbf6c6267084dd1f89e6f112205256ceaea0527471b532"
+    },
+    {
+      "path": "school-references.js",
+      "bytes": 4226,
+      "sha256": "394f9212750a1478e7354c9f5828d3f2ab5ecbaead8c8c13bc8201107ba171cc"
+    },
+    {
+      "path": "school-scene.js",
+      "bytes": 3318,
+      "sha256": "aea7de0040f275228955fe655730956e1d8d60270c82e1ef499644d85ea0c4d5"
+    },
+    {
+      "path": "script.js",
+      "bytes": 11792,
+      "sha256": "ce0051cc47149c76319185e7b50522e0430fc5c61ff1f5008549664bdf9af7e4"
+    },
+    {
+      "path": "shirt-data.js",
+      "bytes": 2011,
+      "sha256": "bd8978d9bad909aa691329f32b35fb67d7e5a414bde80f8755713ef6de9eaf46"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 162,
+      "sha256": "64cbc14bac84ac056450f0fca352fcda2b7c44ac5495d2db03f0f0116be0f50a"
+    },
+    {
+      "path": "sticker-data.js",
+      "bytes": 6990,
+      "sha256": "951ee1ed31cf3aac056617bdda3a121b3c835804c03e0ee202931ce747c80de6"
+    },
+    {
+      "path": "story-comics.css",
+      "bytes": 2445,
+      "sha256": "ba89852eb531cc4b4e65578a5e5af423d454c3388a39febaf05393f5bbded170"
+    },
+    {
+      "path": "story-comics.js",
+      "bytes": 1308,
+      "sha256": "1eb7be7855ff86de8e2d36556a47489b861ac5710f28d9244d4878a0a75db3b9"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 12485,
+      "sha256": "99090426d8323560837e45405a892159217c96d045bf7cda7d7d2d996a640478"
+    },
+    {
+      "path": "sun-conure-content.js",
+      "bytes": 36982,
+      "sha256": "4174416b0a196cc7ed9d8cb113bb28e9646d9000f1527fbecafc1fb539418934"
+    },
+    {
+      "path": "typography.css",
+      "bytes": 4016,
+      "sha256": "a4f0c403e9e35d936a5d4d26aaa11a3fb878e2491070186e4277ebaf59db31c9"
+    },
+    {
+      "path": "assets/about-care.png",
+      "bytes": 733489,
+      "sha256": "b8fac1050d018109abd6218e7c8c311df3cdefc2512a3255307f973f3aa56e2d"
+    },
+    {
+      "path": "assets/about-care.webp",
+      "bytes": 221524,
+      "sha256": "5d4c5f0f8819f144ff59e9832a7477e4451eee977a4dcd7eae6e9e38805b08f9"
+    },
+    {
+      "path": "assets/about-friends.png",
+      "bytes": 340042,
+      "sha256": "e21edbb466d48e099b2d8408979181b68f0ed9c02c0ffcbae47711a1dc211a86"
+    },
+    {
+      "path": "assets/about-two-friends-world-v1.png",
+      "bytes": 896386,
+      "sha256": "e63c4bb68c53bd886b6a2e5855d03f78e1f0f15d6dacd8e75bca53d6877dc1a4"
+    },
+    {
+      "path": "assets/about-two-friends-world-v1.webp",
+      "bytes": 390710,
+      "sha256": "7ea162f6e750af0cd33087c364b91dd1745d13c9b24b6aea8350f169e11f6a2b"
+    },
+    {
+      "path": "assets/about-world.png",
+      "bytes": 870760,
+      "sha256": "67908202039cd00ca67a1d72395b52e3fb62bb06f9989652bc1a1d276f55eab2"
+    },
+    {
+      "path": "assets/birbest-official-logo-color.png",
+      "bytes": 45510,
+      "sha256": "f1a487a0ac3964b3aaa7a1dcee96f431fd26e62ad47cf712352259473e6f3681"
+    },
+    {
+      "path": "assets/birbest-rainbow-original.png",
+      "bytes": 108702,
+      "sha256": "d3ba369b27e8e1c4b407136af5a692435b6c07cbae0318dd6a47767827257be6"
+    },
+    {
+      "path": "assets/birbest-rainbow-original.webp",
+      "bytes": 125270,
+      "sha256": "d4685b456b1e4aa9f6fb166a692d2d661432424f6dcae828964419d997ea149d"
+    },
+    {
+      "path": "assets/birbest-village.png",
+      "bytes": 899528,
+      "sha256": "b46eba2ac10ada6e4a981559279da85b6bcbfc7b8343054f4337942c57819e10"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-0.jfif",
+      "bytes": 81106,
+      "sha256": "17d0442bd0b38a23eb17115f73b8ea734012529a5b2c07d13c6153c5f4b14033"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-1.jfif",
+      "bytes": 81657,
+      "sha256": "e5e9419dcd406c83477c13d9a64d78998d328ce2d1bd104dbd2fab606dd9a874"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-10.jfif",
+      "bytes": 76629,
+      "sha256": "6a63620a4aa7f289417da54bd413321e669fb2ed436180ab2b2105dc6cd97f95"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-11.jfif",
+      "bytes": 83083,
+      "sha256": "f2d62fc3de4066382071361ca0f1b20151457fb5f21ea51a48bf1e9e13ccd3a6"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-12.jfif",
+      "bytes": 125483,
+      "sha256": "f36e10461898aceec618fc14ccaa2909f0d26dafd124b446ef1e46453f959ad0"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-13.jfif",
+      "bytes": 109086,
+      "sha256": "2e55bf0322e277119004f8db8f90cbcfe6642978979adee216d17e6dc79ef14c"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-14.jfif",
+      "bytes": 109396,
+      "sha256": "e5947c4ff0a93b25f492eb96db547cf2a285d22033d780e5b5dcc4f55820fbdb"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-15.jfif",
+      "bytes": 123169,
+      "sha256": "c98334f4ca0e6b15e331d1107f67628d68180103386d86a67043aacd965ed255"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-16.jfif",
+      "bytes": 94993,
+      "sha256": "554bdbd79e4b6cb2f6b995d61e38919f521c13ea186bad2156cb31334f5a4d36"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-17.jfif",
+      "bytes": 67831,
+      "sha256": "3d2787709145f4ca7298a235791bffee2db4c46c53c41e38691dc786f0b60e07"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-18.jfif",
+      "bytes": 117742,
+      "sha256": "95f17b81ac36232af4d4b2d10634c1179665434584bd69fb5b7bb66f715920b8"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-19.jfif",
+      "bytes": 69308,
+      "sha256": "7e4c354397331c756c4086a63f40a3134be8c9109a47006091636c4cb85c12e6"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-2.jfif",
+      "bytes": 109515,
+      "sha256": "b5c8abacaf71706f39e4f718d6dddce05530115e5c57fa0c044afbd7f004ce15"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-3.jfif",
+      "bytes": 75555,
+      "sha256": "d9984fcbfe6f846852591b5b1e396f69b14e6d13e680d581c4a560b6bd16126e"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-4.jfif",
+      "bytes": 81254,
+      "sha256": "0035b7aa170d273061747274784c513b97b6e5854a8baf2d051539cf8c8deb4a"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-5.jfif",
+      "bytes": 78781,
+      "sha256": "be714a6a099e9eb733e88a28c79898102d69594e68a0c8118aeb81d5b6d205e9"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-6.jfif",
+      "bytes": 75417,
+      "sha256": "59f5b5c40d2dcba09c88b3447984d47cd27cbc639c80fa663425e081698bc286"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-7.jfif",
+      "bytes": 104075,
+      "sha256": "3914c28f39bca53db135baef1cfe8398481e3c1da0d016fdc91e10d1af39b6a2"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-8.jfif",
+      "bytes": 87503,
+      "sha256": "fb5251734556ab5e504bb42fef443ad2f483560b725792a94f72de1b1f064caf"
+    },
+    {
+      "path": "assets/bird-toys/bird-toy-9.jfif",
+      "bytes": 69371,
+      "sha256": "20217e4dc04326106fb0af77ee4aa527b3ff10f053f4933407cd59b7d07df845"
+    },
+    {
+      "path": "assets/crochet/african-grey-1.jfif",
+      "bytes": 136316,
+      "sha256": "109fd2288f570e405fc55482c3889d9d00e25d1e06e78c45f0df18bca407fac1"
+    },
+    {
+      "path": "assets/crochet/african-grey-2.jfif",
+      "bytes": 123873,
+      "sha256": "ffe9a39fce99c2623f563dc0555cceae11098bdb6aceb3ed343ece7497fd88a3"
+    },
+    {
+      "path": "assets/crochet/african-grey-3.jfif",
+      "bytes": 97616,
+      "sha256": "81a8f0dcb5aba26feee004be97f277b5e245e8d32b87f6841604579af40e3d6c"
+    },
+    {
+      "path": "assets/crochet/african-grey-4.jfif",
+      "bytes": 77599,
+      "sha256": "717a462bb3de3d17ecec7fc7c3ad221373c5fe145c5d6c04b69be21b91951f21"
+    },
+    {
+      "path": "assets/crochet/alexandrine-1.jfif",
+      "bytes": 157548,
+      "sha256": "0a3212cc40714d9c889b463497072c3ebec19a8ee0e17e3e6a75ec311312ec66"
+    },
+    {
+      "path": "assets/crochet/alexandrine-2.jfif",
+      "bytes": 147722,
+      "sha256": "ee44b99062b655cf70f012ce6e68dc1dd1b74ea2e34a6685d02623c6b00fff42"
+    },
+    {
+      "path": "assets/crochet/alexandrine-3.jfif",
+      "bytes": 165432,
+      "sha256": "99edee8fa6b3653375566d95bee542b26f92d71e2090dc234b957896fb5ba110"
+    },
+    {
+      "path": "assets/crochet/alexandrine-4.jfif",
+      "bytes": 117573,
+      "sha256": "9c1b8bba654e364a520e0282140d4581225ea449613510fc4d23c8a0e571872b"
+    },
+    {
+      "path": "assets/crochet/budgie-blue-1.jfif",
+      "bytes": 108329,
+      "sha256": "202bb0a8180b63cf049dd5a9745c320815a5631deab9e23d4cd75c8b484770fd"
+    },
+    {
+      "path": "assets/crochet/budgie-blue-2.jfif",
+      "bytes": 134984,
+      "sha256": "d590fdddb51b7735c663f39826e7d60a913c0bfdf400c67fcb22eadcacbe0f47"
+    },
+    {
+      "path": "assets/crochet/budgie-blue-3.jfif",
+      "bytes": 84640,
+      "sha256": "2e81d77d315cab38126dcc9512bc3afd884aca976e616a452d678c16cdc0d08a"
+    },
+    {
+      "path": "assets/crochet/budgie-blue-4.jfif",
+      "bytes": 75165,
+      "sha256": "825f46ce078954dc6ad0ef2a191cd3c22e8407202777221b8d69b3fcc71ce380"
+    },
+    {
+      "path": "assets/crochet/budgie-purple-1.jfif",
+      "bytes": 108102,
+      "sha256": "ebf3efe012c8840718845c6912e370b67925bc523154a21a0aeafaeea2d2748f"
+    },
+    {
+      "path": "assets/crochet/budgie-purple-2.jfif",
+      "bytes": 134129,
+      "sha256": "919d613742a583781bbe04a02d255f1becf9dcb824ce6dacc1444b3c49d49269"
+    },
+    {
+      "path": "assets/crochet/budgie-purple-3.jfif",
+      "bytes": 91424,
+      "sha256": "ba5c4b54851a8d854f250b6c7397cf869273e45d1d86e42082b5619d286fa733"
+    },
+    {
+      "path": "assets/crochet/budgie-purple-4.jfif",
+      "bytes": 70701,
+      "sha256": "ba89c0d6842b7f01b7c36e1eadf5b26b8cbd5926c3fa9462924f2acc84859563"
+    },
+    {
+      "path": "assets/crochet/caique-black-head-1.jfif",
+      "bytes": 121635,
+      "sha256": "6b21b00d5cba50c8ecb29e988d64afd7e3a36b56c4283c810b3ded45b6a83a3b"
+    },
+    {
+      "path": "assets/crochet/caique-black-head-2.jfif",
+      "bytes": 103421,
+      "sha256": "e76007456cae8478fe6357f8df97bcfe21d9e8cc2515f6a3d4a1243d80b04480"
+    },
+    {
+      "path": "assets/crochet/caique-black-head-3.jfif",
+      "bytes": 86583,
+      "sha256": "dd625575a67f96da9754759f51760d2f730e6b70972df816457760f85605fe9f"
+    },
+    {
+      "path": "assets/crochet/caique-black-head-4.jfif",
+      "bytes": 71562,
+      "sha256": "46602058ba6c3c8f7a79427b1f3f2a07457a90beeadacd901654c8a9c6e4f46e"
+    },
+    {
+      "path": "assets/crochet/caique-normal-1.jfif",
+      "bytes": 119889,
+      "sha256": "1cc8f4de52a6dee363ff040839e9326d3c949bdafcfd9ae6e979a86e5a28cbd9"
+    },
+    {
+      "path": "assets/crochet/caique-normal-2.jfif",
+      "bytes": 126140,
+      "sha256": "cf822f953f2c5838242a359ac1f7c28698668707f25a8fb0f3c8135a1e78250a"
+    },
+    {
+      "path": "assets/crochet/caique-normal-3.jfif",
+      "bytes": 90759,
+      "sha256": "07a79ee0a30638852c8e62224d5086c8525c2574752adf9bf8fb0cfe7086a025"
+    },
+    {
+      "path": "assets/crochet/caique-normal-4.jfif",
+      "bytes": 69788,
+      "sha256": "d6ea303b7314bbb7d1d18b84748b0bb04d5f0a31566dad81a32e1774cd17ebc8"
+    },
+    {
+      "path": "assets/crochet/call-duck-1.jfif",
+      "bytes": 98977,
+      "sha256": "7d80c7c8396cb57efb89ac3b1639a7e00a927d9e09f004f6a46d8fb8a5e9d436"
+    },
+    {
+      "path": "assets/crochet/call-duck-2.jfif",
+      "bytes": 76019,
+      "sha256": "ea145bbb650d242a75bb0372ed9957bd1583da559d8613fd6d0720e34c817618"
+    },
+    {
+      "path": "assets/crochet/call-duck-3.jfif",
+      "bytes": 60824,
+      "sha256": "a7054a41c003c364b34d66d6ab5b556c4a4d47160a2bc5c4541cc22fe1418dc8"
+    },
+    {
+      "path": "assets/crochet/cockatiel-crochet-1.jpg",
+      "bytes": 443505,
+      "sha256": "ffa307b74a90a4eeeed44990843b66430b60f3d54ffa9c7805574abe46f647b2"
+    },
+    {
+      "path": "assets/crochet/cockatiel-crochet-2.jpg",
+      "bytes": 623839,
+      "sha256": "d0ef580fa543711759695c99c46ccb411b9de48f93c65337bbfe9eceb894d13f"
+    },
+    {
+      "path": "assets/crochet/cockatiel-crochet-3.jpg",
+      "bytes": 411180,
+      "sha256": "4d521d32b376bb6acd38d752f1217cb471c27616c4ca377750fe6cb532432dea"
+    },
+    {
+      "path": "assets/crochet/cockatiel-crochet-4.jpg",
+      "bytes": 129699,
+      "sha256": "28bba08cf4d168ee4c62a0d66063dd0c31744bd327b6294114927b5a95d31976"
+    },
+    {
+      "path": "assets/crochet/cockatiel-crochet-5.jpg",
+      "bytes": 402512,
+      "sha256": "ea677167307316edf1b51525d88383d71957f3de6697c015f256bbf1763cd643"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-1.jfif",
+      "bytes": 141838,
+      "sha256": "f8f6a329f2d17acf68cfc2fdcbb35667f861ca8d89633423ca46c031da9faa20"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-2.jfif",
+      "bytes": 131620,
+      "sha256": "e2ce68701aab6f319d6fb738d691caf18dbc410952a32d8293fd405bcac1cc1a"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-3.jfif",
+      "bytes": 125712,
+      "sha256": "ccf3f094c74012e45edf79dca47e5c35e6d2f67f254a6f98c3f2433012539ba8"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-4.jfif",
+      "bytes": 75915,
+      "sha256": "12bf359683504faa0955e3221e8aa9061b08e760c6444bd335576e6809b9d471"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-grey-1.jfif",
+      "bytes": 116586,
+      "sha256": "2e499bcc87db4ba2eb958127f83ca2b8446033570b050b9456a913b276e2ddd9"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-grey-2.jfif",
+      "bytes": 116604,
+      "sha256": "312da5d85fd6d6fb8dfd22532253448ef8c073eb664b4061befae3a4cb652ec3"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-grey-3.jfif",
+      "bytes": 108939,
+      "sha256": "b78c207fbd02751addb29e618bea61430bd93b910f8ef5da89b996925fc3ba2b"
+    },
+    {
+      "path": "assets/crochet/cockatiel-white-grey-4.jfif",
+      "bytes": 74402,
+      "sha256": "cb1cfa0d31fbd989135c6e2b77565a11a8c1aea82ceeb47dfc857c82f4f45c3e"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-1.jfif",
+      "bytes": 167302,
+      "sha256": "b0fbc1e46b38245b3ea3b53722563bf67a024446164426e65dbcd0ad8cc950eb"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-2.jfif",
+      "bytes": 126452,
+      "sha256": "4e359da5f68ccf8bf08bc4593effe4eff83566903619f6f0aefe397b8413ffa7"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-3.jfif",
+      "bytes": 116304,
+      "sha256": "823426335aa6b79ce50c9c328d2637e9a513c7a6423812cb22d8f4b1c1c9f58e"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-4.jfif",
+      "bytes": 100939,
+      "sha256": "bfd1a02f98074cbfe8eb5413b765755b17cdcf4666d6a71b5728f5611ab38d6e"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-1.jfif",
+      "bytes": 103109,
+      "sha256": "301206f88fba2a1e93550474172aadbfa07df9e01ca87097765be8396e15b077"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-2.jfif",
+      "bytes": 143168,
+      "sha256": "332de14e338465cb8b39c58f858cbb19fdcc8af031f9095550628b0c19748327"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-3.jfif",
+      "bytes": 117666,
+      "sha256": "3faa0382aab60f4329fcafab55d730b9764db59af654d51cde2ee7eba2e0bf23"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-4.jfif",
+      "bytes": 79829,
+      "sha256": "170a30286738f9f8ae1a6ff59b41fbade3399265ccc152255950eca6a4d158dd"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-white-1.jfif",
+      "bytes": 115847,
+      "sha256": "98db93fdad036e0ebf8b0f30bc85168c68e6304a9af303884f8816866d3395a8"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-white-2.jfif",
+      "bytes": 153470,
+      "sha256": "19e9797311e71d2280b1581d87ac263e357c897071e3ce736219fe2ccfe85032"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-white-3.jfif",
+      "bytes": 84774,
+      "sha256": "6332fe0f5bf6561521a35bcab168c1defec8cada94375af7fb821faa80fc3834"
+    },
+    {
+      "path": "assets/crochet/cockatiel-yellow-grey-white-4.jfif",
+      "bytes": 69828,
+      "sha256": "f48b0dd0befd1bc1a55533c6c49d707f654ef6583ebd71084f0f54837bbdb1d8"
+    },
+    {
+      "path": "assets/crochet/cockatoo-galah-1.jfif",
+      "bytes": 91031,
+      "sha256": "59ca3adbca879c4f19134c066969cfbd2e355b1def14302017ca48fc529f81cd"
+    },
+    {
+      "path": "assets/crochet/cockatoo-galah-2.jfif",
+      "bytes": 127315,
+      "sha256": "92bc302b93f4100411c654b9fe846c5437ffc6df76440e5317e3c3c6226af9eb"
+    },
+    {
+      "path": "assets/crochet/cockatoo-galah-3.jfif",
+      "bytes": 67600,
+      "sha256": "1aa82077891313d602216923086e7a9389a5505d316c981ffcb209ad021721d2"
+    },
+    {
+      "path": "assets/crochet/cockatoo-galah-4.jfif",
+      "bytes": 63113,
+      "sha256": "28546c78ff5b265b9e93f280984c2d14a9875e07654b07780fd468422f39969a"
+    },
+    {
+      "path": "assets/crochet/cockatoo-greater-1.jfif",
+      "bytes": 119202,
+      "sha256": "6fe01e3aa0e45d32e543a183987034f17dcfb7f0e7edb4780380d7724e885248"
+    },
+    {
+      "path": "assets/crochet/cockatoo-greater-2.jfif",
+      "bytes": 121923,
+      "sha256": "02881fa45af3666b0c12a93f0b0209a9ffc53b79254d3398a5ec501116b90f85"
+    },
+    {
+      "path": "assets/crochet/cockatoo-greater-3.jfif",
+      "bytes": 78087,
+      "sha256": "3b3ac5ef1b8e77fd5a81adc6134e5744c90cc9997358b6c339f56882df86ae9e"
+    },
+    {
+      "path": "assets/crochet/cockatoo-greater-4.jfif",
+      "bytes": 66564,
+      "sha256": "a2375d87cb5480bc3e7064388d02d9e794a205426464a409bc5070b19f49099d"
+    },
+    {
+      "path": "assets/crochet/cockatoo-mitchell-1.jfif",
+      "bytes": 109500,
+      "sha256": "b972cddc8aeda40acb45f0d4a93bf1abb248bc81f8a057fb4ab1520740ee355e"
+    },
+    {
+      "path": "assets/crochet/cockatoo-mitchell-2.jfif",
+      "bytes": 119251,
+      "sha256": "e9967c3354a61dbe14c51021e4501866b4b262b8e7620e76769f622ea143ca3d"
+    },
+    {
+      "path": "assets/crochet/cockatoo-mitchell-3.jfif",
+      "bytes": 105319,
+      "sha256": "ad80b84e1754fd32883b8f5e898be3fe307fbe0d957e1ee72048fbb182fb0f2b"
+    },
+    {
+      "path": "assets/crochet/cockatoo-mitchell-4.jfif",
+      "bytes": 71675,
+      "sha256": "fe44c0ce900273ed0ff750d5c452b5c3a71b76c1ae4b5a4d33bb5d4abb44f1c0"
+    },
+    {
+      "path": "assets/crochet/cockatoo-moluccan-1.jfif",
+      "bytes": 105916,
+      "sha256": "ecc152fa0bdbf16f5165cfc8268303b59b7d83e357a0bc2c680687e6e7c819c2"
+    },
+    {
+      "path": "assets/crochet/cockatoo-moluccan-2.jfif",
+      "bytes": 144623,
+      "sha256": "9870bb55305cc9793885f4c16e61c3032c624a832c934645fbf8688ab34f6c7a"
+    },
+    {
+      "path": "assets/crochet/cockatoo-moluccan-3.jfif",
+      "bytes": 76464,
+      "sha256": "077286f497c6453bcab96feb5445b4912844f15e31a2955054ed636f337beeee"
+    },
+    {
+      "path": "assets/crochet/cockatoo-moluccan-4.jfif",
+      "bytes": 67787,
+      "sha256": "1f19cdfed95546787a10fd6db334d4e5567e53ed02b96043207fce0a5d51440b"
+    },
+    {
+      "path": "assets/crochet/cockatoo-umbrella-1.jfif",
+      "bytes": 136897,
+      "sha256": "05a55ee4a7a30b75805620b9e4a36becad643ce10ff8e12dbfe53e158c69b2f9"
+    },
+    {
+      "path": "assets/crochet/cockatoo-umbrella-2.jfif",
+      "bytes": 141669,
+      "sha256": "ab883ad758785ee5faf654372f0d6ff5c44704984a090e8ddfb558a6f67d3fc0"
+    },
+    {
+      "path": "assets/crochet/cockatoo-umbrella-3.jfif",
+      "bytes": 69713,
+      "sha256": "407ada42a545ac29d8859f25425ff01e523ca4555e471f052fb0ec35e1c44589"
+    },
+    {
+      "path": "assets/crochet/cockatoo-umbrella-4.jfif",
+      "bytes": 65848,
+      "sha256": "301dc0337c278f8ff0bd8fbb795345ee6077b06c6b6862ae4d749c286a0569c0"
+    },
+    {
+      "path": "assets/crochet/conure-crimson-1.jfif",
+      "bytes": 153623,
+      "sha256": "0d327a929d751ac3bd4e4041fda2ac9869aa9d50ba0c5e6423aca555c0b9262c"
+    },
+    {
+      "path": "assets/crochet/conure-crimson-2.jfif",
+      "bytes": 136729,
+      "sha256": "4f4f88e2bce16a44b6979ffa6e469ab85bfb091322ba8c02a3c436beab6c5598"
+    },
+    {
+      "path": "assets/crochet/conure-crimson-3.jfif",
+      "bytes": 79943,
+      "sha256": "8d317ac848f171475fa638a42aa4186621b6d3c43cb0d759cb460e2be01439d2"
+    },
+    {
+      "path": "assets/crochet/conure-crimson-4.jfif",
+      "bytes": 73958,
+      "sha256": "014f7c951f45dd42a4438aca1b173c0be903281f38a0c4d0d56d9bd1c0d59a6a"
+    },
+    {
+      "path": "assets/crochet/conure-golden-1.jfif",
+      "bytes": 101160,
+      "sha256": "e8c5c9037212a9d223788499c3a01b26e379b146c8ab745bb259d003cc47f03e"
+    },
+    {
+      "path": "assets/crochet/conure-golden-2.jfif",
+      "bytes": 144340,
+      "sha256": "3184112b62dabb53f09c5ff3efc08b5f55494b4f6bf4d5afd14fd8def6fe019a"
+    },
+    {
+      "path": "assets/crochet/conure-golden-3.jfif",
+      "bytes": 85574,
+      "sha256": "dc1de06ac18e2436ed989066a44d9f0ef77711f409c43362bde046c3d718c89f"
+    },
+    {
+      "path": "assets/crochet/conure-golden-4.jfif",
+      "bytes": 70499,
+      "sha256": "05b87ea441ab6201d665a04241bc43b8356f05ff740141d46372e77f9c201f14"
+    },
+    {
+      "path": "assets/crochet/crow-1.jfif",
+      "bytes": 108172,
+      "sha256": "5cd9a631938091966b9389bfeb771243db3cad5c065daaec640ec268daaa18f7"
+    },
+    {
+      "path": "assets/crochet/crow-2.jfif",
+      "bytes": 83356,
+      "sha256": "b1177ec71a40840e30685741e011c5d151be0e84195f3dd4fa347bb9a74c1f00"
+    },
+    {
+      "path": "assets/crochet/crow-3.jfif",
+      "bytes": 63790,
+      "sha256": "09223d8d8514c0547ffba174c93ef24468af31d58932a0f5db92898886b8aa1c"
+    },
+    {
+      "path": "assets/crochet/eclectus-green-1.jfif",
+      "bytes": 125077,
+      "sha256": "8c68e30fd11e14d1ea289c448e28cde2ac4e3c73f6188bdffe55d86bf9ed70e3"
+    },
+    {
+      "path": "assets/crochet/eclectus-green-2.jfif",
+      "bytes": 168797,
+      "sha256": "c2ada731f96b98248bfd752218aac6fa7d53e267bb25b7e5b736cebda7832216"
+    },
+    {
+      "path": "assets/crochet/eclectus-green-3.jfif",
+      "bytes": 81766,
+      "sha256": "0c94b507c36029fbc4266cdfcd6bba96053012ae89bd71f735b62ce3285d6594"
+    },
+    {
+      "path": "assets/crochet/eclectus-green-4.jfif",
+      "bytes": 70962,
+      "sha256": "8bf16a2d0050c7bded469ec25848343799d92d4cd2f9ab89bf6396b19a555341"
+    },
+    {
+      "path": "assets/crochet/eclectus-red-1.jfif",
+      "bytes": 102528,
+      "sha256": "3a8d4106de9af1bc2f7bb6fff44505d01a74a7c1e1c836e7272de71408c37afc"
+    },
+    {
+      "path": "assets/crochet/eclectus-red-2.jfif",
+      "bytes": 156882,
+      "sha256": "afe2bb02c82dee8a4241db87d02cc4bb99eaf9904d0ffcd4d3bf1c59e03a1787"
+    },
+    {
+      "path": "assets/crochet/eclectus-red-3.jfif",
+      "bytes": 85121,
+      "sha256": "522cc90652b4bc264759db52d303ca57523d663f2762ed80ecf11316297fd689"
+    },
+    {
+      "path": "assets/crochet/eclectus-red-4.jfif",
+      "bytes": 72053,
+      "sha256": "9c0ecb8964fa7e553cd3ecea738fb48f4eaed167f96607a1d07664b72078e600"
+    },
+    {
+      "path": "assets/crochet/flamingo-1.jfif",
+      "bytes": 108246,
+      "sha256": "7d590f04631919ecc02ff013f99c7e06f47956f54d3e6ddb96a41a7c7b298754"
+    },
+    {
+      "path": "assets/crochet/flamingo-2.jfif",
+      "bytes": 79263,
+      "sha256": "425ea2dbf9f8130615980b77e60e29fab0df07880b833f5f5314522f77306969"
+    },
+    {
+      "path": "assets/crochet/flamingo-3.jfif",
+      "bytes": 60959,
+      "sha256": "13eae19c12e9bad227670c44063b472c682d47403fc0f1aad292013281ea8c54"
+    },
+    {
+      "path": "assets/crochet/forpus-1.jfif",
+      "bytes": 120020,
+      "sha256": "a2511ee9913fc45e0033450f2ce0d9da30eb2f51cff8311a3096737b82f5ec4b"
+    },
+    {
+      "path": "assets/crochet/forpus-2.jfif",
+      "bytes": 139673,
+      "sha256": "ea633b4d0a54b37b7ec5a30f4f8d981a5f189da2a3b345f62669bdfe3d194d4f"
+    },
+    {
+      "path": "assets/crochet/forpus-3.jfif",
+      "bytes": 81656,
+      "sha256": "eec295bb502464ec88bdfeaea97c9fb57161026ada73b3d36c1eb26faa8b867e"
+    },
+    {
+      "path": "assets/crochet/forpus-4.jfif",
+      "bytes": 69640,
+      "sha256": "a2fb9c0e05b695c6c4c8ccef21311360952c40e1cd5564508c403b0bf5ebdea0"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-cream-1.jfif",
+      "bytes": 102796,
+      "sha256": "907d74286af10e590f6e3d46b6d5b8342a6a5c665a075ee674a0b54cf94f2d4d"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-cream-2.jfif",
+      "bytes": 120150,
+      "sha256": "a9cfe7516d95ed0a93366895d569f942c9d69075f377f198f5126da277fb48ac"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-cream-3.jfif",
+      "bytes": 88695,
+      "sha256": "e529b79f89a9c60f0e0970a0986ef212f99cb3387d8b92e58f1341ead27ad73d"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-cream-4.jfif",
+      "bytes": 69893,
+      "sha256": "c2e35ffeb4de1c319e54d19225a7bca5406169fa4d2ae08993e0b7dcc58c8dc1"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-red-1.jfif",
+      "bytes": 151742,
+      "sha256": "fc92b98534736910377ea376e4147681ea625fc5846471bd5afa45b4b872d187"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-red-2.jfif",
+      "bytes": 172915,
+      "sha256": "51dd3b5f8639c80200e42604421a3f9c33fa882120c6778dc9b486fd8c99c262"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-red-3.jfif",
+      "bytes": 80232,
+      "sha256": "210fc1ad5110c8418767746a063330364a0b8112d77c88484802d699fec76e6c"
+    },
+    {
+      "path": "assets/crochet/greencheek-black-green-red-4.jfif",
+      "bytes": 72396,
+      "sha256": "2c82b849a33264ad5b8328fc7335a9ecada99efaa149321b15436ee83ebc9888"
+    },
+    {
+      "path": "assets/crochet/greencheek-pineapple-1.jfif",
+      "bytes": 121314,
+      "sha256": "ec09674da6d7e952d1e6ed9330b402b168a8e383391755c26e526d148caa0f52"
+    },
+    {
+      "path": "assets/crochet/greencheek-pineapple-2.jfif",
+      "bytes": 127657,
+      "sha256": "f30281d18d03a79e652fea36b89082aeda92ed4ccc13043bd033c434e901e04e"
+    },
+    {
+      "path": "assets/crochet/greencheek-pineapple-3.jfif",
+      "bytes": 71005,
+      "sha256": "439e8ebd778254a65e4b54419bd5cf133f40e599daee29ae65b71a40257cb40a"
+    },
+    {
+      "path": "assets/crochet/greencheek-pineapple-4.jfif",
+      "bytes": 69625,
+      "sha256": "9c74b6837e579c63481cb216e4fc568418ccf8d5248d40d5c8a9f6f37d238ed1"
+    },
+    {
+      "path": "assets/crochet/greencheek-turquoise-1.jfif",
+      "bytes": 153311,
+      "sha256": "ef6bace5bb5c3ec55debf6c5f6eb13523ed5af9eece86a976c417b249cad85c6"
+    },
+    {
+      "path": "assets/crochet/greencheek-turquoise-2.jfif",
+      "bytes": 188718,
+      "sha256": "a17c1fbc5b3db0f183ca4722a354d78a0c92f3116cf56bedf9acc385be1c054e"
+    },
+    {
+      "path": "assets/crochet/greencheek-turquoise-3.jfif",
+      "bytes": 122982,
+      "sha256": "d15d78504b953049ec5544833ef7fb64f968f58bc3d69e9fe6af6a905f7cce89"
+    },
+    {
+      "path": "assets/crochet/greencheek-turquoise-4.jfif",
+      "bytes": 106002,
+      "sha256": "d426cc1afbae6cc2cacc463e76faff919fee098d6c1dfe2c9ead8d480adafce3"
+    },
+    {
+      "path": "assets/crochet/hen-1.jfif",
+      "bytes": 108482,
+      "sha256": "ff627d406d70a27ede55727dc3156e428f1033d80bad6f53cb00cce43c90f64b"
+    },
+    {
+      "path": "assets/crochet/hen-2.jfif",
+      "bytes": 85737,
+      "sha256": "9a380ed1879ba4d8c81566d0630a703e3f32fad5bde420a5d79f7d8df0c0013a"
+    },
+    {
+      "path": "assets/crochet/hen-3.jfif",
+      "bytes": 66983,
+      "sha256": "26dd8b0224b925825e7146ac5ea55754bc378f572dc43b9dfa0353761f3cf54a"
+    },
+    {
+      "path": "assets/crochet/lovebird-black-green-1.jfif",
+      "bytes": 127980,
+      "sha256": "ff4939fc69b695bf314ff9b421175ae2fbb5e6e471635b00353c7f05d08c130b"
+    },
+    {
+      "path": "assets/crochet/lovebird-black-green-2.jfif",
+      "bytes": 154764,
+      "sha256": "120015eaa846407c3fbb0e13b623a04ba1d64ee3feb819526a39f8262f020abf"
+    },
+    {
+      "path": "assets/crochet/lovebird-black-green-3.jfif",
+      "bytes": 79288,
+      "sha256": "e5ae54e0c52897109bef3c3fefc6816fd8025a1938021e671a00cb3cdc59a8ac"
+    },
+    {
+      "path": "assets/crochet/lovebird-black-green-4.jfif",
+      "bytes": 68322,
+      "sha256": "7a5f0541e51d1506c5ee83a5a5b5bf291ef5c67023edf0b36334257c3095125d"
+    },
+    {
+      "path": "assets/crochet/lovebird-orange-1.jfif",
+      "bytes": 136023,
+      "sha256": "fec69b45907d95d8bddb2a93e4b798d4a6975086e19fa618610b75008a289310"
+    },
+    {
+      "path": "assets/crochet/lovebird-orange-2.jfif",
+      "bytes": 122911,
+      "sha256": "7376bf7027002129df2a49462b299bc524215bbb7128791b51d95264daed7905"
+    },
+    {
+      "path": "assets/crochet/lovebird-orange-3.jfif",
+      "bytes": 82338,
+      "sha256": "5e362d5e27896a13e12b48efa0a81256b36a83c79f483fbc4c05145bb52597ac"
+    },
+    {
+      "path": "assets/crochet/lovebird-orange-4.jfif",
+      "bytes": 70239,
+      "sha256": "d68354c6c67a069aca0ae90bd46a4e8220965e73f8b7818cdc8bde548f77b883"
+    },
+    {
+      "path": "assets/crochet/lovebird-pink-green-1.jfif",
+      "bytes": 138878,
+      "sha256": "b46a3bdbefcbe811c351286d8c8b542250ed3ecad1a16f8cc86bce2d8ca535ad"
+    },
+    {
+      "path": "assets/crochet/lovebird-pink-green-2.jfif",
+      "bytes": 193899,
+      "sha256": "77029d6ed144804f9736dcd057abc1082871ee0d24e9ca200b6ced094dfcf2b2"
+    },
+    {
+      "path": "assets/crochet/lovebird-pink-green-3.jfif",
+      "bytes": 88417,
+      "sha256": "0ca7b55624f9bae6b9a0dbfe129821404ea20c7a5a41528602b73b494d6f0564"
+    },
+    {
+      "path": "assets/crochet/lovebird-pink-green-4.jfif",
+      "bytes": 73366,
+      "sha256": "5f51bc3a5ffaa4d9c67207dc5c16bb31f10feb59e0aa839fe3e9d6a95387f6de"
+    },
+    {
+      "path": "assets/crochet/macaw-blue-gold-1.jfif",
+      "bytes": 115967,
+      "sha256": "62037c7e936d848a89c1a07175e4282d69de97434aa0a956dc7fd3b56c8a9c1b"
+    },
+    {
+      "path": "assets/crochet/macaw-blue-gold-2.jfif",
+      "bytes": 144235,
+      "sha256": "5e9134278e75767d69c5fb385439763c53acab4c1093f9e63195dee837a27d05"
+    },
+    {
+      "path": "assets/crochet/macaw-blue-gold-3.jfif",
+      "bytes": 97388,
+      "sha256": "9e31593142c2f31e38c3f8530bea2946df19287934304c75073a077876a87de1"
+    },
+    {
+      "path": "assets/crochet/macaw-blue-gold-4.jfif",
+      "bytes": 76036,
+      "sha256": "8c7651ebc6dd08248f759ad9ea1e7df20eef34f45961bca05a39f46b683bb9e8"
+    },
+    {
+      "path": "assets/crochet/macaw-hahns-blue-1.jfif",
+      "bytes": 266191,
+      "sha256": "f594fb17a85cfc4bc0b3e020a07d6f9edc3979ed5b42d711193cd1554cf42b90"
+    },
+    {
+      "path": "assets/crochet/macaw-hahns-blue-2.jfif",
+      "bytes": 266261,
+      "sha256": "0c318374165a25075061c808ac7ca914df26698d034fc6fd49e79ad6574053b6"
+    },
+    {
+      "path": "assets/crochet/macaw-hahns-blue-3.jfif",
+      "bytes": 109588,
+      "sha256": "9e0a178cd4c89d18588ce962701211b983d7c7e710edfc3dc42bc0fe87cabb66"
+    },
+    {
+      "path": "assets/crochet/macaw-hahns-green-1.jfif",
+      "bytes": 215313,
+      "sha256": "47c57b94a4e981fd0bd168dd17e726c6b7825d8e32fc7f3a5875a51c6aab837b"
+    },
+    {
+      "path": "assets/crochet/macaw-hahns-green-2.jfif",
+      "bytes": 106185,
+      "sha256": "6738cde1cbb7196e494c8a67c067856706909319f2e7b40260d9ec861273602b"
+    },
+    {
+      "path": "assets/crochet/macaw-hyacinth-1.jfif",
+      "bytes": 144129,
+      "sha256": "3c60a1c1dea34d95a9272cd7958f31e6938cf9f82c51410b2409ed93157a9b8a"
+    },
+    {
+      "path": "assets/crochet/macaw-hyacinth-2.jfif",
+      "bytes": 163114,
+      "sha256": "4b4c801a9acd0ded36d8874f438b47a67ed73b1f0c94a10608ec61ac4b67e12c"
+    },
+    {
+      "path": "assets/crochet/macaw-hyacinth-3.jfif",
+      "bytes": 102475,
+      "sha256": "40f5f28e7640d28c51e4d6a54ac8d13bc8f1354eae6ba44dace043f9587bb2f2"
+    },
+    {
+      "path": "assets/crochet/macaw-hyacinth-4.jfif",
+      "bytes": 78731,
+      "sha256": "3962fe04df23239a7d622f6425e64c28b9a1593a24075ce0cbc9623d41298224"
+    },
+    {
+      "path": "assets/crochet/macaw-scarlet-1.jfif",
+      "bytes": 128871,
+      "sha256": "a565af79117edd68e46d5bef134245cda13c8fc7a1750f6e9a69a48f25183cb2"
+    },
+    {
+      "path": "assets/crochet/macaw-scarlet-2.jfif",
+      "bytes": 130264,
+      "sha256": "40baa54ce71bb7deed6d5f815c856a76b865133a0c6d2f5e8eacf27fa7f26c26"
+    },
+    {
+      "path": "assets/crochet/macaw-scarlet-3.jfif",
+      "bytes": 101815,
+      "sha256": "4e7c932c79708931b6a4b45f4a5bcf36a0d0c4b8edbe34d395a6af7c1a03ef73"
+    },
+    {
+      "path": "assets/crochet/macaw-scarlet-4.jfif",
+      "bytes": 76842,
+      "sha256": "70cd5aafc92a0fac62481a050630694174f488a54271c40e646aa59d4b4252e0"
+    },
+    {
+      "path": "assets/crochet/mallard-duck-1.jfif",
+      "bytes": 111624,
+      "sha256": "7bebfee72db03dc3a21d8fe858a317fafd6241ef45de5c7cffd701c0340b8254"
+    },
+    {
+      "path": "assets/crochet/mallard-duck-2.jfif",
+      "bytes": 88051,
+      "sha256": "143eb0e5d63462fd293b9f865285b597628cbf1333e86b1cfb9cb506794dd9ea"
+    },
+    {
+      "path": "assets/crochet/mallard-duck-3.jfif",
+      "bytes": 65579,
+      "sha256": "36efe7bb9729246b00edec76a5d03b15558ccec0a3bbae6bb01ef5343a1ae3ec"
+    },
+    {
+      "path": "assets/crochet/monk-blue-1.jfif",
+      "bytes": 117578,
+      "sha256": "d00b41f368476f2cbd67ce5b7352fe461d599b5a2244a50c1239b3d82c118b52"
+    },
+    {
+      "path": "assets/crochet/monk-blue-2.jfif",
+      "bytes": 132562,
+      "sha256": "cc80dc409cff55deb1386a7f47c5a5c6faa15b8f9f2228636c102bde583bd29e"
+    },
+    {
+      "path": "assets/crochet/monk-blue-3.jfif",
+      "bytes": 81031,
+      "sha256": "1dc5e159291eb7d4ed889227782c2e86feb0f60f9d5edb55c027f3836f2cc3a8"
+    },
+    {
+      "path": "assets/crochet/monk-blue-4.jfif",
+      "bytes": 69895,
+      "sha256": "56c03452336c4baab8d0ca08e3f2f1b125b52ea215a131a48d19f5312d0a35e6"
+    },
+    {
+      "path": "assets/crochet/monk-green-1.jfif",
+      "bytes": 119409,
+      "sha256": "c92d6bf5f55afb6d1c141ff9cf4512fe2fd550af461cc964391988f9f5ecd039"
+    },
+    {
+      "path": "assets/crochet/monk-green-2.jfif",
+      "bytes": 140624,
+      "sha256": "8233a2aeec1438d6901a039f12cfac76eea871220ccaf0436de13c28f9e5d181"
+    },
+    {
+      "path": "assets/crochet/monk-green-3.jfif",
+      "bytes": 110227,
+      "sha256": "756bb953aa9f08f41694ba394bf8d0a3462aef80c393aed1d996dd1e4bb5ebfe"
+    },
+    {
+      "path": "assets/crochet/monk-green-4.jfif",
+      "bytes": 76374,
+      "sha256": "f4414657874744f7199678a0d519cd3fbd5136d3ff8b6a8e7c2a627eac0be036"
+    },
+    {
+      "path": "assets/crochet/owl-1.jfif",
+      "bytes": 103810,
+      "sha256": "2115be5c42536b61f3f881f023e002c61b09640bd06976f62266b9201e050672"
+    },
+    {
+      "path": "assets/crochet/owl-2.jfif",
+      "bytes": 74165,
+      "sha256": "dd63dc7ecc89f681fad9e0f45e30e4c0e071569aa0b11fe8c82c01d0be1858d5"
+    },
+    {
+      "path": "assets/crochet/owl-3.jfif",
+      "bytes": 58105,
+      "sha256": "976c8ed5ada841b8525b979bd2cfa166efc7f0276e62741463d87ddb53efa790"
+    },
+    {
+      "path": "assets/crochet/peacock-1.jfif",
+      "bytes": 116602,
+      "sha256": "3587a6daad0f63b2cc66a4ca7141ce4c45f706bac5ed0ef011df041964fabe31"
+    },
+    {
+      "path": "assets/crochet/peacock-2.jfif",
+      "bytes": 96987,
+      "sha256": "f6c07b3ee3cf3eb6a8bf7d377034b9f38646cb92e5a6f5e9f9f1ff6f471b23e1"
+    },
+    {
+      "path": "assets/crochet/peacock-3.jfif",
+      "bytes": 74179,
+      "sha256": "703645b2eb18e935e8919f73a3903bf865afe6df4254a53f37b14b8d3f85b8df"
+    },
+    {
+      "path": "assets/crochet/pigeon-1.jfif",
+      "bytes": 108238,
+      "sha256": "e21f1eca5263526047a0a731ab87d9b9cf198029ece162b242998e5b0983ba68"
+    },
+    {
+      "path": "assets/crochet/pigeon-2.jfif",
+      "bytes": 86435,
+      "sha256": "6d9b5e2e07032377fbc32ab10e39d5aecbb5aba604098535df4edb4bd8957f8b"
+    },
+    {
+      "path": "assets/crochet/pigeon-3.jfif",
+      "bytes": 63973,
+      "sha256": "64d14655065b03a58b9261c27cdf355db9253bbd7be67d6d9d7e98e57d3e1b71"
+    },
+    {
+      "path": "assets/crochet/rainbow-lorikeet-1.jfif",
+      "bytes": 128017,
+      "sha256": "94a357278601b7f5bcb9ec7e889f15637c39ed23dcbd2fd6b9f5f8058cb55a83"
+    },
+    {
+      "path": "assets/crochet/rainbow-lorikeet-2.jfif",
+      "bytes": 99935,
+      "sha256": "c44d5242a5a43c4e3a46ad3991d9c3e172e2f8bcfff14d03b36be78679094530"
+    },
+    {
+      "path": "assets/crochet/rainbow-lorikeet-3.jfif",
+      "bytes": 90522,
+      "sha256": "86537cc0651cbaa78523283572622eca34ef88928a0e90d583c39c660922a20d"
+    },
+    {
+      "path": "assets/crochet/rainbow-lorikeet-4.jfif",
+      "bytes": 74926,
+      "sha256": "113f117dad190e8af46396a3baf23648d3a1d519556fab551ab6b372d5cc07ce"
+    },
+    {
+      "path": "assets/crochet/ringneck-green-1.jfif",
+      "bytes": 113596,
+      "sha256": "4bf6a57ab02e068c2db96fe7f756ad40cff1ddbab094f8aca21a9864a8d473c7"
+    },
+    {
+      "path": "assets/crochet/ringneck-green-2.jfif",
+      "bytes": 164387,
+      "sha256": "3595342a5ba272b331bddf81198cf537ba8b714bdfc763452d2731966675f5de"
+    },
+    {
+      "path": "assets/crochet/ringneck-green-3.jfif",
+      "bytes": 88091,
+      "sha256": "ad3841c90a8b4b7490bd6c2f1bb6ae31cc3e5625d87a079d19081c229503b69a"
+    },
+    {
+      "path": "assets/crochet/ringneck-green-4.jfif",
+      "bytes": 73638,
+      "sha256": "57377c9b7ddb1cd99b458b10bb4db52e2e850260a7e3eddcb968402e5ce61e34"
+    },
+    {
+      "path": "assets/crochet/ringneck-purple-1.jfif",
+      "bytes": 116354,
+      "sha256": "31f59cba73689f4b8a0bceed97a555c5398ca4d02542b9c6cd5cfd5f2b199d1b"
+    },
+    {
+      "path": "assets/crochet/ringneck-purple-2.jfif",
+      "bytes": 126875,
+      "sha256": "e6daabaccf919ba9d0f54ad5d2b2999419efc3dc5e91ca07488456d405b49b68"
+    },
+    {
+      "path": "assets/crochet/ringneck-purple-3.jfif",
+      "bytes": 90404,
+      "sha256": "4022c110267bc26cab8623e4861f39a17b46dd40d4359a735b526e900dce300a"
+    },
+    {
+      "path": "assets/crochet/ringneck-purple-4.jfif",
+      "bytes": 72316,
+      "sha256": "31f6e7d066b461e26d86f881d8e91bd93fcd75d25e77f4a304dbbf776606552b"
+    },
+    {
+      "path": "assets/crochet/ringneck-yellow-1.jfif",
+      "bytes": 108660,
+      "sha256": "7d64439a73fe951d2db83985d4c7d41224b9e8556c94415a73336df1a87d0eab"
+    },
+    {
+      "path": "assets/crochet/ringneck-yellow-2.jfif",
+      "bytes": 137175,
+      "sha256": "f946bd9d5c75a6140b3f52a079c083b38b71f4c768cc313d2b58a0a3fff9d5a3"
+    },
+    {
+      "path": "assets/crochet/ringneck-yellow-3.jfif",
+      "bytes": 64743,
+      "sha256": "3bc2c0897e39363fa52158c802cf65b0fa13d72775ca9b6191d8b0de20a876f9"
+    },
+    {
+      "path": "assets/crochet/ringneck-yellow-4.jfif",
+      "bytes": 66469,
+      "sha256": "f010b1ebcdf3b4d165b48b59943cffb5ed4a037d01ada17cf8a447e9d5657641"
+    },
+    {
+      "path": "assets/crochet/shima-enaga-1.jfif",
+      "bytes": 93547,
+      "sha256": "2cdbfcddef7441b1774de7daa28ce78a50b790b342668c5663df8e7f235d5b38"
+    },
+    {
+      "path": "assets/crochet/shima-enaga-2.jfif",
+      "bytes": 63497,
+      "sha256": "71dabc6d3e29de66cdca3487f48b45df44975bd997bd16fcb62bbf23da46e5b9"
+    },
+    {
+      "path": "assets/crochet/shima-enaga-3.jfif",
+      "bytes": 59616,
+      "sha256": "cbca300f558dd6d49fc8d5e5cd93ca1de65f3b259118e223aeea9fe69d3672ae"
+    },
+    {
+      "path": "assets/crochet/sparrow-1.jfif",
+      "bytes": 111752,
+      "sha256": "47c25cc715c46984fa657a05b3545da2290ccd49d543cb8edb16a28b7f4764a7"
+    },
+    {
+      "path": "assets/crochet/sparrow-2.jfif",
+      "bytes": 79629,
+      "sha256": "c0449307043486522ebcec8d609a49137a9d46471c8c837d4fcf9844473d7898"
+    },
+    {
+      "path": "assets/crochet/sparrow-3.jfif",
+      "bytes": 59258,
+      "sha256": "5b5bc3d67c942196ef6c2cbdd3fcf4c86bb6a2fb99d11315f6e6ab3aec1731ac"
+    },
+    {
+      "path": "assets/crochet/sparrow-female-1.jfif",
+      "bytes": 105395,
+      "sha256": "537a37c409055da5055a27c10c051ad116e1c45b0c66c98b69f65236e02c849c"
+    },
+    {
+      "path": "assets/crochet/sparrow-female-2.jfif",
+      "bytes": 73262,
+      "sha256": "d79366e63e091c3f71974b70e99a3e4d35f5a2349081af45f78477ee4d9f3959"
+    },
+    {
+      "path": "assets/crochet/sparrow-female-3.jfif",
+      "bytes": 64962,
+      "sha256": "b5d428046458d097cb8a4bf04249cbe06a478d1cea3f7356b7d90e01bdff4c25"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-1.jfif",
+      "bytes": 106787,
+      "sha256": "9cd9fdf1a22395a1841f129f7655328c168c7dabee8a422e999bc5a45cf586c1"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-10.jpg",
+      "bytes": 262902,
+      "sha256": "e05b72b3e4a7239a5bb0539c7dc0bb3445edb5a47b958f1a0a0f85a68a350323"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-11.jpg",
+      "bytes": 316277,
+      "sha256": "f9daf1d57b450fb26df929c291ae0cbe8207ff5290a9807b1c346e554d3d737f"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-12.jpg",
+      "bytes": 278317,
+      "sha256": "3db5664add788ffe0635e8e256d4b93d69def2d8e34f00bfe50dabe99fa21200"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-13.jpg",
+      "bytes": 209635,
+      "sha256": "413496bac1b620de9f68fdaf760ce37fe36d28facb25ce31d4e61b21e8bb41ef"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-14.jfif",
+      "bytes": 129272,
+      "sha256": "1f7bf92554d7eb2da95b2606886676d526bb6c26fd83920ee232b603451a8a7a"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-15.jfif",
+      "bytes": 92584,
+      "sha256": "53d256af3e48e86d7341ecbda82cd2486550810657b33e4ca2d1435bbac8f81e"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-16.jfif",
+      "bytes": 91978,
+      "sha256": "2828221d11ad84bcc6a65ae047f1a8f5ce8b0ab2e77b17a06437ffcf0f37d948"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-2.jfif",
+      "bytes": 160804,
+      "sha256": "fc6ed06805f16c128c0ab9cd9ea8d868ca6c938f6bc9edef6f656612b7848fbd"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-3.jfif",
+      "bytes": 93600,
+      "sha256": "c00d6955db880baa411239505e79e910654dec94d9b3052db0f5b4b1e2944dab"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-4.jfif",
+      "bytes": 75517,
+      "sha256": "fb2c40d5fe5449d5d874d3341e5d5c3ff4fbdc87d5a72ce6aa59dd368df06e23"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-5.jpeg",
+      "bytes": 345418,
+      "sha256": "f0fe1aad95e616f75d352ef5fc09f25ccbce2a2b47314e3ffca4672ac65b3298"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-6.jpeg",
+      "bytes": 377263,
+      "sha256": "7d6f7c1341a1aef41324b98811cabaee1ce2f457c1f113743ce3bae5e09fac6c"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-7.jpeg",
+      "bytes": 377003,
+      "sha256": "083cf33a992dd21cc539a0b21c939d7fa804868c06f5fd50713f94457791f663"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-8.jpeg",
+      "bytes": 393448,
+      "sha256": "4abfb4b06141e0c474f63d1fb0f6154ac4d0b224fa3038d283e870b5d23546b3"
+    },
+    {
+      "path": "assets/crochet/sun-conure-crochet-9.jfif",
+      "bytes": 92242,
+      "sha256": "d759d9b66774062ce8fb81a1a26dbfdd66d49422d1d2d9cde283ce50beae6527"
+    },
+    {
+      "path": "assets/crochet/toucan-1.jfif",
+      "bytes": 101627,
+      "sha256": "1929dcb73e7619b4b8759c603c8deebc5a79429435a256c446ee2b5fa55d2f36"
+    },
+    {
+      "path": "assets/crochet/toucan-2.jfif",
+      "bytes": 80069,
+      "sha256": "aaabd261eb6cb9776bdf1cca94f9b9d7d92b31a028b2aabf6f463bec6634e9b8"
+    },
+    {
+      "path": "assets/crochet/toucan-3.jfif",
+      "bytes": 63123,
+      "sha256": "b2704629ba53fce4217d5a6d0ddef9ddbce3c647daed64bdb48a269a6c25e298"
+    },
+    {
+      "path": "assets/crochet-cockatiel-collection.jpg",
+      "bytes": 402512,
+      "sha256": "ea677167307316edf1b51525d88383d71957f3de6697c015f256bbf1763cd643"
+    },
+    {
+      "path": "assets/crochet-cockatiel-details.jpg",
+      "bytes": 129699,
+      "sha256": "28bba08cf4d168ee4c62a0d66063dd0c31744bd327b6294114927b5a95d31976"
+    },
+    {
+      "path": "assets/crochet-cockatiel-hanging.jpg",
+      "bytes": 411180,
+      "sha256": "4d521d32b376bb6acd38d752f1217cb471c27616c4ca377750fe6cb532432dea"
+    },
+    {
+      "path": "assets/crochet-cockatiel-pink-bloom.jpg",
+      "bytes": 623839,
+      "sha256": "d0ef580fa543711759695c99c46ccb411b9de48f93c65337bbfe9eceb894d13f"
+    },
+    {
+      "path": "assets/crochet-cockatiel-pink-leaves.jpg",
+      "bytes": 443505,
+      "sha256": "ffa307b74a90a4eeeed44990843b66430b60f3d54ffa9c7805574abe46f647b2"
+    },
+    {
+      "path": "assets/crochet-sun-conure-autumn-leaves.jpg",
+      "bytes": 665675,
+      "sha256": "a98aec63830bf08577a9192ffd0bd04357b36e191ea046105afee6e8c885eccb"
+    },
+    {
+      "path": "assets/crochet-sun-conure-collection.jpg",
+      "bytes": 484720,
+      "sha256": "a961b6fa45895f7e147b4655eecffabbaaf15005858ff239af59184f85c13fab"
+    },
+    {
+      "path": "assets/crochet-sun-conure-details.jpg",
+      "bytes": 147449,
+      "sha256": "c6a460dd879d961ead53a5ac2510cd3f35768a79a8f27feba7c68f6459ca31d4"
+    },
+    {
+      "path": "assets/crochet-sun-conure-hanging.jpg",
+      "bytes": 513502,
+      "sha256": "081fb3486e961198e00b682aecd048198be98bbcba02f9b9c97c8c70fc5fde1b"
+    },
+    {
+      "path": "assets/crochet-sun-conure-orange-flowers.jpg",
+      "bytes": 429354,
+      "sha256": "5e12e66cadf7fbcaed3b71ad61c4348ad2fca2f3f0a0106c8c431e4178818ed7"
+    },
+    {
+      "path": "assets/daily-mixed-30.png",
+      "bytes": 577074,
+      "sha256": "ec9b0630122977b8fe7ae6a7f278b4439a60b421cccfbeee1055a30f60394596"
+    },
+    {
+      "path": "assets/daily-mixed-howto.png",
+      "bytes": 722977,
+      "sha256": "2dd06687610ba662e57e0bed674e4c3f2278d38a765fcf18c9e30764540fcf98"
+    },
+    {
+      "path": "assets/daily-mixed-intro.png",
+      "bytes": 669004,
+      "sha256": "b3e464f6f895fafd4fde4f15f75b3c86b49385f7f954bef895f4f4e0e4801a85"
+    },
+    {
+      "path": "assets/daily-mixed-routine.png",
+      "bytes": 703801,
+      "sha256": "44fb4afd10fc1659349f4efabb57dca2c1c15ef35d72698aabe0f66982b05774"
+    },
+    {
+      "path": "assets/daily-mixed-sachet.jpg",
+      "bytes": 87647,
+      "sha256": "818e33a2aa282ed5ab7544afad950430ed493e42b9fa6cf5658f8444e5a13f53"
+    },
+    {
+      "path": "assets/daily-mixed-sizes.jpg",
+      "bytes": 224268,
+      "sha256": "c28ef00da65170e45700a2baf8059de567aebdcfcfb49724e0b4561e2744ae20"
+    },
+    {
+      "path": "assets/favicon.png",
+      "bytes": 3015,
+      "sha256": "d63f8189b00fae48b828c0a5b30de882641c5c1706f32b0f9ef183a1732cee52"
+    },
+    {
+      "path": "assets/fonts/Zyzol-Bold.otf",
+      "bytes": 351444,
+      "sha256": "aa1d01e986375ac361a224a8441ea7088dcc6012a5cad934cf7cd6258df70b56"
+    },
+    {
+      "path": "assets/fonts/Zyzol-Outline.otf",
+      "bytes": 157692,
+      "sha256": "958e31f332b6a909b35a402fea7fc0e178aba5ebda6dd029ed6e37effd10c42d"
+    },
+    {
+      "path": "assets/fonts/Zyzol-Round.otf",
+      "bytes": 75384,
+      "sha256": "d426d9367a667134646b0abf73338fe547c84a146217e2128cecec7c61a2b531"
+    },
+    {
+      "path": "assets/fonts/Zyzol-Shadow.otf",
+      "bytes": 267240,
+      "sha256": "3b986556ab368669e4f6df674740e4bc1f8d95eedcd05bf73a60347dc8f0f036"
+    },
+    {
+      "path": "assets/fonts/Zyzol.otf",
+      "bytes": 273176,
+      "sha256": "59148e76fe01034125195d9ef7b4df83d4ac63fadeadc16f65db5978a86f9ecc"
+    },
+    {
+      "path": "assets/hats/cockatiel-hat-1.jpg",
+      "bytes": 345260,
+      "sha256": "3251e695e06a299680048d31ea708a5649fab5a7a982cc74a80a9f356bbf3905"
+    },
+    {
+      "path": "assets/hats/cockatiel-hat-2.jfif",
+      "bytes": 107766,
+      "sha256": "ff2ca17c5d539060ef39130f63b91748f33b138c758a64c76d1c5d9564267c23"
+    },
+    {
+      "path": "assets/hats/cockatiel-hat-3.jfif",
+      "bytes": 115783,
+      "sha256": "51616c5bf7e98499cce5a2b2ca1bc81c8e6d3a8547a68aae67ff59e3315b662a"
+    },
+    {
+      "path": "assets/hats/cockatiel-hat-4.jfif",
+      "bytes": 112761,
+      "sha256": "c188e0cb5444cbe3c580dcf81dc4c9f3c87526fc3b20b17dee59dd04ea4c3105"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-1.jpg",
+      "bytes": 455106,
+      "sha256": "785389e999061bad1497eb72fea78cdef245570b6f7bdccb6bfe8c9acd5136a4"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-2.jpg",
+      "bytes": 320718,
+      "sha256": "ea1946f3652b5881784748a89afe26ddbcc6aa1706939b4c712a6de43eb730be"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-3.jpg",
+      "bytes": 310119,
+      "sha256": "372722d319a45b2604c72cba140f80dd25395f94a1b268e9b5fa1b54c18b5917"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-4.jpg",
+      "bytes": 327689,
+      "sha256": "c234689b03ff68710dae1f1391be9d8b9873eb7c8955f4141b4dad37e7611305"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-5.jpg",
+      "bytes": 373244,
+      "sha256": "cdc1ad5635c8ad958530a81158883ed4f83fa1684f0fb429259a144a2b8e8db8"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-6.jpg",
+      "bytes": 254048,
+      "sha256": "353cf0f6b40fed049065925a102bc38ba2d539925a00358f71e31827a87c4adc"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-7.jpg",
+      "bytes": 484822,
+      "sha256": "7b0c49f2382445f0d977e27279a06e912b1014d7e413c452a6f3ac6274893fd2"
+    },
+    {
+      "path": "assets/hats/sun-conure-hat-8.jpg",
+      "bytes": 345241,
+      "sha256": "c48be98ab65f3a2731e88c336b4b8318928e6194b6ea99592be76c06be04ab1b"
+    },
+    {
+      "path": "assets/hero-cloud.png",
+      "bytes": 213196,
+      "sha256": "8657be53c94d41d7fb4a00964fc4fd05cc153eca9ec2e87e71cc73fdaa3af435"
+    },
+    {
+      "path": "assets/hero-cloud.webp",
+      "bytes": 172232,
+      "sha256": "9f93b95758f7037ccfdb648e03c08c87672d3f2ea5c6f9342590e2f410bdfb4c"
+    },
+    {
+      "path": "assets/home-closing-bench-20261106.png",
+      "bytes": 865849,
+      "sha256": "fccdf9ca79581f4f5f63e2a0c7296fb513183ec5db349e16f3f522374a2b9607"
+    },
+    {
+      "path": "assets/home-cover.png",
+      "bytes": 1674154,
+      "sha256": "bd5f49d98d1d3b5ec66d8d1433adefec906632f62b2097ef6a38ea392800cb9b"
+    },
+    {
+      "path": "assets/home-cover.webp",
+      "bytes": 39520,
+      "sha256": "6d90b02adb9e66c8e6fc852f6f8fe73ca6094c05117fd196e1b2d5d8c0455228"
+    },
+    {
+      "path": "assets/home-explore-school-20261019.png",
+      "bytes": 763666,
+      "sha256": "d3f63697135f8a5ac2a56e627c7ef89310e6fff2adcb64baae1abbfd2f6e4ad5"
+    },
+    {
+      "path": "assets/home-explore-school-20261019.webp",
+      "bytes": 581806,
+      "sha256": "ba90fcc59e7aeb27c4c89a1da45a78ae5cd444ff0e7cddf93b50ae39babca827"
+    },
+    {
+      "path": "assets/home-explore-shop-20261019.png",
+      "bytes": 809416,
+      "sha256": "ad882b5e6114ffac68928e546a5bf322e3b28485af35bf241395af19d91781cd"
+    },
+    {
+      "path": "assets/home-explore-shop-20261019.webp",
+      "bytes": 578662,
+      "sha256": "a4d1c803e6b4fb85e50ba45fc4201e8a502eb5c02470bc26aacc30f290999921"
+    },
+    {
+      "path": "assets/home-explore-stories-20261019.png",
+      "bytes": 816557,
+      "sha256": "9a0bfe2c25aa80dc45b84ad430f2a5817401147985a1dd0082b8a603e3bbff27"
+    },
+    {
+      "path": "assets/home-explore-stories-20261019.webp",
+      "bytes": 610596,
+      "sha256": "22b6101e223938a61c34d6e2aa26d45c3b49009dcebfa63beb3f4cb1824bbff0"
+    },
+    {
+      "path": "assets/home-friends-branch-20261019.png",
+      "bytes": 320117,
+      "sha256": "af24f0581797f4676c661d0dcb797a4d879b10449a6e13dffd119a01c61c684c"
+    },
+    {
+      "path": "assets/home-friends-branch-20261019.webp",
+      "bytes": 332876,
+      "sha256": "49b9d56b0e9837b478058e868321de0544e4458a825432a5745ff97f39875062"
+    },
+    {
+      "path": "assets/home-village-layer-before-sign-edit.png",
+      "bytes": 873344,
+      "sha256": "0d3f190c300a2cbcbb3fef954a30de70777bbd9dc0d44e8189a5365bce540604"
+    },
+    {
+      "path": "assets/home-village-layer.png",
+      "bytes": 835468,
+      "sha256": "cf4e0c73820e3cc5fe80829d8157993fb84a5ade5dee0bd4a7fd782b74519583"
+    },
+    {
+      "path": "assets/home-village-layer.webp",
+      "bytes": 314584,
+      "sha256": "b18792485c2aa7667533dd7ef3e2710f4972c58dc1d7b6ec575368c147b4755c"
+    },
+    {
+      "path": "assets/keychains/keychain-0.jfif",
+      "bytes": 189622,
+      "sha256": "be4d243964110f8f04f868ce8e2a5e48f9b857d17ba214895bc71c90f9395554"
+    },
+    {
+      "path": "assets/keychains/keychain-1.jfif",
+      "bytes": 188532,
+      "sha256": "8f9dcb2dd6d3fe1265487132b7a2780431c66207bee3ab4c888507dd08b6697b"
+    },
+    {
+      "path": "assets/keychains/keychain-2.jfif",
+      "bytes": 205590,
+      "sha256": "eee846353baec1bff478942ac7495d0134f8c7ebb517a141b47028279fdddc87"
+    },
+    {
+      "path": "assets/keychains/keychain-3.jfif",
+      "bytes": 198728,
+      "sha256": "7b01ac3c9cabaed243f4fc08a164f1edc10d5d0e6e6493b9de2ca00db299742b"
+    },
+    {
+      "path": "assets/keychains/keychain-4.jfif",
+      "bytes": 197213,
+      "sha256": "a4e484f65e513992be5d38a6adacb18e5be15630bde67df6ba99d4422fc578dc"
+    },
+    {
+      "path": "assets/keychains/keychain-5.jfif",
+      "bytes": 202813,
+      "sha256": "6c442b985851785008a78f638e491a5e316d743de1b29420d312902806ea718d"
+    },
+    {
+      "path": "assets/keychains/keychain-6.jfif",
+      "bytes": 194839,
+      "sha256": "b5148c85e07ef8a87d54784d3dc839d003ae7e5c35c44d14c76b3cf26860fbab"
+    },
+    {
+      "path": "assets/keychains/keychain-7.jfif",
+      "bytes": 205083,
+      "sha256": "36b2bccd56f464535c1d8d95bfd62675b35ed8b3a6db2fcfa913b100c5710c14"
+    },
+    {
+      "path": "assets/keychains/keychain-8.jfif",
+      "bytes": 189474,
+      "sha256": "4626499523cf9002f49d186b693e9408418e7b503a5fa5771805d2bc142a779c"
+    },
+    {
+      "path": "assets/learn-cleaning.png",
+      "bytes": 806733,
+      "sha256": "70dc2dbfe8cb64615e4da5b5d5e6cf7cd9704f046767607fb8900d1b099c3f0e"
+    },
+    {
+      "path": "assets/learn-cleaning.webp",
+      "bytes": 238786,
+      "sha256": "06c800ec353ee9d9a88491695408cea3ead218bc84b882b68fc69613f26cf07f"
+    },
+    {
+      "path": "assets/learn-cockatiel-cage-v2.png",
+      "bytes": 747128,
+      "sha256": "e5665935680090155ddd37511a0c817f3868baae69a1731ca92a7395dc406439"
+    },
+    {
+      "path": "assets/learn-cockatiel-cage-v2.webp",
+      "bytes": 243862,
+      "sha256": "e0528625dd1feb048b14cf4d34462da1b7875d1f7d65b2ebe87eb134d60e0d36"
+    },
+    {
+      "path": "assets/learn-cockatiel-eggs-v1.png",
+      "bytes": 810629,
+      "sha256": "0f07930a1462c61def432027ad84bc30100b9fc3ff0190aabc826aa250eec98d"
+    },
+    {
+      "path": "assets/learn-cockatiel-eggs-v1.webp",
+      "bytes": 258898,
+      "sha256": "e59a12bf2ec266489660aeb476c4bb0d3acf55fb7ddd56d97f02fbbda3d6cfdd"
+    },
+    {
+      "path": "assets/learn-cockatiel-health-v2.png",
+      "bytes": 809886,
+      "sha256": "a150b11a8ee13ba36134c99e3c17cdc66a40ba90b7063b1783ea6ffdc649bbdb"
+    },
+    {
+      "path": "assets/learn-cockatiel-health-v2.webp",
+      "bytes": 257442,
+      "sha256": "a5bcbaa3085a4a2635f759f33110f14431a9b6f485aed65829b8840b21650a36"
+    },
+    {
+      "path": "assets/learn-cockatiel-home-safety-v2.png",
+      "bytes": 749334,
+      "sha256": "f226ba28dc5dfb2b12ae52e7accbc5a8dd6079970e7e823f5fc21b50e29aba49"
+    },
+    {
+      "path": "assets/learn-cockatiel-home-safety-v2.webp",
+      "bytes": 192796,
+      "sha256": "ab785057da08c45d168d32ac04818125b2baff9841761fd66456edd2f48c8e1f"
+    },
+    {
+      "path": "assets/learn-cockatiel-leg-band-v1.png",
+      "bytes": 664677,
+      "sha256": "9395a5976ade89b8d4341cb7355a4ed7ca152ad4e09d2966d2115569c7ad1c4d"
+    },
+    {
+      "path": "assets/learn-cockatiel-leg-band-v1.webp",
+      "bytes": 189362,
+      "sha256": "eb5b0d920cbbd28c59d6b5d3ba4c78ae7b36f1ecd1209b0ac0a95cf544af467c"
+    },
+    {
+      "path": "assets/learn-cockatiel-trust-v2.png",
+      "bytes": 768365,
+      "sha256": "c6e686668e7a59bfb02e7de016a45bfad7d445566035c9bba4150beb06e80d70"
+    },
+    {
+      "path": "assets/learn-cockatiel-trust-v2.webp",
+      "bytes": 213114,
+      "sha256": "fc46fc393866c851e43f35be5c0010fc5f1fc0bedb192987011fc6a90bde6f78"
+    },
+    {
+      "path": "assets/learn-equipment-check.png",
+      "bytes": 712085,
+      "sha256": "82cee0a543dd7772bdc4e490c93c53a3cbede830f856be23cbdb7fbec87956ad"
+    },
+    {
+      "path": "assets/learn-food-types.png",
+      "bytes": 743927,
+      "sha256": "884f31691f3db491f851cb8021ffe7c190e51b59fec878f123ae1137e9413ec8"
+    },
+    {
+      "path": "assets/learn-food-types.webp",
+      "bytes": 221832,
+      "sha256": "fde39e680f13407493d18abb0a3877f346b51b763d12c53d67064520db354dc4"
+    },
+    {
+      "path": "assets/learn-foraging.png",
+      "bytes": 687457,
+      "sha256": "a3d1be40cb1726e51523ca2264f4ecadae3f7d88e6204d7759392612fffa3097"
+    },
+    {
+      "path": "assets/learn-foraging.webp",
+      "bytes": 170890,
+      "sha256": "197e7d36770fdce6a39d2be6a30867c11859fb9bfb1ab7e099aefbd19aad2b28"
+    },
+    {
+      "path": "assets/learn-home-safety-room-v1.png",
+      "bytes": 739255,
+      "sha256": "0713b36a260df2dde793d61dbe7475a5f4a1239b754107b664fbd6de5115cc42"
+    },
+    {
+      "path": "assets/learn-home-safety-room-v1.webp",
+      "bytes": 227410,
+      "sha256": "7d737c0830e7d53cd9c7b7cf4f854accdd3521b833a58b7b305ffc3efebf2121"
+    },
+    {
+      "path": "assets/learn-sleep.png",
+      "bytes": 674548,
+      "sha256": "403af9b149d869128a670d665d29525325f092a4a8f736c9baa9776e71811571"
+    },
+    {
+      "path": "assets/learn-sun-conure-cage-v1.png",
+      "bytes": 801920,
+      "sha256": "f7f237350068c8bf087cb5baf9513841dab2429314828a84c61d0dffd89337a9"
+    },
+    {
+      "path": "assets/learn-sun-conure-cage-v1.webp",
+      "bytes": 264128,
+      "sha256": "2079afe11775536b70e83fb8b8b479fb41db8de0d763d7169fd11509aa1bf945"
+    },
+    {
+      "path": "assets/learn-sun-conure-cover-v1.png",
+      "bytes": 712223,
+      "sha256": "dc8d9187f3f5bc6ac64387836f14b4344af7d45a01ba9b81f07cf4d50f46da33"
+    },
+    {
+      "path": "assets/learn-sun-conure-cover-v1.webp",
+      "bytes": 200640,
+      "sha256": "7043c3f595124bf911a2226916129791a8d69e3668784646dcfaeeb994913de6"
+    },
+    {
+      "path": "assets/learn-sun-conure-food-v1.png",
+      "bytes": 677807,
+      "sha256": "5563c7cc6dc6dd653ddc28ef11e9d4719b235420b2afd1fd3745db6b6f288bdc"
+    },
+    {
+      "path": "assets/learn-sun-conure-food-v1.webp",
+      "bytes": 206368,
+      "sha256": "590d19d72522e1911e5ba2cd7f47d98ed9d65fd5623caed40a61afd6e6dfb104"
+    },
+    {
+      "path": "assets/learn-sun-conure-foraging-v1.png",
+      "bytes": 665260,
+      "sha256": "259deed8c101d07a5f9ea7883e4d2da757526499205687added767f6eecabd5b"
+    },
+    {
+      "path": "assets/learn-sun-conure-foraging-v1.webp",
+      "bytes": 174604,
+      "sha256": "5e472c300e896e0bd9336cfba0bec57afe31f59431b37dece70f4601dd2f5334"
+    },
+    {
+      "path": "assets/learn-trust.png",
+      "bytes": 775661,
+      "sha256": "d11979e78c27f1adc96dfd11ab2cfcb2db643a7279e381c5c0097dff7a94b480"
+    },
+    {
+      "path": "assets/learn-trust.webp",
+      "bytes": 176814,
+      "sha256": "b571e4d0d35b837f3cde0ffbfe9ae3fdfa5c4d290bf581ec6ec8a5c5ea66f025"
+    },
+    {
+      "path": "assets/mascot-raptor-wide-20261111.webp",
+      "bytes": 201550,
+      "sha256": "5e88cd5424ec410f6b968387ea26788136fca84f47473256a05816fed3449593"
+    },
+    {
+      "path": "assets/mascot-raptor.png",
+      "bytes": 304150,
+      "sha256": "9a50f1c264a3453d61c5756231880a9361c6a7a3b0fefed7649e722fb13fe287"
+    },
+    {
+      "path": "assets/mascot-raptor.webp",
+      "bytes": 171438,
+      "sha256": "92519b05b9dd3c38adf26299ebf5c15e197712ab158b49a4c751dd36241b0323"
+    },
+    {
+      "path": "assets/mascot-udon.png",
+      "bytes": 306688,
+      "sha256": "894ca2fa4511e16f0c6b5bb7377493b41b8d817024bc91910e9d9caff6a5d4d6"
+    },
+    {
+      "path": "assets/mascot-udon.webp",
+      "bytes": 144464,
+      "sha256": "713f64b00a1e174593dbe79bd854be9cab1922f96929a39564554412c2f69561"
+    },
+    {
+      "path": "assets/pouches/pouch-0.jfif",
+      "bytes": 52960,
+      "sha256": "d70cf08bfbcaa8dd0f6a4fd77d6b5c863b1b60b06cbbc98687c7df5f64f8df94"
+    },
+    {
+      "path": "assets/pouches/pouch-1.jfif",
+      "bytes": 202693,
+      "sha256": "ab265efe160f320c25846f8ee1c9e665ba2594832878ec071945e558c8450a57"
+    },
+    {
+      "path": "assets/pouches/pouch-10.jfif",
+      "bytes": 101317,
+      "sha256": "98957b8b93b67e458039f80a29dad90b5d5a2f060031816caba76364a52e5ec6"
+    },
+    {
+      "path": "assets/pouches/pouch-11.jfif",
+      "bytes": 107838,
+      "sha256": "c1ac7224fd984e084d2fe0b355707d96d8938e26bc25d55d899bde66c52f17b3"
+    },
+    {
+      "path": "assets/pouches/pouch-12.jfif",
+      "bytes": 196687,
+      "sha256": "a2cf6871b6226e1d51035cc881eea2c795c0d75d1c3c2b60769e35fe8a0cdb68"
+    },
+    {
+      "path": "assets/pouches/pouch-13.jfif",
+      "bytes": 51210,
+      "sha256": "24885394722e1d53cd83b2f7feb693acd39915ecb88830fa265b8810a0c9026d"
+    },
+    {
+      "path": "assets/pouches/pouch-14.jfif",
+      "bytes": 106431,
+      "sha256": "84ee36c1d992890bfae3ed040a2dbf1d64812e387d6be0d89087055767aa4355"
+    },
+    {
+      "path": "assets/pouches/pouch-15.jfif",
+      "bytes": 111766,
+      "sha256": "481a92db9e1f5002b1765871cb4af978181ecf0f65201a51416f8f0783d5e9d9"
+    },
+    {
+      "path": "assets/pouches/pouch-16.jfif",
+      "bytes": 55398,
+      "sha256": "e92b722c31d35f7ac6c19f70c7a7c435c2553f0601c301091687b948f4606290"
+    },
+    {
+      "path": "assets/pouches/pouch-17.jfif",
+      "bytes": 87874,
+      "sha256": "aa21cf036f2585ebd6ba906e497b59625ff8b6115e0b994f38781620be009128"
+    },
+    {
+      "path": "assets/pouches/pouch-18.jfif",
+      "bytes": 176657,
+      "sha256": "6ea647b31b607f0a0324ec614212ec2e9786dae8e8e271802f96e3ff850b6430"
+    },
+    {
+      "path": "assets/pouches/pouch-19.jfif",
+      "bytes": 116534,
+      "sha256": "7b25ec4b8e0d9387adef1ccea417680c476b45e60b273bdd8c4d0e3e17fd3532"
+    },
+    {
+      "path": "assets/pouches/pouch-2.jfif",
+      "bytes": 127952,
+      "sha256": "42ca0aa405624e06a8a1f4bb369c5fd59cdef5eff5bee907347545c274184279"
+    },
+    {
+      "path": "assets/pouches/pouch-20.jfif",
+      "bytes": 173726,
+      "sha256": "da40a95f8540cb4ec7933595dd4c936a5e250f42a764b7483e1c88467e12059e"
+    },
+    {
+      "path": "assets/pouches/pouch-21.jfif",
+      "bytes": 115396,
+      "sha256": "454ec7dbdde2dab6ac3e118dc9111b363195b359fee835664ac55b70e5156819"
+    },
+    {
+      "path": "assets/pouches/pouch-22.jfif",
+      "bytes": 109204,
+      "sha256": "93f93e0b0ee73291b0da8f81c0918f4ff5ac3d5b1a951383232c719e2459a42d"
+    },
+    {
+      "path": "assets/pouches/pouch-23.jfif",
+      "bytes": 44855,
+      "sha256": "6a9a2c9146ad93d7da1a2f7ee3f6d781378677886c3038ac5eb99a43d9798e74"
+    },
+    {
+      "path": "assets/pouches/pouch-24.jfif",
+      "bytes": 115972,
+      "sha256": "532a209357958c447db1bdaac84340a98e1ffeefaa2b64f50da2a36d6cf5c798"
+    },
+    {
+      "path": "assets/pouches/pouch-25.jfif",
+      "bytes": 97154,
+      "sha256": "0a49ce8fad209cd0af8e44de6ed9d42ade33f05602543bdb57d597ad9344df32"
+    },
+    {
+      "path": "assets/pouches/pouch-26.jfif",
+      "bytes": 46048,
+      "sha256": "3def011dc2b5bf3e73e20845f4c6055d72d4c081c2fff828062ac4239e90c18a"
+    },
+    {
+      "path": "assets/pouches/pouch-27.jfif",
+      "bytes": 112526,
+      "sha256": "ff307b5a6d0f07fd51ac098447e7d9e106dd86e3b59eb3d3c530bf9e6cd06eb3"
+    },
+    {
+      "path": "assets/pouches/pouch-28.jfif",
+      "bytes": 85940,
+      "sha256": "99a27c857eb72bca66af4c3ef9e5f02716d42ee77333cbf84b577dfec899d445"
+    },
+    {
+      "path": "assets/pouches/pouch-29.jfif",
+      "bytes": 171127,
+      "sha256": "e08b2ead02d5310bed05562612efeeb02353eb390739fa0adc883283a01bd1f8"
+    },
+    {
+      "path": "assets/pouches/pouch-3.jfif",
+      "bytes": 131962,
+      "sha256": "6ac13cb6c20c81d0ec8c41fbbe599ce5bd6280e426b50c38dbdccf7a73e71051"
+    },
+    {
+      "path": "assets/pouches/pouch-30.jfif",
+      "bytes": 135052,
+      "sha256": "2d7450be0fdc43dca12d6810fd0f197777e8d8385a3e4be93a6d57ff9d6b1168"
+    },
+    {
+      "path": "assets/pouches/pouch-31.jfif",
+      "bytes": 118852,
+      "sha256": "061c71fdc991cb5f400083bd07939d8662d93f30f27bf1ef980d0099b06ea0b9"
+    },
+    {
+      "path": "assets/pouches/pouch-32.jfif",
+      "bytes": 55297,
+      "sha256": "037438cd9df510e383cf21a36607d20db8f600fd05d6d3ef619cdbaaf852d049"
+    },
+    {
+      "path": "assets/pouches/pouch-33.jfif",
+      "bytes": 195924,
+      "sha256": "c85b2826094ff94f27efbbf9e5b76a7268f2979136ce803a93f7d6830fd592d3"
+    },
+    {
+      "path": "assets/pouches/pouch-34.jfif",
+      "bytes": 119623,
+      "sha256": "fa5d0d827217a38224eaf6e7dd5097795c557d58308c9d46bc48dde604d7105c"
+    },
+    {
+      "path": "assets/pouches/pouch-35.jfif",
+      "bytes": 113682,
+      "sha256": "fabcc99ca408c288d80bcaded70246de5c7df633aac181bde6c98c9a3048f1f2"
+    },
+    {
+      "path": "assets/pouches/pouch-36.jfif",
+      "bytes": 106029,
+      "sha256": "fd691f040f5efe3f33bf239b00739f3d09aac4e6605d15e816d5318e11f382b7"
+    },
+    {
+      "path": "assets/pouches/pouch-37.jfif",
+      "bytes": 55393,
+      "sha256": "87cdbe236b17b6a5562c26993a656d1ce0b7d4c77e964b9f890180dbfeb0692d"
+    },
+    {
+      "path": "assets/pouches/pouch-38.jfif",
+      "bytes": 187768,
+      "sha256": "e23abee587f3a9f00cd4a27f6a263b802d985e36c5f5b499346afca19ef9e9fa"
+    },
+    {
+      "path": "assets/pouches/pouch-39.jfif",
+      "bytes": 120643,
+      "sha256": "3dbb1dc267f1aa7dbcc1b0ba324de4f018c9a5d388676b5a980963da7787072c"
+    },
+    {
+      "path": "assets/pouches/pouch-4.jfif",
+      "bytes": 118955,
+      "sha256": "d3968e68b9a5924a0348608fd248c5ce382bf24ac91923c8f72f0c42cd17d5bb"
+    },
+    {
+      "path": "assets/pouches/pouch-40.jfif",
+      "bytes": 113883,
+      "sha256": "edc6e271656ff6cfac123c0f18a89d1427a724a22875cc73d740a41c11f6b7a1"
+    },
+    {
+      "path": "assets/pouches/pouch-41.jfif",
+      "bytes": 197185,
+      "sha256": "fb333a80518b6a1a828c2d52821dce42e3a751e69ce6cf1763e5b03ffd43cb36"
+    },
+    {
+      "path": "assets/pouches/pouch-42.jfif",
+      "bytes": 123056,
+      "sha256": "a16231e20222937ea68a90dcdc145eddc679967055e20a5f9bff01c7a88fe2a3"
+    },
+    {
+      "path": "assets/pouches/pouch-43.jfif",
+      "bytes": 54831,
+      "sha256": "412e3401cbfcdc4f18435adb80db86a4c20be5a336bd6f620cbe8b935d37b66d"
+    },
+    {
+      "path": "assets/pouches/pouch-44.jfif",
+      "bytes": 104719,
+      "sha256": "5d862adcd26a1aecbbb98176bfe061aa6d04ed758c701d1a452219431e45caa0"
+    },
+    {
+      "path": "assets/pouches/pouch-45.jfif",
+      "bytes": 203057,
+      "sha256": "e0b75f4ae6c4a145f991dbca0198488cacffe2a94e628dc5a0af5c98ec6ad653"
+    },
+    {
+      "path": "assets/pouches/pouch-46.jfif",
+      "bytes": 54771,
+      "sha256": "6248cc9d2a5d3c6b2cf78158c2d0a83600bcbcf62066fb2d90208338abfdeebb"
+    },
+    {
+      "path": "assets/pouches/pouch-47.jfif",
+      "bytes": 122974,
+      "sha256": "cec5779d445775eb3b3ac66ecfb116bd518afae24bf0a959dce1b20bff1a76b0"
+    },
+    {
+      "path": "assets/pouches/pouch-48.jfif",
+      "bytes": 125064,
+      "sha256": "44750d433da8cd0a2ebbd54f3dcabf16034fe7dda58435b3cbe0f8a3aff81305"
+    },
+    {
+      "path": "assets/pouches/pouch-49.jfif",
+      "bytes": 113993,
+      "sha256": "50bc311e1dc949e150b2caaf04168fc8b08dbe03714e06f58a8c78ebfaba6561"
+    },
+    {
+      "path": "assets/pouches/pouch-5.jfif",
+      "bytes": 55205,
+      "sha256": "4dcd3b74ebbd24dab791be328e46095ba698d466991226f061ece06d53030ae8"
+    },
+    {
+      "path": "assets/pouches/pouch-50.jfif",
+      "bytes": 112629,
+      "sha256": "66606b9510b647f117098097ab67360d874c4b2a7052afddb199e0b53aeeb4b0"
+    },
+    {
+      "path": "assets/pouches/pouch-51.jfif",
+      "bytes": 45060,
+      "sha256": "4f5beee8a04e2ce0137a20d767e8f668d064b085eadf14610e410407ef058143"
+    },
+    {
+      "path": "assets/pouches/pouch-52.jfif",
+      "bytes": 108748,
+      "sha256": "21d0d3ed7701ce9d4dfe85beafaf54f344451d64eb96862d894ee076576db595"
+    },
+    {
+      "path": "assets/pouches/pouch-53.jfif",
+      "bytes": 90122,
+      "sha256": "b839c3dbfee453d811c3857d09a8f6168a1a460ef3a5a6ae68bd30c3ddb93689"
+    },
+    {
+      "path": "assets/pouches/pouch-54.jfif",
+      "bytes": 179046,
+      "sha256": "33d39eb1554bf2b4c29a3540bb4d748318d7b435dc0040673fdb26c06f553234"
+    },
+    {
+      "path": "assets/pouches/pouch-55.jfif",
+      "bytes": 115275,
+      "sha256": "a3a730f032875fe278f504991a3e6a3a32ea63547522dfa1c2868a04b5e52db9"
+    },
+    {
+      "path": "assets/pouches/pouch-56.jfif",
+      "bytes": 130958,
+      "sha256": "05042f4b7cf6f3dc3dd2197cf7dc36e991f224d411844713229736e2b52d7d81"
+    },
+    {
+      "path": "assets/pouches/pouch-57.jfif",
+      "bytes": 127563,
+      "sha256": "82b91bfec7fc7b2776d462b84bd699d0e9f715c56cb2fcf15157e694b0dbca8b"
+    },
+    {
+      "path": "assets/pouches/pouch-58.jfif",
+      "bytes": 54319,
+      "sha256": "ecbbb5fcc5748eeb7819ba067ad1df430101ae4b57a39ef4fde973f995bd9382"
+    },
+    {
+      "path": "assets/pouches/pouch-59.jfif",
+      "bytes": 179152,
+      "sha256": "d4b40a4abcbaac06abcb9710fe91d302e7e6d229eff626fc8372a6815e1b31dd"
+    },
+    {
+      "path": "assets/pouches/pouch-6.jfif",
+      "bytes": 135196,
+      "sha256": "1101ba5494d742f5aca86f9f1f2d74732cf7821197cd90aeb23c900b4d64c527"
+    },
+    {
+      "path": "assets/pouches/pouch-60.jfif",
+      "bytes": 195261,
+      "sha256": "b934434fcafea8744fe49b99f1f28cd03835b9538dde9e3e3f3404d55f6953f7"
+    },
+    {
+      "path": "assets/pouches/pouch-61.jfif",
+      "bytes": 94927,
+      "sha256": "e6e75999ed9c070d57888fa46770ce4a9db05b2e80f8d04b17423846e87d7331"
+    },
+    {
+      "path": "assets/pouches/pouch-62.jfif",
+      "bytes": 48486,
+      "sha256": "5476c64bb2b865dae763629d3fbf9a07a8ca426184805b3ab181269d79fc8fc5"
+    },
+    {
+      "path": "assets/pouches/pouch-63.jfif",
+      "bytes": 108372,
+      "sha256": "0709d7c48ff0021000d6db9eed24df2555ee7efb61def40c3de773b10750a07f"
+    },
+    {
+      "path": "assets/pouches/pouch-64.jfif",
+      "bytes": 105352,
+      "sha256": "6d329129d0170661935f1f33c233966997d80753403bf9b4d0fa40a090085682"
+    },
+    {
+      "path": "assets/pouches/pouch-65.jfif",
+      "bytes": 127056,
+      "sha256": "3e253288b522c41fa713e2b64a73c0bb95a488c6f8a097ce2bc543dbb41cd65c"
+    },
+    {
+      "path": "assets/pouches/pouch-66.jfif",
+      "bytes": 217445,
+      "sha256": "efeded12571355fb35b0fefdfba5acba4fbf7171a2d97ed6c1d4ce3cb2d5d11f"
+    },
+    {
+      "path": "assets/pouches/pouch-67.jfif",
+      "bytes": 128034,
+      "sha256": "4833255e30c826760cb77f28fa6f8c3ec927b3e7ad780ccc059d35b3b1c3e0b9"
+    },
+    {
+      "path": "assets/pouches/pouch-68.jfif",
+      "bytes": 53520,
+      "sha256": "31cd5fc712da54127c6be3f1e8c76b03dc5aac5715b9b6d6072461953f8cca36"
+    },
+    {
+      "path": "assets/pouches/pouch-69.jfif",
+      "bytes": 114333,
+      "sha256": "38f1f336a8f7d9609abf38b12e36fb252bf758d917968443263738f7db640e60"
+    },
+    {
+      "path": "assets/pouches/pouch-7.jfif",
+      "bytes": 110697,
+      "sha256": "2c754ceac1261ca7a9e48a225c552cc0c8e446c3d97e3b78dfc36b94a1410aec"
+    },
+    {
+      "path": "assets/pouches/pouch-70.jfif",
+      "bytes": 187053,
+      "sha256": "d7615d09bc40959c0fdd5c8a17f18c04e09fa82f264989a674a98bfc481800a8"
+    },
+    {
+      "path": "assets/pouches/pouch-71.jfif",
+      "bytes": 55971,
+      "sha256": "943eb334fbb12b021701942fbb9627e34a239d47ddfbba954d71a57099ed391f"
+    },
+    {
+      "path": "assets/pouches/pouch-72.jfif",
+      "bytes": 119270,
+      "sha256": "3ce8e9af01de99fe30e62e03d60bdcc23e2b81ca79857f76045b2aa5cfd26d06"
+    },
+    {
+      "path": "assets/pouches/pouch-73.jfif",
+      "bytes": 113581,
+      "sha256": "99d7372c91fc94e483b44096c85601cf3aaf1727a70799478a597ddc9c4dc980"
+    },
+    {
+      "path": "assets/pouches/pouch-74.jfif",
+      "bytes": 106615,
+      "sha256": "032d9ae415ab7c15cf0c45568fc8e27c209e5eb99da5d6b323ee471553b20d33"
+    },
+    {
+      "path": "assets/pouches/pouch-75.jfif",
+      "bytes": 250942,
+      "sha256": "4746d117a318e0cdfe0898ec4eaec12d520e53a2f82cbb848d965bce7f52e5db"
+    },
+    {
+      "path": "assets/pouches/pouch-76.jfif",
+      "bytes": 44408,
+      "sha256": "50b5e5e790983e7f23220facf422eeaa2b1e814a88249902798b7492b40a443f"
+    },
+    {
+      "path": "assets/pouches/pouch-8.jfif",
+      "bytes": 112137,
+      "sha256": "d1a18a705ae364926d9176f4e18143da0bda7f91368ce98428bb4a32c9fa4c0e"
+    },
+    {
+      "path": "assets/pouches/pouch-9.jfif",
+      "bytes": 197613,
+      "sha256": "f3e6c6a75e90b762615ff73141d444ea4e0e03cce3a847cb6707aa0cedbaee18"
+    },
+    {
+      "path": "assets/profile-cockatiel.png",
+      "bytes": 348715,
+      "sha256": "50113b4b6df92d18432c2da4b329aa6e48dae6687fbb00853d4ebb68d227b5a6"
+    },
+    {
+      "path": "assets/profile-green-cheek.png",
+      "bytes": 504111,
+      "sha256": "48dcafab291b351b88178282c60302407a0cbe4796844cc90c351db390756b84"
+    },
+    {
+      "path": "assets/profile-parrot.png",
+      "bytes": 502096,
+      "sha256": "060c71b8d229d11d572e6a8cbb96ab0987a133fa2b474f798ce2336a6a4cc10a"
+    },
+    {
+      "path": "assets/quiz-journey/intro.webp",
+      "bytes": 268368,
+      "sha256": "f5e8de782faeda1e672c2c90ec9e0721e6712ba8ec982115ba9df0f6e45b32e2"
+    },
+    {
+      "path": "assets/quiz-journey/scene-1.webp",
+      "bytes": 293420,
+      "sha256": "9cc827bcb97da264bdeadf9319dc9ecb48b055dc00840ab03bea2e1deb81c2dc"
+    },
+    {
+      "path": "assets/quiz-journey/scene-2.webp",
+      "bytes": 258246,
+      "sha256": "cee1cf662a525dbf24b1914a4342d435310f0a23241cc7c917c5f11ddb4936ca"
+    },
+    {
+      "path": "assets/quiz-journey/scene-3.webp",
+      "bytes": 312564,
+      "sha256": "593d231712f91482af7a106528e4fc27f486a13a0ce056e997033108beb526ca"
+    },
+    {
+      "path": "assets/quiz-journey/scene-4.webp",
+      "bytes": 304938,
+      "sha256": "48f4b5e86855c48df1a8166c99d543dc3506456a6e0a7dbf658d5d9dab47a8a3"
+    },
+    {
+      "path": "assets/quiz-journey/scene-5.webp",
+      "bytes": 288222,
+      "sha256": "f1311362176027f0eded1f34701c3f080f925e29b6e5e1a239c229fea61e0131"
+    },
+    {
+      "path": "assets/quiz-journey/scene-6.webp",
+      "bytes": 255874,
+      "sha256": "7221481cc6d35b4418b988a0dea6fa90781b10276466e5691b2a0e5496734299"
+    },
+    {
+      "path": "assets/quiz-journey/scene-7.webp",
+      "bytes": 282748,
+      "sha256": "2c6b2a91d33529f5e56ef3bd637176690e61d5fe0c5911c4766fed72b2532af8"
+    },
+    {
+      "path": "assets/quiz-journey/scene-8.webp",
+      "bytes": 306302,
+      "sha256": "1d49a9f6706792fb213581cb6c01722e7ca716133f129550be5318f3e5dd9e17"
+    },
+    {
+      "path": "assets/quiz-results/ENFJ.webp",
+      "bytes": 312706,
+      "sha256": "4a6785fec00dd900fbfc5ebdbdcd4ec65c07d8d5023614fdb9a691e862eaf2c7"
+    },
+    {
+      "path": "assets/quiz-results/ENFP.webp",
+      "bytes": 300194,
+      "sha256": "ede220e085337e39ff965ee5ea605ef4614ee215bc3bc537e82ebfd1635e0ab0"
+    },
+    {
+      "path": "assets/quiz-results/ENTJ.webp",
+      "bytes": 266724,
+      "sha256": "9508b6369b2651d6006b0416bfddd4707b5f2641122522d9bc0a07ea3c9da045"
+    },
+    {
+      "path": "assets/quiz-results/ENTP.webp",
+      "bytes": 324310,
+      "sha256": "09c1e4e7ab8a25211d839c48c933437fe5cd52faec931b8d1c90f3b50a3581e9"
+    },
+    {
+      "path": "assets/quiz-results/ESFJ.webp",
+      "bytes": 293332,
+      "sha256": "9cc3b971bfd11c2c5caaa3964433d0fd37920d38ef117e97d9b137928f077d14"
+    },
+    {
+      "path": "assets/quiz-results/ESFP.webp",
+      "bytes": 298920,
+      "sha256": "82fdd0f70e7b781b39772fc45aae12a0367e6469c8706ffb3b833bb60fc4766e"
+    },
+    {
+      "path": "assets/quiz-results/ESTJ.webp",
+      "bytes": 294002,
+      "sha256": "36c62ef2341cb19a558f0a1807fbe3c519b3a3bf12dbfacbd2d02aeb5818d0b9"
+    },
+    {
+      "path": "assets/quiz-results/ESTP.webp",
+      "bytes": 309468,
+      "sha256": "55bda9d62a7aa9ac4b646fc12ae72571906a66dec37a3073379b1b2051275946"
+    },
+    {
+      "path": "assets/quiz-results/INFJ.webp",
+      "bytes": 332484,
+      "sha256": "36a312f74d74fe71401e3633d867b28310591bc1887bf54408bc8282d12374b5"
+    },
+    {
+      "path": "assets/quiz-results/INFP.webp",
+      "bytes": 324922,
+      "sha256": "4b9085f41e8e11bf10b93219c5ea860a26836f13adcdc8b03afe42d0f2a58e1a"
+    },
+    {
+      "path": "assets/quiz-results/INTJ.webp",
+      "bytes": 260072,
+      "sha256": "a1722c76e77b0daf229d2c08c3a6f23375446645ddf213e2d4d7fdcb42161ddb"
+    },
+    {
+      "path": "assets/quiz-results/INTP.webp",
+      "bytes": 282078,
+      "sha256": "8d93d2d1b0449aaba7763fec3906a07e69c4720f3b808663e2f625b74fe799cc"
+    },
+    {
+      "path": "assets/quiz-results/ISFJ.webp",
+      "bytes": 306960,
+      "sha256": "e2175454fff48a9a4e50a75a198aca9a68bf0b9dad42f6ea9cb832ccf4847403"
+    },
+    {
+      "path": "assets/quiz-results/ISFP.webp",
+      "bytes": 296420,
+      "sha256": "a0bc6d56f6abf5fd7b9f47ef7d35a3c9cda1a88ba3f16ac2a7a8ae6a56b1411e"
+    },
+    {
+      "path": "assets/quiz-results/ISTJ.webp",
+      "bytes": 302952,
+      "sha256": "224b07b66b688add037998df0870806b27f7e503478f3e7facb178ae1b0cf29e"
+    },
+    {
+      "path": "assets/quiz-results/ISTP.webp",
+      "bytes": 306394,
+      "sha256": "287cb2fd9094068584bf2a4493630cf0d38d4dcde9e9e5d8fb7b7a18cf36ba99"
+    },
+    {
+      "path": "assets/real-raptor-profile-source.png",
+      "bytes": 77735,
+      "sha256": "0b490b623c57abcdef8c066191b27a7217e86bb80c41821126e7e9d7b6bbc10e"
+    },
+    {
+      "path": "assets/real-udon-taohu-profile-source.png",
+      "bytes": 60241,
+      "sha256": "0b0b8067632eebd241949e2f845f6f59bd17f81b862aa9a5b246ceb86d5bd9a0"
+    },
+    {
+      "path": "assets/shirts/sun-conure-crop-1.jfif",
+      "bytes": 56739,
+      "sha256": "89909b1ea8a8040cfdf1773d6bdf657f1860eb9e355cbe73bfe547bc918ebf7e"
+    },
+    {
+      "path": "assets/shirts/sun-conure-crop-2.jfif",
+      "bytes": 74482,
+      "sha256": "031b262f6108e30b3d5ddfbfda9948a997f277fa3dbd592fc7097a16ecfbbe37"
+    },
+    {
+      "path": "assets/shirts/sun-conure-crop-3.jfif",
+      "bytes": 57562,
+      "sha256": "c22173f66218ee386f0e007f5b12429258734b6287fded44889b50dddb7b106b"
+    },
+    {
+      "path": "assets/shirts/sun-conure-crop-4.jfif",
+      "bytes": 127745,
+      "sha256": "adfab800d113fcfbda250bddc408472995709e6993741771ecb01d0ec36a6514"
+    },
+    {
+      "path": "assets/shirts/sun-conure-crop-5.jfif",
+      "bytes": 41057,
+      "sha256": "765b4af7aba1ce4e93c9287ba59caad3c6fdd71a6ca507a8c17117f5a7c6ddb7"
+    },
+    {
+      "path": "assets/shop-animal-hood-banner.webp",
+      "bytes": 143548,
+      "sha256": "ea26022631cbb390c049d9a95d949a010ff8a350e2398547391a71f41de10853"
+    },
+    {
+      "path": "assets/shop-cockatiel-hat-banner.webp",
+      "bytes": 108998,
+      "sha256": "f5262b0ca0eceb710af9eba55de4012bb04f07e9b5dfc41e1bbaafa60f1d51f6"
+    },
+    {
+      "path": "assets/social/etsy.svg",
+      "bytes": 710,
+      "sha256": "4780de1a0c4949e614557a1fe1d3deb5f57fc0f1f901d19cafcf77091b7d5202"
+    },
+    {
+      "path": "assets/social/facebook.svg",
+      "bytes": 542,
+      "sha256": "b06d18d844ed621b89faffb1a33440cc0ec4f1ffea9f36191f50db19a47c59a6"
+    },
+    {
+      "path": "assets/social/instagram.svg",
+      "bytes": 2101,
+      "sha256": "f53af2d1fc5292ba1433b5c1faf50005ce6a997fa302d1816989929f379a59dc"
+    },
+    {
+      "path": "assets/social/shopee.svg",
+      "bytes": 1207,
+      "sha256": "b51a59e1463937286acca1b03bf9dd11df629fcde3f6fa91822f55d7bcb976bd"
+    },
+    {
+      "path": "assets/social/tiktok.svg",
+      "bytes": 707,
+      "sha256": "6f54ac8d325faacea8935bdc44cbed60206a6b408641799e5fea1cba7c1a0af7"
+    },
+    {
+      "path": "assets/social/youtube.svg",
+      "bytes": 459,
+      "sha256": "5038808acbbc4e6edda16cbeb1cc6dec80e4e4ee4e227e039c41229fa222aa8c"
+    },
+    {
+      "path": "assets/social-preview.jpg",
+      "bytes": 274616,
+      "sha256": "4be77f9b133fb96f23f8c3432fb0b3db8eee816c31627e1cc16237fac9e5d3ef"
+    },
+    {
+      "path": "assets/stickers/sticker-0.jpeg",
+      "bytes": 1008786,
+      "sha256": "e79edeb8b6627f21c936c6c78f0d7e8173058fa04ca14dcece3c57f98ef8823e"
+    },
+    {
+      "path": "assets/stickers/sticker-1.jpeg",
+      "bytes": 777962,
+      "sha256": "b899eb12522f3f64054f9a1a49805a4848b66222cd2a85d939c3f8b3fda2b93d"
+    },
+    {
+      "path": "assets/stickers/sticker-12.jfif",
+      "bytes": 105403,
+      "sha256": "81bcee522e18d680f96871b6593c91d56a0ac42462eb0da30692ee3004080b02"
+    },
+    {
+      "path": "assets/stickers/sticker-2.jpeg",
+      "bytes": 631830,
+      "sha256": "8cc62ebe79e721de4a5f659e99b9fc8600739291ac059bf136c1128c3037af52"
+    },
+    {
+      "path": "assets/stickers/sticker-3.jpeg",
+      "bytes": 407082,
+      "sha256": "7d164234900c85c7353c9469df8806fe93d403d65c89a10669d788526cf8970e"
+    },
+    {
+      "path": "assets/stickers/sticker-4.jpeg",
+      "bytes": 603520,
+      "sha256": "0a156609545195dfa0f9b0b5336d4d90deff63161c6ca9ccf865d7acb822841a"
+    },
+    {
+      "path": "assets/stickers/sticker-5.jpeg",
+      "bytes": 562292,
+      "sha256": "73304cb615d454a4d08e9874be80c5eafbb0e119272f0e3eb5f4f788c1222f10"
+    },
+    {
+      "path": "assets/stickers/sticker-6.jpg",
+      "bytes": 96153,
+      "sha256": "c5a9a89c5c5d5559b02deaad3a2f9897be2d51cad8792d494f5500bc13767c9b"
+    },
+    {
+      "path": "assets/stickers/sticker-7.jpg",
+      "bytes": 95109,
+      "sha256": "7b8201e34442a95f6710946e6799ed103194f5689388e85c293a92a21947a1b0"
+    },
+    {
+      "path": "assets/stickers/sticker-8.jpg",
+      "bytes": 139164,
+      "sha256": "65b9e3e774d3f1724d20d44ff5d739a90918784842b5bbb52a7a1c012a27760b"
+    },
+    {
+      "path": "assets/story-raptor-comic-20261113.webp",
+      "bytes": 358698,
+      "sha256": "5a39182ddd57c2606c67855d9c0f12288fee3d9f1718d767206b87f3338c475e"
+    },
+    {
+      "path": "assets/story-raptor-dancing-v1.png",
+      "bytes": 643441,
+      "sha256": "ca4e02940f156cf12614b586d2fa43c1fa349a9623de45601243b4e1322ae1ba"
+    },
+    {
+      "path": "assets/story-raptor-dancing-v1.webp",
+      "bytes": 186896,
+      "sha256": "2666f7b29ae585dd8c5dd2bd26c1abcfdfabf455ebff26fea9bf2c4155e28414"
+    },
+    {
+      "path": "assets/story-raptor-greeting-v1.png",
+      "bytes": 625509,
+      "sha256": "cd6548bf633ab3357ba6eef8ebe2ef624e7938f490f592c2456025e9f19c46cb"
+    },
+    {
+      "path": "assets/story-raptor-greeting-v1.webp",
+      "bytes": 168062,
+      "sha256": "c2a1d5f0c49f4796179fc66814a42ee442afddd2d3f9bde98d53496745d2fa9b"
+    },
+    {
+      "path": "assets/story-udon-comic-20261113.webp",
+      "bytes": 540216,
+      "sha256": "7c370d21cf57d35509a045bbd69046f77f6b0c4fba2c3d68ec4c15882de8e1f6"
+    },
+    {
+      "path": "assets/story-udon-exploring-v1.png",
+      "bytes": 526976,
+      "sha256": "c1dea72a5c498708460e1820fda258aeda43d79bfd70dc89a3e887a7c2afe05a"
+    },
+    {
+      "path": "assets/story-udon-exploring-v1.webp",
+      "bytes": 136584,
+      "sha256": "152076c240b0290d705d322a8b96454775715000309809ee5257a6cd953e1738"
+    },
+    {
+      "path": "assets/story-udon-millet-v1.png",
+      "bytes": 529963,
+      "sha256": "8c1fc4ad7288b25c8af152ca253fd53deeecd5e270fec00d4fddfda70e22edd1"
+    },
+    {
+      "path": "assets/story-udon-millet-v1.webp",
+      "bytes": 140752,
+      "sha256": "ac0b9257d97f47085e4a7083a15e652fe17d202b0af2e7403f6676b56a29e091"
+    },
+    {
+      "path": "assets/sun-conure-equipment-check-20261018.png",
+      "bytes": 712085,
+      "sha256": "82cee0a543dd7772bdc4e490c93c53a3cbede830f856be23cbdb7fbec87956ad"
+    },
+    {
+      "path": "assets/sun-conure-equipment-check-20261018.webp",
+      "bytes": 182490,
+      "sha256": "9379f8cb42170f667fce048baa40e6254067d34e48cdb66a3c996aa9e1d17023"
+    },
+    {
+      "path": "assets/sun-conure-lesson-01-20261018.png",
+      "bytes": 748474,
+      "sha256": "455d3df3bada4c630d47d6d8d8895c13ec02413165b9a3785e6e49c3a6fffee6"
+    },
+    {
+      "path": "assets/sun-conure-lesson-01-20261018.webp",
+      "bytes": 246144,
+      "sha256": "06f5935b677c63ee260733db52ae8ca4872e819267347ddb3af1021db7b9ebd1"
+    },
+    {
+      "path": "assets/sun-conure-lesson-02-20261018.png",
+      "bytes": 644433,
+      "sha256": "38091744e02d62adc7ce4c2e4c425563db477ac07a837cc967df5341af13b005"
+    },
+    {
+      "path": "assets/sun-conure-lesson-02-20261018.webp",
+      "bytes": 202846,
+      "sha256": "2fea9677b8efd72bcb164bae42cc144b4067b4ddcb0ddeba60a2eec56c799659"
+    },
+    {
+      "path": "assets/sun-conure-lesson-03-20261018.png",
+      "bytes": 698250,
+      "sha256": "3adc70d8a2a6f5dfd58fe4c46bf2627666cdd2154329c37b8043722d0ac36620"
+    },
+    {
+      "path": "assets/sun-conure-lesson-03-20261018.webp",
+      "bytes": 212654,
+      "sha256": "aec9b47ed5d27c40c1c751362073d55e34d0643f3a96687afbd85cc54347ac9f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-04-20261018.png",
+      "bytes": 741726,
+      "sha256": "b510b377df6f2c724e19664bdab81205019874bd48b37a33f4864900d1dec09b"
+    },
+    {
+      "path": "assets/sun-conure-lesson-04-20261018.webp",
+      "bytes": 260894,
+      "sha256": "27c6ea281f6428b63f4677bdc9ed9aace5fb548d8d9a6028f516b574fb7fb6c3"
+    },
+    {
+      "path": "assets/sun-conure-lesson-05-20261018.png",
+      "bytes": 687295,
+      "sha256": "c8196599c3500dadfefe2ad5a1c9b1ee659143a2cea11c09999772bf1e8bc3c5"
+    },
+    {
+      "path": "assets/sun-conure-lesson-05-20261018.webp",
+      "bytes": 184800,
+      "sha256": "0e4a9ac99c74711e701a4f74d50e2d39b76feba3a6c4eedc83e6ef39cf08240b"
+    },
+    {
+      "path": "assets/sun-conure-lesson-06-20261018.png",
+      "bytes": 771623,
+      "sha256": "43984543200fbb47f6df764b4f63ee5c18ca0e2ba025f09bb34573267188fc3f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-06-20261018.webp",
+      "bytes": 217522,
+      "sha256": "ffe13c4f18ab5a77aebcc60e7b72075535212f3cd77f20dc1b7410063c0525be"
+    },
+    {
+      "path": "assets/sun-conure-lesson-07-20261018.png",
+      "bytes": 625536,
+      "sha256": "30b07e32a27295eca2a1446369b093e7470e2e189cadcd752c6e143ac2f4b0a9"
+    },
+    {
+      "path": "assets/sun-conure-lesson-07-20261018.webp",
+      "bytes": 169422,
+      "sha256": "3dfb565409353d27ab1cff7f58c6e9a945324d01a18e7c76cce9e8feb67bf09d"
+    },
+    {
+      "path": "assets/sun-conure-lesson-08-20261018.png",
+      "bytes": 677807,
+      "sha256": "5563c7cc6dc6dd653ddc28ef11e9d4719b235420b2afd1fd3745db6b6f288bdc"
+    },
+    {
+      "path": "assets/sun-conure-lesson-08-20261018.webp",
+      "bytes": 209040,
+      "sha256": "e0f872ca4e544e5822ad2a4d5045be6d1cbb7993d898a3d15f83242e5868f5ba"
+    },
+    {
+      "path": "assets/sun-conure-lesson-09-20261018.png",
+      "bytes": 806733,
+      "sha256": "70dc2dbfe8cb64615e4da5b5d5e6cf7cd9704f046767607fb8900d1b099c3f0e"
+    },
+    {
+      "path": "assets/sun-conure-lesson-09-20261018.webp",
+      "bytes": 238786,
+      "sha256": "06c800ec353ee9d9a88491695408cea3ead218bc84b882b68fc69613f26cf07f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-10-20261018.png",
+      "bytes": 719111,
+      "sha256": "9973a67dd5176783ce2cd404e4b9f1c69733b11b0c833f247d1f613a947acf4f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-10-20261018.webp",
+      "bytes": 198370,
+      "sha256": "807f15a13c3b4baa60ef6b283c23e1f7dd57f3c92dc1eba8a3fa3d6f2a685682"
+    },
+    {
+      "path": "assets/sun-conure-lesson-11-20261018.png",
+      "bytes": 680306,
+      "sha256": "bff9e353d4ab2da27561e91432c8a8c5db0fb4422f3828f6cf56d554a2fc5067"
+    },
+    {
+      "path": "assets/sun-conure-lesson-11-20261018.webp",
+      "bytes": 180836,
+      "sha256": "1011cc1a5a9584a99174c64759ca9bf537a809b7c1522585252cd841597a5d32"
+    },
+    {
+      "path": "assets/sun-conure-lesson-12-20261018.png",
+      "bytes": 760507,
+      "sha256": "76ef8cc018d548fcf42e318d2f64abf3bd5c99ea3474f46622fae007a90d981d"
+    },
+    {
+      "path": "assets/sun-conure-lesson-12-20261018.webp",
+      "bytes": 249596,
+      "sha256": "3429d4b12030c2686fc65ec3e5e5135cb7e1c8d7c40ba3f7e0699ebc33156170"
+    },
+    {
+      "path": "assets/sun-conure-lesson-13-20261018.png",
+      "bytes": 778083,
+      "sha256": "26c12b4f4d98a1e7668f76d39dcf6b701d02fe4245578d3c4a5cf1685b0f37ba"
+    },
+    {
+      "path": "assets/sun-conure-lesson-13-20261018.webp",
+      "bytes": 240566,
+      "sha256": "3491bdf19d6367c441c4e684581e234e3b340975329791b05a6ce5df1bb1ce3f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-14-20261018.png",
+      "bytes": 690641,
+      "sha256": "f369be8296628d77a8fab8c0f7ce3485602d7b2f0a32a1baa90cf34d0a0a5fd3"
+    },
+    {
+      "path": "assets/sun-conure-lesson-14-20261018.webp",
+      "bytes": 154210,
+      "sha256": "297d46fdaf6a0aa2dfc5d23ef850ceeeb49a01c0214259145d374f5a9f67e35f"
+    },
+    {
+      "path": "assets/sun-conure-lesson-15-20261018.png",
+      "bytes": 778567,
+      "sha256": "18bda6ed9b61a1be46a4c48c69d660f0c39898d2ab5b0a78bed0eb92f5845a2e"
+    },
+    {
+      "path": "assets/sun-conure-lesson-15-20261018.webp",
+      "bytes": 259744,
+      "sha256": "26c8d78cb28adb7583e04c8e6d984dca271f0d02a64028b1ced2767b0f23ae2a"
+    },
+    {
+      "path": "assets/sun-conure-settling-separate-rooms-20261018.png",
+      "bytes": 679378,
+      "sha256": "9378ef5fb8bffafd2c2bf89d79a8c2dbe6d624eda2877698ebe69f8b5a2bbd67"
+    },
+    {
+      "path": "assets/sun-conure-settling-separate-rooms-20261018.webp",
+      "bytes": 177976,
+      "sha256": "f8a2dc425cbd0fce7b0f93e1b2634c8e39f4e22ba96e2d9ab8cdc1823aac2192"
+    },
+    {
+      "path": "assets/sun-conure-setup-basic-20261018.png",
+      "bytes": 608057,
+      "sha256": "3ef03ae631612e9189317d910c53859c23e6c1cbf387121c8bf35550ce6d6256"
+    },
+    {
+      "path": "assets/sun-conure-setup-basic-20261018.webp",
+      "bytes": 173478,
+      "sha256": "5849e25e846f3eb87b4e620cca5014c39d8e8e2410ad4e5ffca2349966858262"
+    },
+    {
+      "path": "assets/sun-conure-setup-enrichment-20261018.png",
+      "bytes": 649248,
+      "sha256": "a824ec7bbd9a36af35f05b720cdc9b61f85f788808d152ba7f207303b4e855d1"
+    },
+    {
+      "path": "assets/sun-conure-setup-enrichment-20261018.webp",
+      "bytes": 202490,
+      "sha256": "25710813dc93a15b068d0bd8192db73a7e095e53d887387a8052600124b3ed2f"
+    },
+    {
+      "path": "assets/transition-chapter-blue.svg",
+      "bytes": 268,
+      "sha256": "b56f9eb515fc0e2f813f1065965b450e512234243e17ed0e247eefb2e61ab745"
+    },
+    {
+      "path": "assets/transition-chapter-green.svg",
+      "bytes": 268,
+      "sha256": "d1ffb5882a8df38bf50238a028b79cdad06f82bd86160d6e32c5cc2a40b2db31"
+    },
+    {
+      "path": "assets/transition-chapter-sky.svg",
+      "bytes": 268,
+      "sha256": "5b1d75e63282359db62a2778fd585add038646a3dac5be1e6a4e8dc1db2af098"
+    },
+    {
+      "path": "assets/transition-chapter-white.svg",
+      "bytes": 268,
+      "sha256": "3c92590b1353350d710061004e8d4e86bd8f3916a42097f45fa6fb24aff6f489"
+    },
+    {
+      "path": "assets/transition-cover.svg",
+      "bytes": 268,
+      "sha256": "436f6ea88819e0c5a859ea9545d96ada8934ad2c30d37c6f7c2b4cf840dba33c"
+    },
+    {
+      "path": "assets/transition-garden.svg",
+      "bytes": 181,
+      "sha256": "2c5c5b815c07b4d62d6f5c0db8d7fbc620fcc31758de894753e7814869d17da8"
+    },
+    {
+      "path": "assets/transition-product.svg",
+      "bytes": 264,
+      "sha256": "37ffee0d7314d8f47519e4fbb26517905771ed1e4656c72d9eaae7c4595610ed"
+    },
+    {
+      "path": "assets/transition-story.svg",
+      "bytes": 268,
+      "sha256": "62ba20eaded866cdde1702f28a200a790ffc85fd336142d8194b884380b0e7be"
+    },
+    {
+      "path": "assets/village-residents.png",
+      "bytes": 138458,
+      "sha256": "306543ce0346a0c3c4c796ee7a71b22e0af37f56c3cf71bf0d47b3c12556d13c"
+    },
+    {
+      "path": "assets/village-residents.webp",
+      "bytes": 114678,
+      "sha256": "628b67d20deba149cd1c9ac53a5978e0713e16f09c98ef5e0b665a43f15d1594"
+    },
+    {
+      "path": "assets/welcome-bar-gap.png",
+      "bytes": 745021,
+      "sha256": "409dd1ff5dcb2208e0d73891159e24538499001f0186d5b226c56f36767815a6"
+    },
+    {
+      "path": "assets/welcome-cage.png",
+      "bytes": 843039,
+      "sha256": "44e25549558253e683953ca44db28a96fde19f55838afa64b7a787bb8f581057"
+    },
+    {
+      "path": "assets/welcome-first-meal.png",
+      "bytes": 730167,
+      "sha256": "6326ba08e5d57a5c8c080be0d253e65612c20acd87758f96130f8cbb48b8220c"
+    },
+    {
+      "path": "assets/welcome-health.png",
+      "bytes": 670216,
+      "sha256": "08633d50624f90e7ca15f1597d3f63f4ee389458a2348b4b3fe9d79b65cd7e6f"
+    },
+    {
+      "path": "assets/welcome-location.png",
+      "bytes": 700630,
+      "sha256": "ca605c44a986cb3a06345c07fb2fe22d2fd0a55866260b32014aa6534a11c360"
+    },
+    {
+      "path": "assets/welcome-overview.png",
+      "bytes": 728965,
+      "sha256": "c1ad8de2d32514ce09dc5e02f15fdd2bc47cd4c1ef1a38048161878cf5b5d0b1"
+    },
+    {
+      "path": "assets/welcome-seed-hulls.png",
+      "bytes": 815326,
+      "sha256": "1cdafa4d2f5e07e0f78da7552098df393bd9ac9ba660867c7f14c946129f44ff"
+    },
+    {
+      "path": "assets/welcome-separate-rooms.png",
+      "bytes": 734030,
+      "sha256": "65849eb3d339613014dd025fa83d20ef3086c826d933ed681d759822f021131a"
+    },
+    {
+      "path": "assets/welcome-settling.png",
+      "bytes": 804340,
+      "sha256": "72bb1d73af3cf9d41a2e453ab1b3ee5e0f0a645542bb50cf0bf727911094c08c"
+    },
+    {
+      "path": "assets/welcome-setup-basic.png",
+      "bytes": 641863,
+      "sha256": "4f46c261d08e9383bb2bc6e3ab8470bdda81dac542c8e5b810beb2efbcd5fc06"
+    },
+    {
+      "path": "assets/welcome-setup-enrichment.png",
+      "bytes": 651423,
+      "sha256": "098ceff386d77871336162458c25424f938e12b225d7dce3c586843a764a3206"
+    },
+    {
+      "path": "assets/welcome-setup-overview.png",
+      "bytes": 796773,
+      "sha256": "915d763359a71a7fb2e97a1f99cdfcb3761955295dd782b96f2e1232758ab3b1"
+    }
+  ]
+}

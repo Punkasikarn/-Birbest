@@ -6,7 +6,7 @@
     const [name,url] = Array.isArray(source) ? source : [source.name,source.url];
     return /^https:\/\//.test(url || '') ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(name || 'แหล่งข้อมูลอ่านต่อ')}</a>` : '';
   };
-  const review = '<p class="footnote">ข้อมูลเพื่อการเรียนรู้ · บทเรียบเรียงยังรอตรวจโดยสัตวแพทย์ ไม่แทนคำแนะนำเฉพาะตัว</p>';
+  const review = '<p class="footnote">ข้อมูลเพื่อการเรียนรู้ · บทเรียบเรียงยังรอตรวจโดยสัตวแพทย์ ไม่ใช้แทนคำแนะนำเฉพาะตัว</p>';
   function render(catalog, speciesId, lessonId = '', section = '', questionGroup = '') {
     const species = catalog.getSpecies(speciesId);
     const groups = catalog.getCurriculum(speciesId);
@@ -14,7 +14,7 @@
     const base = '#/learn/' + encodeURIComponent(speciesId);
     const all = groups.flatMap(g => g.lessons);
     const context = `<div class="species-context"><strong>${esc(species.label)}</strong><span>${esc(species.scope)}</span></div>`;
-    const heading = (title, text, parent = '') => context + `<nav class="breadcrumbs" aria-label="เส้นทางหน้า"><a href="#home">หน้าแรก</a>${parent}<span aria-current="page">${esc(title)}</span></nav><header class="route-heading"><h1>${esc(title)}</h1><p>${esc(text)}</p></header>`;
+    const heading = (title, text, parent = '') => context + `<nav class="breadcrumbs" aria-label="เส้นทางของหน้า"><a href="#home">หน้าแรก</a>${parent}<span aria-current="page">${esc(title)}</span></nav><header class="route-heading"><h1>${esc(title)}</h1><p>${esc(text)}</p></header>`;
     const result = (title, html) => ({title:`${title} | ${species.label} | Birbest`,html});
     if (!lessonId) {
       const title = 'เรียนรู้' + species.label;
@@ -61,7 +61,7 @@
       : lessonId === 'behavior/sounds'
       ? '<aside class="lesson-alert"><strong>เมื่อเสียงและอาการเปลี่ยนจากเดิม</strong><p>หากกินน้อย ซึม หรือนอนมากขึ้น ให้ติดต่อสัตวแพทย์ที่ดูแลนกโดยเร็ว หากหายใจลำบากหรืออ่อนแรงมาก ให้ขอความช่วยเหลือฉุกเฉินได้เลย</p></aside>'
       : ['food/guide','welcome/first-meal','home/sleep'].includes(lessonId)
-      ? '<aside class="lesson-alert"><strong>เมื่อการกินหรืออาการเปลี่ยนไป</strong><p>หากไม่กินหรือกินลดลงผิดปกติ ติดต่อสัตวแพทย์ที่ดูแลนกโดยเร็ว หากหายใจลำบากหรืออ่อนแรงมาก ให้ขอความช่วยเหลือฉุกเฉินได้เลย</p></aside>'
+      ? '<aside class="lesson-alert"><strong>เมื่อการกินหรืออาการเปลี่ยนไป</strong><p>หากไม่กินหรือกินลดลงผิดปกติ ให้ติดต่อสัตวแพทย์ที่ดูแลนกโดยเร็ว หากหายใจลำบากหรืออ่อนแรงมาก ให้ขอความช่วยเหลือฉุกเฉินได้เลย</p></aside>'
       : lessonId === 'home/cleaning' ? '<aside class="lesson-alert"><strong>เตรียมพื้นที่ก่อนใช้น้ำยา</strong><p>ให้น้องอยู่ในพื้นที่ปลอดภัยแยกจากบริเวณทำความสะอาด ใช้ผลิตภัณฑ์ตามฉลาก และปรึกษาสัตวแพทย์หากไม่แน่ใจเรื่องความเหมาะสม</p></aside>'
       : lessonId === 'home/identification' ? '<aside class="lesson-alert"><strong>ขาบวม มีแผล เลือดออก หรือห่วงเกี่ยวติด?</strong><p>ติดต่อสัตวแพทย์ที่รับนกทันที อย่าตัด งัด หรือดึงห่วงออกเอง</p></aside>' : '';
     const art = lesson.articleImage;

@@ -2,14 +2,14 @@
 window.BirbestShirtProducts = [
   {
     "slug": "sun-conure-crop-shirt",
-    "title": "Sun Conure Crop T-Shirt",
+    "title": "Sun Conure Cropped T-Shirt",
     "kind": "shirt",
     "group": "เสื้อ",
     "price": 390,
     "shots": [
       {
         "file": "shirts/sun-conure-crop-1.jfif",
-        "caption": "ภาพรวมเสื้อครอปซันคอนัวร์",
+        "caption": "ภาพรวมเสื้อครอปซันคอนัว",
         "width": 800,
         "height": 800,
         "source": "th-11134207-7r98w-lxh58kgzajf3e7.jfif",

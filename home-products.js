@@ -10,11 +10,11 @@
     ['crochet-cockatiel-collection.jpg', 'ภาพรวมค็อกคาเทลโครเชต์และอุปกรณ์ประกอบ', 'Cockatiel collection', 1640, 2360]
   ];
   const sunShots = [
-    ['crochet-sun-conure-orange-flowers.jpg', 'ซันคอนัวร์โครเชต์บนดอกไม้สีส้ม', 'Orange blossoms', 2048, 2048],
-    ['crochet-sun-conure-autumn-leaves.jpg', 'ซันคอนัวร์โครเชต์บนใบไม้หลากสี', 'A little sunshine', 2048, 2048],
-    ['crochet-sun-conure-hanging.jpg', 'พวงกุญแจซันคอนัวร์แขวนกับกิ่งไม้', 'A little friend, everywhere', 1640, 2360],
-    ['crochet-sun-conure-details.jpg', 'รายละเอียดซันคอนัวร์โครเชต์และชาร์ม', 'The little details', 900, 1200],
-    ['crochet-sun-conure-collection.jpg', 'ภาพรวมซันคอนัวร์โครเชต์และอุปกรณ์ประกอบ', 'Sun Conure collection', 1640, 2360]
+    ['crochet-sun-conure-orange-flowers.jpg', 'ซันคอนัวโครเชต์บนดอกไม้สีส้ม', 'Orange blossoms', 2048, 2048],
+    ['crochet-sun-conure-autumn-leaves.jpg', 'ซันคอนัวโครเชต์บนใบไม้หลากสี', 'A little sunshine', 2048, 2048],
+    ['crochet-sun-conure-hanging.jpg', 'พวงกุญแจซันคอนัวแขวนกับกิ่งไม้', 'A little friend, everywhere', 1640, 2360],
+    ['crochet-sun-conure-details.jpg', 'รายละเอียดซันคอนัวโครเชต์และชาร์ม', 'The little details', 900, 1200],
+    ['crochet-sun-conure-collection.jpg', 'ภาพรวมซันคอนัวโครเชต์และอุปกรณ์ประกอบ', 'Sun Conure collection', 1640, 2360]
   ];
   const dailyShots = [
     ['daily-mixed-intro.png', 'Birbest Daily Pack สูตร Mixed Seed', 'Mixed Seed', 1254, 1254],
@@ -90,7 +90,7 @@
       const products = [
         ['daily-pack', 'daily-mixed-sachet.jpg', 'DAILY PACK', 'Mixed Seed', 'เมล็ดผสมแบ่งซองสำหรับค็อกคาเทล', 'เริ่มต้น 19 บาท', 941],
         ['cockatiel-crochet', 'crochet-cockatiel-pink-leaves.jpg', 'LITTLE GOODS', 'Cockatiel Crochet', 'พวงกุญแจค็อกคาเทล', '299 บาท', 2048],
-        ['sun-conure-crochet', 'crochet-sun-conure-orange-flowers.jpg', 'LITTLE GOODS', 'Sun Conure Crochet', 'พวงกุญแจซันคอนัวร์', '299 บาท', 2048]
+        ['sun-conure-crochet', 'crochet-sun-conure-orange-flowers.jpg', 'LITTLE GOODS', 'Sun Conure Crochet', 'พวงกุญแจซันคอนัว', '299 บาท', 2048]
       ];
       section.innerHTML = `<div class="product-heading"><div><p class="eyebrow">MADE WITH BIRDS IN MIND</p><h2>ของเล็ก ๆ สำหรับวันดี ๆ</h2><p>จากมื้ออาหารของน้อง ถึงเพื่อนตัวเล็กที่พกไปด้วยกัน</p></div><a class="pill" href="#/shop">ดูสินค้าทั้งหมด →</a></div><div class="home-product-selection">${products.map(([route,file,category,title,description,price,size])=>`<a class="shop-product" href="#/shop/${route}"><div class="shop-product-art"><img src="assets/${file}" alt="${description}" width="${size}" height="${size}" loading="lazy" decoding="async"></div><div class="shop-product-label"><div><p>${category}</p><h3>${title}</h3><span>${description}</span></div><span class="shop-product-arrow" aria-hidden="true">→</span></div></a>`).join('')}</div>`;
       return;
@@ -98,7 +98,7 @@
     const collection = sun ? sunShots : shots;
     section.dataset.gallery = 'crochet';
     section.innerHTML = detailMarkup(collection, `${sun ? 'Sun Conure' : 'Cockatiel'} Crochet`,
-      `พวงกุญแจ${sun ? 'ซันคอนัวร์สีส้มสดใส' : 'ค็อกคาเทลแก้มส้ม หงอนสีเหลือง'}โครเชต์ เพื่อนตัวเล็กที่พกไปด้วยกัน`,
+      `พวงกุญแจโครเชต์${sun ? 'ซันคอนัวสีส้มสดใส' : 'ค็อกคาเทลแก้มส้ม หงอนสีเหลือง'} เพื่อนตัวเล็กที่พกไปด้วยกัน`,
       '', '<p>พวงกุญแจจากคอลเลกชัน Birbest Little Goods</p><p>มีจำหน่ายบน Shopee และ Etsy ตรวจสอบราคา ค่าจัดส่ง และประเทศปลายทางที่ร้านแต่ละช่องทาง</p>', true);
     bindDetail(section, collection);
   }
@@ -125,7 +125,6 @@
       event.preventDefault(); show(current + (event.key === 'ArrowLeft' ? -1 : 1));
     }
   });
-  dialog.addEventListener('click', event => { if (event.target === dialog) dialog.close(); });
   dialog.addEventListener('close', () => {
     if (opener?.isConnected) opener.focus({ preventScroll:true });
     opener = null;
@@ -140,7 +139,7 @@
       pouchSection.innerHTML = detailMarkup(collection, pouch.title,
         `กระเป๋าโครเชต์ลาย${pouch.keywords} สำหรับเก็บของชิ้นเล็ก พร้อมห่วงคล้อง เพิ่มสีสันให้กระเป๋าใบโปรด`,
         `<p>ขนาดตามภาพสินค้า: 10 × 10 ซม.</p>`,
-        '<p>รายการนี้เป็นกระเป๋าโครเชต์ลายที่เลือก ภาพรวมคอลเลกชันและกระเป๋าใบใหญ่ใช้ประกอบการดูสินค้า ไม่ใช่ชุดรวมทุกลาย</p><p>ตรวจสอบรายละเอียดสินค้า ค่าจัดส่ง และสินค้าคงเหลือที่ร้านแต่ละช่องทางก่อนสั่งซื้อ</p>', true);
+        '<p>รายการนี้เป็นกระเป๋าโครเชต์ลายที่เลือก ภาพรวมคอลเลกชันและกระเป๋าใบใหญ่เป็นภาพประกอบสินค้า ไม่ใช่ชุดรวมทุกลาย</p><p>ตรวจสอบรายละเอียดสินค้า ค่าจัดส่ง และสินค้าคงเหลือที่ร้านแต่ละช่องทางก่อนสั่งซื้อ</p>', true);
       bindDetail(pouchSection, collection);
     }
     const birdToySection = document.querySelector('#shop-bird-toy-gallery');
@@ -159,18 +158,18 @@
       shirtSection.dataset.gallery = 'shirt';
       const collection = shirt.shots.map(shot=>[shot.file, shot.caption, shirt.title, shot.width, shot.height]);
       shirtSection.innerHTML = detailMarkup(collection, shirt.title,
-        'เสื้อครอปสีดำลายซันคอนัวร์หลากท่าทาง เติมสีสันสดใสในสไตล์ Birbest ให้ชุดวันสบาย ๆ',
+        'เสื้อครอปสีดำลายซันคอนัวหลากท่าทาง เติมสีสันสดใสในสไตล์ Birbest ให้ชุดวันสบาย ๆ',
         `<h3>ตารางไซซ์</h3><p>หน่วย: นิ้ว ตามตารางที่แบรนด์ระบุ</p><div class="shirt-size-table"><table><thead><tr><th scope="col">ไซซ์</th><th scope="col">อก</th><th scope="col">ยาว</th><th scope="col">ไหล่</th><th scope="col">ปลายแขน</th></tr></thead><tbody><tr><th scope="row">S</th><td>31</td><td>16</td><td>12 1/4</td><td>8.5</td></tr><tr><th scope="row">M</th><td>35</td><td>18 1/4</td><td>13 3/4</td><td>9.5</td></tr><tr><th scope="row">L</th><td>39</td><td>19 3/4</td><td>14 3/4</td><td>10.5</td></tr></tbody></table></div>`,
-        '<p>ตรวจสอบไซซ์ที่พร้อมจำหน่ายและค่าจัดส่งที่ร้านก่อนสั่งซื้อ ภาพตอนสวมใช้ประกอบการดูทรงเสื้อ</p>', true);
+        '<p>ตรวจสอบไซซ์ที่พร้อมจำหน่ายและค่าจัดส่งที่ร้านก่อนสั่งซื้อ ภาพขณะสวมใส่ใช้ประกอบการดูทรงเสื้อ</p>', true);
       bindDetail(shirtSection, collection);
     }
     const keychainSection = document.querySelector('#shop-keychain-gallery');
     const keychain = keychainSection && (window.BirbestKeychainProducts || []).find(p=>p.slug===keychainSection.dataset.product);
     if (keychain && !keychainSection.dataset.gallery) {
       keychainSection.dataset.gallery = 'keychain';
-      const collection = keychain.shots.map((shot, i)=>[shot.file, i === 0 ? `พวงกุญแจซันคอนัวร์ ${keychain.code}` : 'ภาพรวมลาย AS01–AS08', keychain.title, shot.width, shot.height]);
+      const collection = keychain.shots.map((shot, i)=>[shot.file, i === 0 ? `พวงกุญแจซันคอนัว ${keychain.code}` : 'ภาพรวมลาย AS01–AS08', keychain.title, shot.width, shot.height]);
       keychainSection.innerHTML = detailMarkup(collection, keychain.title,
-        `พวงกุญแจภาพซันคอนัวร์ลาย ${keychain.code} พร้อมชาร์มโลโก้ Birbest และเมล็ดทานตะวัน พกสีสันของเพื่อนตัวเล็กไปกับกุญแจหรือกระเป๋าใบโปรด`,
+        `พวงกุญแจภาพซันคอนัวลาย ${keychain.code} พร้อมชาร์มโลโก้ Birbest และเมล็ดทานตะวัน พกสีสันของเพื่อนตัวเล็กไปกับกุญแจหรือกระเป๋าใบโปรด`,
         ``,
         `<p>สินค้ารายการนี้คือลาย ${keychain.code} ภาพรวมคอลเลกชันใช้สำหรับเทียบลาย ไม่ใช่ชุดรวม 8 ชิ้น</p><p>ตรวจสอบตัวเลือกสินค้า ขนาด และค่าจัดส่งที่ร้านแต่ละช่องทางก่อนสั่งซื้อ</p>`, true);
       bindDetail(keychainSection, collection);
@@ -181,7 +180,7 @@
       stickerSection.dataset.gallery = 'sticker';
       const collection = sticker.shots.map((shot, i)=>[shot.file, `${sticker.title} · ${i === 0 ? 'ภาพสินค้า' : 'รายละเอียดคอลเลกชัน'}`, sticker.title, shot.width, shot.height]);
       stickerSection.innerHTML = detailMarkup(collection, sticker.title,
-        `สติกเกอร์ลาย${sticker.keywords} จากคอลเลกชัน Chirp Mochi Crayon มาเป็นแพ็กคู่ตัวใหญ่และตัวเล็ก เติมสีสันให้สมุดและของใช้ชิ้นโปรด`,
+        `สติกเกอร์ลาย${sticker.keywords} จากคอลเลกชัน Chirp Mochi Crayon แบบแพ็กคู่ ขนาดใหญ่และขนาดเล็ก เติมสีสันให้สมุดและของใช้ชิ้นโปรด`,
         ``,
         '<p>หลีกเลี่ยงการแช่น้ำและการติดบนภาชนะที่ต้องล้างน้ำบ่อย เพราะอาจทำให้สติกเกอร์เสียหายหรือมีอายุใช้งานสั้นลง</p><p>ตรวจสอบตัวเลือกสินค้า ราคา และค่าจัดส่งที่ร้านแต่ละช่องทางก่อนสั่งซื้อ</p>', true);
       bindDetail(stickerSection, collection);
@@ -192,7 +191,7 @@
       hatSection.dataset.gallery = 'hat';
       const collection = hat.shots.map((shot, i)=>[shot.file, `หมวก ${hat.title} · ภาพ ${i+1}`, hat.title, shot.width, shot.height]);
       hatSection.innerHTML = detailMarkup(collection, hat.title,
-        hat.slug === 'cockatiel-hat' ? 'Chirpy Fluffy Hat หมวกค็อกคาเทลโทนเหลืองอ่อน พร้อมหงอนและแก้มส้ม เติมความสนุกให้วันแต่งตัว' : 'Chirpy Fluffy Hat หมวกซันคอนัวร์สีส้ม พร้อมรายละเอียดสีเหลือง เขียว และน้ำเงิน เติมสีสันให้วันแต่งตัว',
+        hat.slug === 'cockatiel-hat' ? 'Chirpy Fluffy Hat หมวกค็อกคาเทลโทนเหลืองอ่อน พร้อมหงอนและแก้มส้ม เติมความสนุกให้วันแต่งตัว' : 'Chirpy Fluffy Hat หมวกซันคอนัวสีส้ม พร้อมรายละเอียดสีเหลือง เขียว และน้ำเงิน เติมสีสันให้วันแต่งตัว',
         ``,
         '<p>สอบถามขนาดและวิธีดูแลก่อนสั่งซื้อ ตรวจสอบตัวเลือกสินค้า ค่าจัดส่ง และประเทศปลายทางที่ร้านแต่ละช่องทาง</p>', true);
       bindDetail(hatSection, collection);

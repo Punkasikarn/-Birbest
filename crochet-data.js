@@ -640,7 +640,7 @@ window.BirbestCrochetProducts = [
   {
     "slug": "cockatoo-mitchell",
     "coverIndex": 1,
-    "title": "Mitchell Cockatoo",
+    "title": "Major Mitchell's Cockatoo",
     "group": "Cockatoo",
     "price": 299,
     "shots": [
@@ -785,7 +785,7 @@ window.BirbestCrochetProducts = [
   },
   {
     "slug": "greencheek-black-green-cream",
-    "title": "Green-cheek · Black Green Cream",
+    "title": "Green-cheeked Conure · Black, Green & Cream",
     "group": "Conure",
     "price": 299,
     "shots": [
@@ -821,7 +821,7 @@ window.BirbestCrochetProducts = [
   },
   {
     "slug": "greencheek-black-green-red",
-    "title": "Green-cheek · Black Green Red",
+    "title": "Green-cheeked Conure · Black, Green & Red",
     "group": "Conure",
     "price": 299,
     "shots": [
@@ -857,7 +857,7 @@ window.BirbestCrochetProducts = [
   },
   {
     "slug": "greencheek-turquoise",
-    "title": "Green-cheek · Turquoise",
+    "title": "Green-cheeked Conure · Turquoise",
     "group": "Conure",
     "price": 299,
     "shots": [
@@ -929,7 +929,7 @@ window.BirbestCrochetProducts = [
   },
   {
     "slug": "greencheek-pineapple",
-    "title": "Green-cheek · Pineapple",
+    "title": "Green-cheeked Conure · Pineapple",
     "group": "Conure",
     "price": 299,
     "shots": [
@@ -1182,7 +1182,7 @@ window.BirbestCrochetProducts = [
   },
   {
     "slug": "macaw-blue-gold",
-    "title": "Blue Gold Macaw",
+    "title": "Blue-and-gold Macaw",
     "group": "Macaw",
     "price": 299,
     "shots": [
