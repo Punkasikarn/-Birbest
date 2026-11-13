@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-12T18:12:45.291Z",
+  "createdAt": "2026-11-13T19:57:46.169Z",
   "testsPassed": 50,
-  "sourceBytes": 496354025,
-  "publicBytes": 126629353,
+  "sourceBytes": 496353990,
+  "publicBytes": 126629318,
   "optimized": 509,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -182,8 +182,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 15916,
-      "sha256": "0873705bd7c6d24146dfbb2b714513272441806596c34e472502e5af01324592"
+      "bytes": 15895,
+      "sha256": "543fc4024727f26e3a2cf26be5e9c5fc6784642ae3e12718e2db295e15e93f1a"
     },
     {
       "path": "keychain-data.js",
@@ -267,8 +267,8 @@
     },
     {
       "path": "robots.txt",
-      "bytes": 71,
-      "sha256": "b348e8ab39a671264fcbf6c6267084dd1f89e6f112205256ceaea0527471b532"
+      "bytes": 64,
+      "sha256": "02a9fb12c513667d466dfd1f7a259cb67a3ff8fef6337b18bcaffce9787df7c3"
     },
     {
       "path": "school-references.js",
@@ -292,8 +292,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 162,
-      "sha256": "64cbc14bac84ac056450f0fca352fcda2b7c44ac5495d2db03f0f0116be0f50a"
+      "bytes": 155,
+      "sha256": "4d74342d42a424c644ce1d3e5d810a7525d0a1125f7d4f2f78165790ef258f0a"
     },
     {
       "path": "sticker-data.js",
