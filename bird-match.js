@@ -138,6 +138,7 @@
   }
   if (typeof window.addEventListener === 'function') {
     window.addEventListener('resize',fitScene,{passive:true});
+    window.addEventListener('birbest:languagechange',()=>{if(dialog.open)render();});
     window.visualViewport?.addEventListener('resize',fitScene,{passive:true});
   }
   function render() {
@@ -179,11 +180,15 @@
       const resultGeneration=generation;
       const status=step.querySelector('[role=status]');
       const active=()=>dialog.open && index===prompts.length && generation===resultGeneration && status && step.querySelector('[role=status]')===status;
-      const text='ฉันได้ '+type+' · “'+types[type][0]+'” ในโลก Birbest แล้วคุณจะเป็นนกชนิดไหน?';
+      const english=window.BirbestLanguage?.language==='en';
+      const translated=source=>window.BirbestQuizEnglish?.[source] || source;
+      const text=english
+        ? 'I got '+type+' · "'+translated(types[type][0])+'" in the world of Birbest. Which bird would you be?'
+        : 'ฉันได้ '+type+' · “'+types[type][0]+'” ในโลก Birbest แล้วคุณจะเป็นนกชนิดไหน?';
       const url=location.protocol==='https:' ? location.origin+location.pathname+'?play=bird-match#home' : '';
       try {
         if(navigator.share) await navigator.share({text,...(url?{url}:{})});
-        else {await navigator.clipboard.writeText([text,url].filter(Boolean).join(' ')); if(active()) status.textContent='คัดลอกผลแล้ว';}
+        else {await navigator.clipboard.writeText([text,url].filter(Boolean).join(' ')); if(active()) status.textContent=english?translated('คัดลอกผลแล้ว'):'คัดลอกผลแล้ว';}
       } catch(err) {if(err?.name!=='AbortError' && active()) status.textContent=[text,url].join(' ');}
     }
     else if(e.target.hasAttribute('data-answer')) {

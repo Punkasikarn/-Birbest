@@ -59,11 +59,52 @@
   let language = 'th';
   Object.assign(copy, window.BirbestEnglishCopy || {});
   Object.assign(copy, window.BirbestStoriesEnglish || {});
+  Object.assign(copy, window.BirbestInterfaceEnglish || {});
+  Object.assign(copy, window.BirbestLearningEnglish || {});
+  Object.assign(copy, window.BirbestSchoolEnglish || {});
+  Object.assign(copy, window.BirbestPagesEnglish || {});
+  Object.assign(copy, window.BirbestQuizEnglish || {});
   try { if (localStorage.getItem('birbest-language') === 'en') language = 'en'; } catch {}
   const originals = new WeakMap();
   const attrs = new WeakMap();
   function translate(text) {
     if (Object.hasOwn(copy, text)) return copy[text];
+    if (text.includes(' | ')) return text.split(' | ').map(translate).join(' | ');
+    const quizStep = text.match(/^คุณเป็นนกชนิดไหน\? · (\d+) \/ 8$/);
+    if (quizStep) return `Which bird are you? · ${quizStep[1]} / 8`;
+    if (text.startsWith('ภาพจินตนาการ ')) return 'Imaginary portrait: '+translate(text.slice('ภาพจินตนาการ '.length));
+    if (text.includes(' · ')) return text.split(' · ').map(translate).join(' · ');
+    const questions = text.match(/^(\d+) คำถาม$/);
+    if (questions) return `${questions[1]} ${questions[1]==='1'?'question':'questions'}`;
+    const results = text.match(/^พบ (\d+) รายการ$/);
+    if (results) return `${results[1]} ${results[1]==='1'?'result':'results'} found`;
+    const lessonCount = text.match(/^ดูทั้ง (\d+) บท$/);
+    if (lessonCount) return `View all ${lessonCount[1]} lessons`;
+    const lessonPosition = text.match(/^บทที่ (\d+) จาก (\d+)$/);
+    if (lessonPosition) return `Lesson ${lessonPosition[1]} of ${lessonPosition[2]}`;
+    const checked = text.match(/^วันนี้ทำแล้ว (\d+) \/ 4 เรื่อง$/);
+    if (checked) return `${checked[1]} / 4 tasks completed today`;
+    const pending = text.match(/^บทเรียน(.+)กำลังเตรียมเนื้อหา$/);
+    if (pending) return `${translate(pending[1])} lessons are coming soon`;
+    const storySearch = text.match(/^การ์ตูน เรื่องเล่า (อุด้ง|แรปเตอร์) (.+)$/);
+    if (storySearch) return `Comics and stories · ${translate(storySearch[1])} · ${translate(storySearch[2])}`;
+    const searchCategories=[[/^กระเป๋า โครเชต์ ถัก Pouch .+$/,'Crochet bird pouches'],[/^ของเล่น อุปกรณ์นก .+$/,'Bird toys and accessories'],[/^สติกเกอร์ สติ๊กเกอร์ Chirp Mochi Crayon .+$/,'Chirp Mochi Crayon stickers']];
+    for (const [pattern,label] of searchCategories) if (pattern.test(text)) return label;
+    const crochetSearch=text.match(/^พวงกุญแจ โครเชต์ (.+)$/);
+    if(crochetSearch)return `Crochet keychains · ${translate(crochetSearch[1])}`;
+    const keychainSearch=text.match(/^พวงกุญแจภาพนก ซันคอนัว (AS\d{2})$/);
+    if(keychainSearch)return `Sun conure photo keychain ${keychainSearch[1]}`;
+    const hatSearch=text.match(/^หมวก Chirpy Fluffy Hat (.+)$/);
+    if(hatSearch)return `Chirpy Fluffy Hat · ${translate(hatSearch[1])}`;
+    const months=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+    const date = text.match(/^(\d{1,2}) (\S+) (\d{4})$/);
+    if (date && months.includes(date[2])) return new Date(Number(date[3])-543,months.indexOf(date[2]),Number(date[1])).toLocaleDateString('en-GB',{dateStyle:'long'});
+    const prefixes = [['ก่อนหน้า: ','Previous: '],['เรื่องถัดไป: ','Next: '],['← บทก่อนหน้า: ','← Previous lesson: '],['บทถัดไป: ','Next lesson: '],['หมวดถัดไป: ','Next section: '],['อ่านต่อ: ','Read next: '],['อ่านแหล่งข้อมูล: ','Read the source: '],['พักอ่านเรื่องเล่า: ','Take a story break: '],['อีกเรื่อง: ','Another story: '],['ตอนสั้นของ','A short story with '],['มารู้จัก','Meet '],['รู้จัก','Meet '],['รวมเรื่อง','Explore: '],['ลำดับบท','Lesson navigation: '],['เรียนรู้','Learn about ']];
+    for (const [th,en] of prefixes) if (text.startsWith(th) && text.length>th.length) return en+translate(text.slice(th.length));
+    if (text.endsWith(' →')) return translate(text.slice(0,-2))+' →';
+    if (text.startsWith('← ')) return '← '+translate(text.slice(2));
+    const image = text.match(/^(ขยายภาพ: |เปิดภาพต้นฉบับ |ภาพ (\d+): )(.+)$/);
+    if (image) return `${image[2] ? 'Image '+image[2]+': ' : image[1].startsWith('ขยาย') ? 'Enlarge: ' : 'Open original image: '}${translate(image[3])}`;
     if (/^ฉาก \d+ \/ \d+$/.test(text)) return text.replace('ฉาก','Scene');
     if (/^ช่องที่ \d+$/.test(text)) return text.replace('ช่องที่','Panel');
     const products = text.match(/^(\d+) รายการ$/);
@@ -80,15 +121,22 @@
   switcher.innerHTML = '<button type="button" lang="th" data-language="th">TH</button><button type="button" lang="en" data-language="en">EN</button>';
   document.querySelector('.site-header .menu-toggle').before(switcher);
   const notice = document.createElement('p'); notice.className = 'language-notice'; notice.lang = 'en';
-  notice.textContent = 'English preview: some interactive content and Bird School lessons are still in Thai. Product artwork is shown in its original language.';
+  notice.textContent = 'Product artwork is shown in its original language. Bird School is educational content awaiting veterinary review.';
   document.querySelector('.site-header').after(notice);
   let scheduled = false;
+  let titleRecord;
   const observer = new MutationObserver(() => {
     if (!scheduled) { scheduled = true; queueMicrotask(() => { scheduled = false; apply(); }); }
   });
   function apply() {
     observer.disconnect();
     document.documentElement.lang = language;
+    if (typeof document.title === 'string') {
+      if (!titleRecord || document.title !== titleRecord.last) titleRecord = {source:document.title};
+      const title = language === 'en' ? translate(titleRecord.source) : titleRecord.source;
+      if (document.title !== title) document.title = title;
+      titleRecord.last = title;
+    }
     notice.hidden = language !== 'en';
     switcher.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.language === language)));
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -122,6 +170,7 @@
     language = button.dataset.language;
     try { localStorage.setItem('birbest-language',language); } catch {}
     apply();
+    if (typeof window.dispatchEvent === 'function') window.dispatchEvent(new CustomEvent('birbest:languagechange', {detail:{language}}));
   });
   window.BirbestLanguage = {translate, apply, get language() { return language; }};
   apply();

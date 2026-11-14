@@ -46,8 +46,8 @@
     host.dataset.expanded = 'true';
     host.innerHTML = `<div class="shop-tools"><label>ค้นหาสินค้า<input type="search" data-shop-query placeholder="ชื่อสินค้า / สายพันธุ์" autocomplete="off"></label><label>หมวดสินค้า<select data-shop-group><option value="">สินค้าทั้งหมด</option>Daily Pack</option>${groups.map(g=>`<option value="${escape(g)}">${escape(g === 'Other Birds' ? 'นกชนิดอื่น ๆ' : g)}</option>`).join('')}</select></label></div><p class="shop-count" role="status" aria-live="polite"></p><div class="crochet-grid"></div><div class="shop-empty" hidden><p>ยังไม่พบสินค้าที่ตรงกัน</p><button type="button" class="pill" data-shop-reset>ดูสินค้าทั้งหมด</button></div>`;
     const picks = [
-      ['WINTER EDIT','รับลมหนาว',['cockatiel-hat','chirp-snug-hut'],['ดูหมวก','ดูเต็นท์นก'],'shop-cockatiel-hat-banner.webp'],
-      ['BIRBEST PICKS','Chirpy Animal Hood สำหรับนก',['chirp-snug-hut'],['ดูฮู้ดสำหรับนก'],'shop-animal-hood-banner.webp']
+      ['WINTER EDIT','รับลมหนาว',['cockatiel-hat','chirp-snug-hut'],['ดูหมวก','ดูเต็นท์นก'],'shop-fluffy-hat-banner-20261115.webp'],
+      ['BIRBEST PICKS','Chirp Snug Hut สำหรับนก',['chirp-snug-hut'],['ดูเต็นท์นก Chirp Snug Hut'],'shop-chirp-snug-hut-banner-20261115.webp']
     ];
     const rail = document.createElement('section');
     rail.className = 'season-edit';

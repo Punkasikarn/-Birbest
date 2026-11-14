@@ -423,7 +423,8 @@
       const search=()=>{
         const query=input.value.trim().toLocaleLowerCase();
         const terms=query.split(/\s+/).filter(Boolean);
-        const found=query?searchIndex.filter(item=>terms.every(term=>`${item.title} ${item.text} ${item.keywords||''}`.toLocaleLowerCase().includes(term))):[];
+        const englishText=item=>[item.title,item.text,item.keywords||''].map(text=>window.BirbestLanguage?.translate(text)||text).join(' ');
+        const found=query?searchIndex.filter(item=>terms.every(term=>`${item.href} ${item.title} ${item.text} ${item.keywords||''} ${englishText(item)}`.toLocaleLowerCase().includes(term))):[];
         view.querySelector('#search-status').textContent=query?(found.length?`พบ ${found.length} รายการ`:'ยังไม่เจอเรื่องนี้ ลองใช้คำสั้นลง หรือเลือกจากมุมด้านล่างได้เลย'):'วันนี้อยากแวะมุมไหน?';
         view.querySelector('#search-results').innerHTML=found.length?found.map(item=>linkCard(item.href,item.title,item.text)).join(''):availableSpecies.map(id=>linkCard('learn/'+id,'เรียนรู้'+BirbestLearning.getSpecies(id).label,'เลือกเรื่องที่อยากรู้ใน Bird School')).join('')+linkCard('stories','เรื่องเล่าของเพื่อนตัวเล็ก','แวะหาอุด้งกับแรปเตอร์')+linkCard('contact','ติดต่อและติดตาม','โซเชียลและร้านของ Birbest');
       };

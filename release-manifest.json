@@ -1,9 +1,9 @@
 {
-  "createdAt": "2026-11-13T19:57:46.169Z",
-  "testsPassed": 50,
-  "sourceBytes": 496353990,
-  "publicBytes": 126629318,
-  "optimized": 509,
+  "createdAt": "2026-11-14T18:47:23.262Z",
+  "testsPassed": 56,
+  "sourceBytes": 503436610,
+  "publicBytes": 128739792,
+  "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
     "assets/quiz-journey/scene-1.png",
@@ -37,8 +37,8 @@
   "files": [
     {
       "path": "banner-carousel.js",
-      "bytes": 5174,
-      "sha256": "a6cb9a4049845bf5b9c6b9ba8794ccc42b04a138882ac79d6b032cb72c7af6b3"
+      "bytes": 5185,
+      "sha256": "cdbc02c748bc5ecec53b5695a93641994cc1d302e14b70c2b6b3527014f43a7d"
     },
     {
       "path": "bird-match-scoring.js",
@@ -47,8 +47,8 @@
     },
     {
       "path": "bird-match.js",
-      "bytes": 50162,
-      "sha256": "2f2f101a800095c42832240ebf6ff9ee743b1b80fa3f9ef7b0227574c7e8766a"
+      "bytes": 50577,
+      "sha256": "d30a87cadfe9ef987293c078ed89460e63d79b28b0c665a1e1cd5cf31bab525c"
     },
     {
       "path": "bird-toy-data.js",
@@ -72,8 +72,8 @@
     },
     {
       "path": "crochet-catalog.js",
-      "bytes": 10467,
-      "sha256": "85cfabd2f192984f6b86ee76161636df29e2afd20b7e59bea9323fa33f46c560"
+      "bytes": 10484,
+      "sha256": "82d50f467cf329a49981e073e31d2276631dee70b1b5c03ad668329baafedf99"
     },
     {
       "path": "crochet-data.js",
@@ -92,8 +92,8 @@
     },
     {
       "path": "flow.js",
-      "bytes": 118554,
-      "sha256": "30df2b0a70eb8d2d32ef60f24fbaa289eb8258b3836d76a9f65248b59ae50626"
+      "bytes": 118729,
+      "sha256": "95893deca22efbc235a1978ce757537b19776cfb2b8cda8a0c2c72709ef09c6e"
     },
     {
       "path": "footer-social.css",
@@ -107,8 +107,8 @@
     },
     {
       "path": "hero-speech.js",
-      "bytes": 2133,
-      "sha256": "85d1d668253dd13ac2346a431dffb32d69e59ecafba79773e84415b5db10829e"
+      "bytes": 2702,
+      "sha256": "e549ff037da0fc88f92d8599f775f1dae02cf5e55fcbeec96b37cf78dbfb92bd"
     },
     {
       "path": "home-chapters-brand-accents.css",
@@ -122,8 +122,8 @@
     },
     {
       "path": "home-chapters.js",
-      "bytes": 9734,
-      "sha256": "5d92062dcbda6b0d7e4a42791bbc13c80e90a9691e3a9b99f769a1a7fd213a44"
+      "bytes": 9740,
+      "sha256": "a1cd81a11dc2c429b4b2b8812f78838fcf049ee7959ec356951f4be495031e3c"
     },
     {
       "path": "home-cloud-reveal.css",
@@ -182,8 +182,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 15895,
-      "sha256": "543fc4024727f26e3a2cf26be5e9c5fc6784642ae3e12718e2db295e15e93f1a"
+      "bytes": 16157,
+      "sha256": "96b48d979d9abce7284315b3778df5e86d7116c98846749ee9df007a553dbae3"
     },
     {
       "path": "keychain-data.js",
@@ -194,6 +194,31 @@
       "path": "language-commerce.js",
       "bytes": 29968,
       "sha256": "3605f4a36cc815e41b92c72697e2b383eeb0541dba0e0222163cacf132dd3ebc"
+    },
+    {
+      "path": "language-interface.js",
+      "bytes": 17968,
+      "sha256": "c9caff0ac6aaa75eb9a52d7ed9f7b5dfbe2b1f84b7e01286113a0b34cb431bac"
+    },
+    {
+      "path": "language-learning.js",
+      "bytes": 151290,
+      "sha256": "682ad2a42735c0305a87c52f8a66133103adad9afc32b7489b4cd7bfa5454c74"
+    },
+    {
+      "path": "language-pages.js",
+      "bytes": 61565,
+      "sha256": "3f37a62cd4ba629a72379ebf4cfdd282edebcc8bcc213cf86c25fecc45ef0567"
+    },
+    {
+      "path": "language-quiz.js",
+      "bytes": 65461,
+      "sha256": "c5ed70f29b8d1a2d53cafbd6c5039052bf1dfa13f51ee52f090b67af1b1cd2a5"
+    },
+    {
+      "path": "language-school.js",
+      "bytes": 54445,
+      "sha256": "3925e78c0a10487ae915b9dabe12a931b4ef5544418a52846f190cda6d3e9113"
     },
     {
       "path": "language-stories.js",
@@ -207,8 +232,8 @@
     },
     {
       "path": "language.js",
-      "bytes": 14031,
-      "sha256": "635330fcc4bde46ad5c427a25df590b780466e49db1330ffa50f0d55e46b7076"
+      "bytes": 19364,
+      "sha256": "374f3cf4a8671fd0112901020ff98d79ee0dd01448f8a20c706da9a4fa198513"
     },
     {
       "path": "learn-menu.js",
@@ -282,8 +307,8 @@
     },
     {
       "path": "script.js",
-      "bytes": 11792,
-      "sha256": "ce0051cc47149c76319185e7b50522e0430fc5c61ff1f5008549664bdf9af7e4"
+      "bytes": 12241,
+      "sha256": "ef4a7ded2ba6f2a9972c35c81d6c4ede93a162c91819331e6b24ce8b8275773e"
     },
     {
       "path": "shirt-data.js",
@@ -2571,9 +2596,29 @@
       "sha256": "ea26022631cbb390c049d9a95d949a010ff8a350e2398547391a71f41de10853"
     },
     {
+      "path": "assets/shop-chirp-snug-hut-banner-20261115.png",
+      "bytes": 660640,
+      "sha256": "fecd211ca5f7a19ae13d096643a6093b3125aedeb0928e1bca951c6c2c9dbdb3"
+    },
+    {
+      "path": "assets/shop-chirp-snug-hut-banner-20261115.webp",
+      "bytes": 175886,
+      "sha256": "1f5be98a149d7de9526f8f06e0b41c29eb8d17234cb44f28abd9438420ce972d"
+    },
+    {
       "path": "assets/shop-cockatiel-hat-banner.webp",
       "bytes": 108998,
       "sha256": "f5262b0ca0eceb710af9eba55de4012bb04f07e9b5dfc41e1bbaafa60f1d51f6"
+    },
+    {
+      "path": "assets/shop-fluffy-hat-banner-20261115.png",
+      "bytes": 761836,
+      "sha256": "8fafee44092a60ccafa24b606e1c7405f10421873d06fe18b7780eec70ddef55"
+    },
+    {
+      "path": "assets/shop-fluffy-hat-banner-20261115.webp",
+      "bytes": 154146,
+      "sha256": "61e2fdaa16462709c51a0a23e39fd93e9baa1beeafab574b9cb0ad81f25351ed"
     },
     {
       "path": "assets/social/etsy.svg",

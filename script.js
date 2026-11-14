@@ -91,7 +91,16 @@ function renderQuestion(){
         option.classList.toggle('incorrect',i===index&&index!==q.answer);
       });
       const result=document.querySelector('.quiz-result');
-      result.textContent=(index===q.answer?'ใช่เลย! ':'คำตอบคือ '+q.options[q.answer]+' · ')+q.explanation+' ';
+      result.replaceChildren();
+      const feedback=document.createElement('span');
+      feedback.textContent=index===q.answer?'ใช่เลย!':'คำตอบคือ';
+      result.append(feedback,document.createTextNode(' '));
+      if(index!==q.answer){
+        const correct=document.createElement('span');correct.textContent=q.options[q.answer];
+        result.append(correct,document.createTextNode(' · '));
+      }
+      const explanation=document.createElement('span');explanation.textContent=q.explanation;
+      result.append(explanation,document.createTextNode(' '));
       const source=document.createElement('a');
       source.href=q.source;
       source.target='_blank';
