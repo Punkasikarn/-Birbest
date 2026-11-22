@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-14T19:02:47.595Z",
-  "testsPassed": 56,
-  "sourceBytes": 503436701,
-  "publicBytes": 128739883,
+  "createdAt": "2026-11-22T17:56:41.088Z",
+  "testsPassed": 57,
+  "sourceBytes": 503461577,
+  "publicBytes": 128764759,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -182,8 +182,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 16248,
-      "sha256": "b11a0016336be575e08b8518827664e49441389454aa5c713908bcef88393ac5"
+      "bytes": 16264,
+      "sha256": "e8c2518783d7a9dae71edfe82c197575f6c4d340ac907dbcc01ecf7a782847df"
     },
     {
       "path": "keychain-data.js",
@@ -1632,8 +1632,8 @@
     },
     {
       "path": "assets/favicon.png",
-      "bytes": 3015,
-      "sha256": "d63f8189b00fae48b828c0a5b30de882641c5c1706f32b0f9ef183a1732cee52"
+      "bytes": 27875,
+      "sha256": "9817cc51dcbad1a2697ede10935c0ca07d76b658bfd01c95f3c35768bc2db6f5"
     },
     {
       "path": "assets/fonts/Zyzol-Bold.otf",
