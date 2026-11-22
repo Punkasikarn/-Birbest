@@ -8,18 +8,19 @@
   const keychains = window.BirbestKeychainProducts || [];
   const shirts = window.BirbestShirtProducts || [];
   const birdToys = window.BirbestBirdToyProducts || [];
+  const cleaners = window.BirbestCleanerProducts || [];
   const pouches = window.BirbestPouchProducts || [];
-  const groups = [...new Set([...products, ...hats, ...stickers, ...keychains, ...shirts, ...birdToys, ...pouches].map(p => p.group))];
+  const groups = [...new Set([...products, ...hats, ...stickers, ...keychains, ...shirts, ...birdToys, ...cleaners, ...pouches].map(p => p.group))];
   const thaiNames = {'Cockatiel':'ค็อกคาเทล','Conure':'คอนัวร์ ซันคอนัว กรีนชีค','African Grey':'แอฟริกันเกรย์','Alexandrine':'อเล็กซานดรีน','Budgie':'หงส์หยก','Caique':'ไคค์','Cockatoo':'กระตั้ว','Eclectus':'อิเล็คตัส','Forpus':'ฟอพัส','Lovebird':'เลิฟเบิร์ด','Macaw':'มาคอว์','Monk':'ม็องค์','Rainbow Lorikeet':'เรนโบว์ ลอริคีท','Ringneck':'ริงเน็ค','Other Birds':'นกชนิดอื่น'};
   const daily = {slug:'daily-pack',title:'Mixed Seed',group:'Daily Pack',price:19,shots:[{file:'daily-mixed-sachet.jpg',width:941,height:941}]};
-  const items = [daily, ...birdToys, ...hats, ...shirts, ...pouches, ...stickers, ...keychains, ...products];
+  const items = [daily, ...cleaners, ...birdToys, ...hats, ...shirts, ...pouches, ...stickers, ...keychains, ...products];
   function card(p) {
     const photo = p.shots[p.coverIndex ?? 0];
     const isFood = p.slug === 'daily-pack';
     if (p.kind === 'pouch') {
       return `<a class="shop-product" href="#/shop/${escape(p.slug)}"><div class="shop-product-art"><img src="assets/${escape(photo.file)}" alt="กระเป๋าโครเชต์ ${escape(p.keywords)}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async"></div><div class="shop-product-label"><div><p>BIRBEST CROCHET POUCH</p><h2>${escape(p.title)}</h2><span>กระเป๋าโครเชต์ลายนก</span></div><span class="shop-product-arrow" aria-hidden="true">→</span></div></a>`;
     }
-    if (p.kind === 'bird-toy') {
+    if (p.kind === 'bird-toy' || p.kind === 'cleaner') {
       return `<a class="shop-product" href="#/shop/${escape(p.slug)}"><div class="shop-product-art"><img src="assets/${escape(photo.file)}" alt="${escape(p.title+' '+p.subtitle)}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async"></div><div class="shop-product-label"><div><p>BIRBEST BIRD ACCESSORIES</p><h2>${escape(p.title)}</h2><span>${escape(p.subtitle)}</span></div><span class="shop-product-arrow" aria-hidden="true">→</span></div></a>`;
     }
     if (p.kind === 'shirt') {

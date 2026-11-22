@@ -131,6 +131,16 @@
   });
   function mountShop() {
     window.BirbestCrochet?.mountCatalog();
+    const cleanerSection = document.querySelector('#shop-cleaner-gallery');
+    const cleaner = cleanerSection && (window.BirbestCleanerProducts || []).find(p=>p.slug===cleanerSection.dataset.product);
+    if (cleaner && !cleanerSection.dataset.gallery) {
+      cleanerSection.dataset.gallery = 'cleaner';
+      const collection = cleaner.shots.map(shot=>[shot.file, shot.caption, cleaner.title, shot.width, shot.height]);
+      cleanerSection.innerHTML = detailMarkup(collection, cleaner.title, cleaner.description,
+        '<h3>ขนาดตามภาพสินค้า</h3><p>250 ml / 500 ml</p>',
+        '<p>ตรวจสอบขนาด ราคา และสินค้าคงเหลือล่าสุดบน Shopee ก่อนสั่งซื้อ</p><p>อ่านวิธีใช้และคำเตือนบนฉลากก่อนใช้งาน ผลิตภัณฑ์สำหรับพื้นที่และอุปกรณ์ ไม่ใช่สำหรับฉีดบนตัวนก</p><details><summary>เอกสารอ้างอิงจากผู้ผลิต</summary><p>รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC &gt;50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที</p><a class="route-link" href="assets/cleaner/mic-reference-20261123.jpg" target="_blank" rel="noopener noreferrer">เปิดรายงานอ้างอิง MIC ↗</a></details>');
+      bindDetail(cleanerSection, collection);
+    }
     const pouchSection = document.querySelector('#shop-pouch-gallery');
     const pouch = pouchSection && (window.BirbestPouchProducts || []).find(p=>p.slug===pouchSection.dataset.product);
     if (pouch && !pouchSection.dataset.gallery) {

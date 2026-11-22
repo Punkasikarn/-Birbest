@@ -162,6 +162,7 @@
   searchIndex.push({href:'contact',title:'ติดต่อและติดตาม Birbest',text:'ช่องทางติดต่อ Instagram Facebook TikTok YouTube Shopee Etsy Linktree'});
   (window.BirbestPouchProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:'กระเป๋า โครเชต์ ถัก Pouch '+p.keywords}));
   (window.BirbestBirdToyProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:'ของเล่น อุปกรณ์นก '+p.keywords}));
+  (window.BirbestCleanerProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:p.subtitle+' '+p.keywords}));
   (window.BirbestShirtProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:'เสื้อครอป สีดำ ซันคอนัว S M L ตารางไซซ์'}));
   (window.BirbestKeychainProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:'พวงกุญแจภาพนก ซันคอนัว '+p.code}));
   (window.BirbestStickerProducts || []).forEach(p=>searchIndex.push({href:'shop/'+p.slug,title:p.title,text:'สติกเกอร์ สติ๊กเกอร์ Chirp Mochi Crayon '+p.keywords}));
@@ -234,6 +235,12 @@
       view.focus({preventScroll:true});window.scrollTo(0,0);return;
     }
     const birdToyProduct = route.startsWith('shop/') && (window.BirbestBirdToyProducts || []).find(p=>p.slug===route.slice(5));
+    const cleanerProduct = route.startsWith('shop/') && (window.BirbestCleanerProducts || []).find(p=>p.slug===route.slice(5));
+    if(cleanerProduct){
+      view.innerHTML=heading(cleanerProduct.title,cleanerProduct.subtitle,'<a href="#/shop">ร้านค้า</a>')+`<section id="shop-cleaner-gallery" class="route-section" data-product="${esc(cleanerProduct.slug)}" aria-label="${esc(cleanerProduct.title)}"></section>`;
+      document.title=cleanerProduct.title+' | Birbest';
+      view.focus({preventScroll:true});window.scrollTo(0,0);return;
+    }
     if(birdToyProduct){
       view.innerHTML=heading(birdToyProduct.title,birdToyProduct.subtitle,'<a href="#/shop">ร้านค้า</a>')+`<section id="shop-bird-toy-gallery" class="route-section" data-product="${esc(birdToyProduct.slug)}" aria-label="${esc(birdToyProduct.title)}"></section>`;
       document.title=birdToyProduct.title+' | Birbest';

@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-22T17:56:41.088Z",
-  "testsPassed": 57,
-  "sourceBytes": 503461577,
-  "publicBytes": 128764759,
+  "createdAt": "2026-11-22T20:47:47.960Z",
+  "testsPassed": 58,
+  "sourceBytes": 511014013,
+  "publicBytes": 129947440,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -72,8 +72,8 @@
     },
     {
       "path": "crochet-catalog.js",
-      "bytes": 10484,
-      "sha256": "82d50f467cf329a49981e073e31d2276631dee70b1b5c03ad668329baafedf99"
+      "bytes": 10591,
+      "sha256": "aae3952ca0aa205a6ee2e01a6cc9ff4754f0b5445df5e75713296e4d19bb1911"
     },
     {
       "path": "crochet-data.js",
@@ -92,8 +92,8 @@
     },
     {
       "path": "flow.js",
-      "bytes": 118729,
-      "sha256": "95893deca22efbc235a1978ce757537b19776cfb2b8cda8a0c2c72709ef09c6e"
+      "bytes": 119425,
+      "sha256": "45d9901c535604ce318a78c94acbeb867d614c0412c0cead27de832897fd1768"
     },
     {
       "path": "footer-social.css",
@@ -172,18 +172,18 @@
     },
     {
       "path": "home-products.css",
-      "bytes": 11032,
-      "sha256": "6487e40b17590a7adb8c3dc5b39b60f1d5f6325ee96a99fb7b284897119fe6c6"
+      "bytes": 11092,
+      "sha256": "76231f5955abaad57a698ba220132cf7205ea961e33fc560d695e76762bcad4d"
     },
     {
       "path": "home-products.js",
-      "bytes": 23735,
-      "sha256": "d3537582245043437509e6345c6d47c4d0ff898c0b7dd24430cbe8c27bd812b2"
+      "bytes": 25653,
+      "sha256": "73bedacd3f831eb851beb30ed89abc77e56031f2da66ac044e0be84bb8bad2a6"
     },
     {
       "path": "index.html",
-      "bytes": 16264,
-      "sha256": "e8c2518783d7a9dae71edfe82c197575f6c4d340ac907dbcc01ecf7a782847df"
+      "bytes": 16378,
+      "sha256": "f5914f9f0ed5a750eb0a79f50c539692b52e3d43967c110c0cfaee72234f2c01"
     },
     {
       "path": "keychain-data.js",
@@ -192,8 +192,8 @@
     },
     {
       "path": "language-commerce.js",
-      "bytes": 29968,
-      "sha256": "3605f4a36cc815e41b92c72697e2b383eeb0541dba0e0222163cacf132dd3ebc"
+      "bytes": 33028,
+      "sha256": "ad24bf4a75138bd1748dd475a209e122fba165f3653694e90705abe33f8ab6cf"
     },
     {
       "path": "language-interface.js",
@@ -262,8 +262,8 @@
     },
     {
       "path": "marketplace-links.js",
-      "bytes": 11841,
-      "sha256": "3280c6e5fd966674a69526455938e4a0702516379f44218600fd74b90f463947"
+      "bytes": 11942,
+      "sha256": "ec3301af68d309ad3bce6a7ed006a52e3f31b999bd4e80741b2ea932479e5f13"
     },
     {
       "path": "mobile-primary-nav.js",
@@ -3054,6 +3054,46 @@
       "path": "assets/welcome-setup-overview.png",
       "bytes": 796773,
       "sha256": "915d763359a71a7fb2e97a1f99cdfcb3761955295dd782b96f2e1232758ab3b1"
+    },
+    {
+      "path": "cleaner-data.js",
+      "bytes": 1551,
+      "sha256": "b1e10284f8732fa5910d1484ee5e8e8cc31a7e1744bda7e1df284c493f7fed71"
+    },
+    {
+      "path": "assets/cleaner/250ml-20261123.webp",
+      "bytes": 57896,
+      "sha256": "1d5f962c2569257adb6906f4ff29268317b18d1d37018b1abf46040dfe5a98c0"
+    },
+    {
+      "path": "assets/cleaner/500ml-20261123.webp",
+      "bytes": 59004,
+      "sha256": "70cfea407dac5e06d41e79039d4d792515cc104d963b585984f99fd4f965f8be"
+    },
+    {
+      "path": "assets/cleaner/cover-20261123.webp",
+      "bytes": 189886,
+      "sha256": "bd983887fa9fd38cbb8988f3d77eb2b01e242b528218c28fbe2950748945cd7a"
+    },
+    {
+      "path": "assets/cleaner/efficacy-20261123.webp",
+      "bytes": 159890,
+      "sha256": "c4968a387fc6996d6cfb480a33c80871bc90f3e836412f979e3e0a025e32e6d1"
+    },
+    {
+      "path": "assets/cleaner/instructions-20261123.webp",
+      "bytes": 245202,
+      "sha256": "d7b8c3cb4c9905477f76bc11d82c909015a1b76876fadfe9e8009b486c2a13c8"
+    },
+    {
+      "path": "assets/cleaner/mic-reference-20261123.jpg",
+      "bytes": 217900,
+      "sha256": "6feddfccf53407168c0c1c0ecab1e01c2596363f1ff994b73a302d1b0b061556"
+    },
+    {
+      "path": "assets/cleaner/surfaces-20261123.webp",
+      "bytes": 245296,
+      "sha256": "75bb25c58b6dffa72b55206caeba3d51c0bb0aabb1af826dc1f6e3674d4c3d57"
     }
   ]
 }

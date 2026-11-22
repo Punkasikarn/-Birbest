@@ -1,5 +1,8 @@
 // Founder links and Etsy variant inspection, 2026-11-03. Daily formula mapping remains separate.
 window.BirbestMarketplaceLinks = {
+  "bird-home-cleaner": {
+    "shopee": "https://shopee.co.th/product/1289399006/48022002547"
+  },
   "chirp-hanging-feeder": {
     "shopee": "https://shopee.co.th/product/1289399006/25289241036"
   },

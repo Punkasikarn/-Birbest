@@ -107,5 +107,27 @@
       copy[`${p.title} · ${i === 0 ? 'ภาพสินค้า' : 'รายละเอียดคอลเลกชัน'}`] = `${p.title} · ${i === 0 ? 'Product image' : 'Collection details'}`;
     });
   }
+  Object.assign(copy, {
+    'ทำความสะอาด':'Cleaning',
+    'สเปรย์ทำความสะอาดพื้นที่และอุปกรณ์ของนก':'Cleaning spray for bird spaces and equipment',
+    'Birbest Bird Home Cleaner สำหรับดูแลความสะอาดกรง คอน ถ้วยอาหารและน้ำ และอุปกรณ์ของนก':'Birbest Bird Home Cleaner for cleaning cages, perches, food and water bowls, and bird equipment.',
+    'ขนาดตามภาพสินค้า':'Sizes shown',
+    'ตรวจสอบขนาด ราคา และสินค้าคงเหลือล่าสุดบน Shopee ก่อนสั่งซื้อ':'Check current sizes, prices and availability on Shopee before ordering.',
+    'อ่านวิธีใช้และคำเตือนบนฉลากก่อนใช้งาน ผลิตภัณฑ์สำหรับพื้นที่และอุปกรณ์ ไม่ใช่สำหรับฉีดบนตัวนก':'Read the label directions and warnings before use. For spaces and equipment, not for spraying onto birds.',
+    'เอกสารอ้างอิงจากผู้ผลิต':'Manufacturer reference document',
+    'รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC >50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที':'The SteriGlobe (PET) MIC report dated 21 September 2020 reports MIC >50 ppm for the organisms tested. It is a different study from the AOAC data in the promotional image, not certification of the current Birbest batch or evidence of a 10-minute disinfection time.',
+    'เปิดรายงานอ้างอิง MIC ↗':'Open the MIC reference report ↗',
+    'พื้นที่และอุปกรณ์ของนก':'Bird spaces and equipment',
+    'ขั้นตอนการใช้งานตามภาพสินค้า':'Directions shown in the product artwork',
+    'ข้อมูลผลทดสอบตามภาพโฆษณาสินค้า':'Test information shown in the promotional artwork'
+  });
+  for (const product of window.BirbestCleanerProducts || []) {
+    copy[product.title+' '+product.subtitle] = product.title+' - '+copy[product.subtitle];
+    product.shots.forEach((shot,i)=>{
+      const caption = copy[shot.caption] || shot.caption;
+      copy['ขยายภาพ: '+shot.caption] = 'Enlarge: '+caption;
+      copy[`ภาพ ${i+1}: ${shot.caption}`] = `Image ${i+1}: ${caption}`;
+    });
+  }
   window.BirbestEnglishCopy = Object.freeze(copy);
 })();
