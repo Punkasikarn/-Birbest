@@ -109,6 +109,7 @@
   }
   Object.assign(copy, {
     'ทำความสะอาด':'Cleaning',
+    'เอกสารอ้างอิง MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่ผล AOAC ในภาพ 03':'SteriGlobe (PET) MIC reference report from 2020, not the AOAC results in image 03',
     'สเปรย์ทำความสะอาดพื้นที่และอุปกรณ์ของนก':'Cleaning spray for bird spaces and equipment',
     'Birbest Bird Home Cleaner สำหรับดูแลความสะอาดกรง คอน ถ้วยอาหารและน้ำ และอุปกรณ์ของนก':'Birbest Bird Home Cleaner for cleaning cages, perches, food and water bowls, and bird equipment.',
     'ขนาดตามภาพสินค้า':'Sizes shown',

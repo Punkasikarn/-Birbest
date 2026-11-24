@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-22T20:47:47.960Z",
+  "createdAt": "2026-11-24T17:00:34.377Z",
   "testsPassed": 58,
-  "sourceBytes": 511014013,
-  "publicBytes": 129947440,
+  "sourceBytes": 511014454,
+  "publicBytes": 129947881,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -183,7 +183,7 @@
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "f5914f9f0ed5a750eb0a79f50c539692b52e3d43967c110c0cfaee72234f2c01"
+      "sha256": "feb2f9f83a11edea5f2f59c01ab704ad381cbb5b613ac04262cd16cabac4e5c0"
     },
     {
       "path": "keychain-data.js",
@@ -192,8 +192,8 @@
     },
     {
       "path": "language-commerce.js",
-      "bytes": 33028,
-      "sha256": "ad24bf4a75138bd1748dd475a209e122fba165f3653694e90705abe33f8ab6cf"
+      "bytes": 33252,
+      "sha256": "ef319f17864f5f19761922a72dd1a777fe419d0735aabf08791d878bffba0168"
     },
     {
       "path": "language-interface.js",
@@ -3057,8 +3057,8 @@
     },
     {
       "path": "cleaner-data.js",
-      "bytes": 1551,
-      "sha256": "b1e10284f8732fa5910d1484ee5e8e8cc31a7e1744bda7e1df284c493f7fed71"
+      "bytes": 1768,
+      "sha256": "cb458b0f5a6f5f246613495da8284503ddf8670ec6a33927d9ba956ff439ef74"
     },
     {
       "path": "assets/cleaner/250ml-20261123.webp",
