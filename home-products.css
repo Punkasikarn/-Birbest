@@ -18,6 +18,15 @@
 .cleaner-story-images{background:#fff}
 .cleaner-story-images img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0}
 .cleaner-story>.footnote{margin:16px 0 0;line-height:1.8}
+#shop-cleaner-gallery .cleaner-story{grid-column:1;grid-row:2;max-width:none;margin:0}
+@media(min-width:901px){
+  #shop-cleaner-gallery .product-detail-media{grid-column:1;grid-row:1}
+  #shop-cleaner-gallery .product-detail-info{grid-column:2;grid-row:1/span 2;position:sticky;top:112px;max-height:calc(100dvh - 132px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:4px 8px 8px 4px}
+}
+@media(max-width:900px){
+  #shop-cleaner-gallery .product-detail-info{grid-column:1;grid-row:2}
+  #shop-cleaner-gallery .cleaner-story{grid-row:3}
+}
 .cleaner-description{margin:12px 0 16px;border-top:1px solid #dce5e1;border-bottom:1px solid #dce5e1}
 .cleaner-description>summary{min-height:48px;padding:12px 0;cursor:pointer;font-size:16px;font-weight:700;line-height:1.7}
 .cleaner-description>summary:focus-visible{outline:3px solid #277957;outline-offset:3px}
