@@ -140,6 +140,38 @@
         '<h3>ขนาดตามภาพสินค้า</h3><p>250 ml / 500 ml</p>',
         '<p>ตรวจสอบขนาด ราคา และสินค้าคงเหลือล่าสุดบน Shopee ก่อนสั่งซื้อ</p><p>อ่านวิธีใช้และคำเตือนบนฉลากก่อนใช้งาน ผลิตภัณฑ์สำหรับพื้นที่และอุปกรณ์ ไม่ใช่สำหรับฉีดบนตัวนก</p><details><summary>เอกสารอ้างอิงจากผู้ผลิต</summary><p>รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC &gt;50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที</p><a class="route-link" href="assets/cleaner/mic-reference-20261123.jpg" target="_blank" rel="noopener noreferrer">เปิดรายงานอ้างอิง MIC ↗</a></details>');
       bindDetail(cleanerSection, collection);
+      const description = document.createElement('section');
+      description.className = 'cleaner-copy';
+      description.setAttribute('aria-label', 'ข้อมูลสินค้าและวิธีใช้');
+      description.innerHTML = `<h2>BIRBEST BIRD HOME CLEANER</h2>
+        <p class="cleaner-copy-lead">สเปรย์ทำความสะอาดและฆ่าเชื้อ สำหรับพื้นที่และอุปกรณ์ของนก</p>
+        <h3>เหมาะสำหรับ</h3>
+        <ul class="cleaner-use-areas"><li>กรงนก</li><li>คอนนก</li><li>ถาดรองกรง</li><li>ถ้วยอาหารและถ้วยน้ำ</li><li>ของเล่นนกที่สามารถล้างได้</li><li>พื้นผิวและอุปกรณ์บริเวณที่นกใช้งานเป็นประจำ</li></ul>
+        <h3>จุดเด่น</h3>
+        <h4>พร้อมใช้ ไม่ต้องผสม ไม่ต้องตวง</h4>
+        <p>เปิดขวดแล้วใช้งานได้ทันที ไม่ต้องคำนวณอัตราส่วนหรือเตรียมน้ำยาก่อนใช้</p>
+        <h4>ประสิทธิภาพการฆ่าเชื้อที่ระยะเวลาสัมผัส 10 นาที</h4>
+        <p>มีผลทดสอบแบบ One Step Cleaner Disinfectant ตาม AOAC Official Methods โดยผลิตภัณฑ์ที่ทดสอบให้ผล 0/60 growth หลังสัมผัส 10 นาที ต่อจุลินทรีย์ที่ทดสอบ ได้แก่</p>
+        <ul><li><i>Staphylococcus aureus</i></li><li><i>Salmonella choleraesuis</i></li><li><i>Pseudomonas aeruginosa</i></li><li><i>Trichophyton mentagrophytes</i></li></ul>
+        <p>ผลการทดสอบดำเนินการกับผลิตภัณฑ์ Steriglobe ซึ่งเป็นสูตรและกระบวนการผลิตเดียวกับ BIRBEST BIRD HOME CLEANER จากผู้ผลิตรายเดียวกัน</p>
+        <h4>Hypochlorous Acid Formula</h4>
+        <p>สารสำคัญ Hypochlorous acid (HOCl) 0.020% w/w</p>
+        <h4>เหมาะกับการดูแลพื้นที่ของนกโดยเฉพาะ</h4>
+        <p>ใช้ได้กับกรง คอน ถ้วย และของเล่นที่สามารถล้างทำความสะอาดได้</p>
+        <h4>ของเหลวใส กลิ่นคลอรีนอ่อนมาก</h4>
+        <h3>วิธีใช้</h3>
+        <ol class="cleaner-steps"><li><h4>ทำความสะอาด</h4><p>กำจัดมูล เศษอาหาร และคราบสกปรกออกจากพื้นผิวก่อน</p></li><li><h4>พ่นสเปรย์</h4><p>ฉีด BIRBEST BIRD HOME CLEANER ให้ทั่วบริเวณจนพื้นผิวเปียก</p></li><li><h4>รอ 10 นาที</h4><p>เมื่อต้องการฆ่าเชื้อ ให้ทิ้งไว้อย่างน้อย 10 นาที</p><p>จากนั้นเช็ดหรือล้างตามประเภทของอุปกรณ์ และปล่อยให้แห้งก่อนนำกลับมาใช้งาน</p></li></ol>
+        <h3>สำหรับถ้วยอาหารและถ้วยน้ำ</h3>
+        <p>หลังทิ้งผลิตภัณฑ์ไว้ตามระยะเวลาที่กำหนด ให้ล้างด้วยน้ำสะอาดให้ทั่วถึงและปล่อยให้แห้งก่อนใส่อาหารหรือน้ำ</p>
+        <h3>ข้อควรระวัง</h3>
+        <ul><li>ไม่ใช้สำหรับฉีดพ่นลงบนหน้านกโดยตรง</li><li>ห้ามผสมกับกรด แอมโมเนีย หรือน้ำยาชนิดอื่น</li></ul>
+        <h3>ขนาดสินค้า</h3><p>เลือกขนาดได้ตามตัวเลือกสินค้า</p><ul><li>250 ml</li><li>500 ml</li></ul>
+        <h3>สารสำคัญ</h3><p>Hypochlorous acid 0.020% w/w</p>
+        <h3>เหมาะสำหรับคนเลี้ยงนกที่ต้องการการดูแลพื้นที่แบบง่ายขึ้น</h3>
+        <p>ไม่ต้องผสม ไม่ต้องตวง ไม่ต้องจำอัตราส่วน</p>
+        <p>แค่ ทำความสะอาด → พ่นสเปรย์ → รอ 10 นาที</p>
+        <p class="cleaner-copy-signoff">BIRBEST — ดูแลพื้นที่ที่นกของคุณสัมผัสทุกวัน</p>`;
+      cleanerSection.querySelector('.product-return').before(description);
       if (cleaner.details?.length) {
         const story = document.createElement('section');
         story.className = 'cleaner-story';
