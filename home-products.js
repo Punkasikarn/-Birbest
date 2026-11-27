@@ -41,7 +41,7 @@
       <p class="product-image-count" data-image-count aria-live="polite">1 / ${collection.length}</p></div>
       <div class="product-detail-info"><h2>${title}</h2><p>${description}</p>${options}
       <div class="product-detail-actions">${purchaseLinks}<a class="route-link" href="#/contact">สอบถามสินค้า</a></div>
-      <p class="footnote">ราคา ค่าจัดส่ง และโปรโมชันเป็นไปตามแต่ละช่องทาง</p><div class="product-detail-notes">${notes}</div></div></div><a class="product-return" href="#/shop">← กลับหน้าร้าน</a>`;
+      ${slug === 'bird-home-cleaner' ? '' : '<p class="footnote">ราคา ค่าจัดส่ง และโปรโมชันเป็นไปตามแต่ละช่องทาง</p>'}<div class="product-detail-notes">${notes}</div></div></div><a class="product-return" href="#/shop">← กลับหน้าร้าน</a>`;
   }
   function bindDetail(section, collection) {
     let selected = 0;
@@ -138,7 +138,7 @@
       const collection = cleaner.shots.map(shot=>[shot.file, shot.caption, cleaner.title, shot.width, shot.height]);
       cleanerSection.innerHTML = detailMarkup(collection, cleaner.title, cleaner.description,
         '<h3>ขนาดตามภาพสินค้า</h3><p>250 ml / 500 ml</p>',
-        '<p>ตรวจสอบขนาด ราคา และสินค้าคงเหลือล่าสุดบน Shopee ก่อนสั่งซื้อ</p><p>อ่านวิธีใช้และคำเตือนบนฉลากก่อนใช้งาน ผลิตภัณฑ์สำหรับพื้นที่และอุปกรณ์ ไม่ใช่สำหรับฉีดบนตัวนก</p><details><summary>เอกสารอ้างอิงจากผู้ผลิต</summary><p>รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC &gt;50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที</p><a class="route-link" href="assets/cleaner/mic-reference-20261123.jpg" target="_blank" rel="noopener noreferrer">เปิดรายงานอ้างอิง MIC ↗</a></details>');
+        '<details><summary>เอกสารอ้างอิงจากผู้ผลิต</summary><p>รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC &gt;50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที</p><a class="route-link" href="assets/cleaner/mic-reference-20261123.jpg" target="_blank" rel="noopener noreferrer">เปิดรายงานอ้างอิง MIC ↗</a></details>');
       bindDetail(cleanerSection, collection);
       const description = document.createElement('section');
       description.className = 'cleaner-copy';
