@@ -140,6 +140,13 @@
         '<h3>ขนาดตามภาพสินค้า</h3><p>250 ml / 500 ml</p>',
         '<p>ตรวจสอบขนาด ราคา และสินค้าคงเหลือล่าสุดบน Shopee ก่อนสั่งซื้อ</p><p>อ่านวิธีใช้และคำเตือนบนฉลากก่อนใช้งาน ผลิตภัณฑ์สำหรับพื้นที่และอุปกรณ์ ไม่ใช่สำหรับฉีดบนตัวนก</p><details><summary>เอกสารอ้างอิงจากผู้ผลิต</summary><p>รายงาน MIC ของ SteriGlobe (PET) ลงวันที่ 21 กันยายน 2563 ระบุ MIC &gt;50 ppm สำหรับเชื้อที่ทดสอบ เป็นคนละการทดสอบกับข้อมูล AOAC ในภาพโฆษณา ไม่ใช่ใบรับรอง Birbest ล็อตปัจจุบันหรือหลักฐานยืนยันเวลาฆ่าเชื้อ 10 นาที</p><a class="route-link" href="assets/cleaner/mic-reference-20261123.jpg" target="_blank" rel="noopener noreferrer">เปิดรายงานอ้างอิง MIC ↗</a></details>');
       bindDetail(cleanerSection, collection);
+      if (cleaner.details?.length) {
+        const story = document.createElement('section');
+        story.className = 'cleaner-story';
+        story.setAttribute('aria-label', 'รายละเอียดสินค้า Bird Home Cleaner');
+        story.innerHTML = '<h2>รายละเอียดสินค้า</h2><div class="cleaner-story-images">'+cleaner.details.map(shot=>`<img src="assets/${shot.file}" alt="${shot.caption}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async">`).join('')+'</div><p class="footnote">ภาพ LAB REPORT ลำดับ 05 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 04 หรือใบรับรอง Birbest ล็อตปัจจุบัน</p>';
+        cleanerSection.querySelector('.product-return').before(story);
+      }
     }
     const pouchSection = document.querySelector('#shop-pouch-gallery');
     const pouch = pouchSection && (window.BirbestPouchProducts || []).find(p=>p.slug===pouchSection.dataset.product);

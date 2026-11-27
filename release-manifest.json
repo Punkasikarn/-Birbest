@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-24T17:00:34.377Z",
+  "createdAt": "2026-11-27T18:52:24.584Z",
   "testsPassed": 58,
-  "sourceBytes": 511014454,
-  "publicBytes": 129947881,
+  "sourceBytes": 512510125,
+  "publicBytes": 131443552,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -172,18 +172,18 @@
     },
     {
       "path": "home-products.css",
-      "bytes": 11092,
-      "sha256": "76231f5955abaad57a698ba220132cf7205ea961e33fc560d695e76762bcad4d"
+      "bytes": 11418,
+      "sha256": "7c78d8ff0e00ea5ad0174f7a2c9db0fd928f13e46a942c42aa65f055b74f5deb"
     },
     {
       "path": "home-products.js",
-      "bytes": 25653,
-      "sha256": "73bedacd3f831eb851beb30ed89abc77e56031f2da66ac044e0be84bb8bad2a6"
+      "bytes": 26568,
+      "sha256": "ec15fd2c61e9dbfab2040bb54116501365e0e160505ec1f924832fdf165b7f50"
     },
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "feb2f9f83a11edea5f2f59c01ab704ad381cbb5b613ac04262cd16cabac4e5c0"
+      "sha256": "8593e253f674608527c67df06eafe7cbfe8e66f9bd077ae069733d9c887834b2"
     },
     {
       "path": "keychain-data.js",
@@ -192,8 +192,8 @@
     },
     {
       "path": "language-commerce.js",
-      "bytes": 33252,
-      "sha256": "ef319f17864f5f19761922a72dd1a777fe419d0735aabf08791d878bffba0168"
+      "bytes": 34635,
+      "sha256": "2e36d11dcc4aaa9472fbc505fd42f5a16d42922e64e77202062adf112a77a431"
     },
     {
       "path": "language-interface.js",
@@ -3057,8 +3057,8 @@
     },
     {
       "path": "cleaner-data.js",
-      "bytes": 1768,
-      "sha256": "cb458b0f5a6f5f246613495da8284503ddf8670ec6a33927d9ba956ff439ef74"
+      "bytes": 2833,
+      "sha256": "f3eacff4950025e46c25492c7194a8e01811154f75d62df56f303ca7cb38b35e"
     },
     {
       "path": "assets/cleaner/250ml-20261123.webp",
@@ -3094,6 +3094,41 @@
       "path": "assets/cleaner/surfaces-20261123.webp",
       "bytes": 245296,
       "sha256": "75bb25c58b6dffa72b55206caeba3d51c0bb0aabb1af826dc1f6e3674d4c3d57"
+    },
+    {
+      "path": "assets/cleaner/detail-01-20261128.webp",
+      "bytes": 195260,
+      "sha256": "0588b767b039134305925a13889d23995f872f82cdd0de92873646e44276938f"
+    },
+    {
+      "path": "assets/cleaner/detail-02-20261128.webp",
+      "bytes": 209436,
+      "sha256": "36cd4981edbdc51cbc0a3a5098805d9a4f717f98385cafe49336f15cbe41d7a6"
+    },
+    {
+      "path": "assets/cleaner/detail-03-20261128.webp",
+      "bytes": 254394,
+      "sha256": "1555103356b17ca565659acd6771e9d7d7bb3abc2c0fda99b2e7e42a50241cf9"
+    },
+    {
+      "path": "assets/cleaner/detail-04-20261128.webp",
+      "bytes": 193400,
+      "sha256": "fccd0d7dff29116532ce9aa475779328a9e39c8a93bb9665a5d4c73589f2b4b2"
+    },
+    {
+      "path": "assets/cleaner/detail-05-20261128.webp",
+      "bytes": 97408,
+      "sha256": "5e8d2c89c5fb5547bf726ef42097b15bdc5810543b4f4f6ec4bd81a185107b30"
+    },
+    {
+      "path": "assets/cleaner/detail-06-20261128.webp",
+      "bytes": 277434,
+      "sha256": "b7d772721184952867d5c92933a737ce49b54b43ed76f5fc2bf5912cfc1ace30"
+    },
+    {
+      "path": "assets/cleaner/detail-07-20261128.webp",
+      "bytes": 264650,
+      "sha256": "7e852c313af62ab5ba4932fb826cfb7a81ce0eaa5ee1712c8b5ba4496993b8d8"
     }
   ]
 }

@@ -13,6 +13,11 @@
 .product-main-photo{display:block;width:100%;aspect-ratio:1;padding:0;border-radius:8px;background:#f5f8f6;overflow:hidden;cursor:zoom-in}
 .product-main-photo img{display:block;width:100%;height:100%;object-fit:contain}
 #shop-cleaner-gallery .product-main-photo{aspect-ratio:3/4}
+.cleaner-story{width:100%;max-width:800px;margin:56px auto 32px}
+.cleaner-story>h2{margin:0 0 24px;font-size:24px;line-height:1.5}
+.cleaner-story-images{background:#fff}
+.cleaner-story-images img{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0}
+.cleaner-story>.footnote{margin:16px 0 0;line-height:1.8}
 .product-thumbnails{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:14px}
 .product-thumbnails button{aspect-ratio:1;min-width:0;padding:3px;border:2px solid transparent;border-radius:6px;background:#fff;overflow:hidden}
 .product-thumbnails button[aria-pressed="true"]{border-color:#34765c;background:#edf6ef}

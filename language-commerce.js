@@ -108,6 +108,15 @@
     });
   }
   Object.assign(copy, {
+    'รายละเอียดสินค้า':'Product details',
+    'รายละเอียดสินค้า Bird Home Cleaner':'Bird Home Cleaner product details',
+    '01 · สินค้า Birbest':'01 · Birbest products',
+    '03 · พื้นที่และอุปกรณ์ของนก':'03 · Bird spaces and equipment',
+    '04 · ข้อมูลผลทดสอบตามภาพโฆษณา':'04 · Test information shown in the promotional artwork',
+    '05 · เอกสารอ้างอิง MIC ของ SteriGlobe (PET) ปี 2563':'05 · SteriGlobe (PET) MIC reference report from 2020',
+    '06 · ขั้นตอนการใช้งานตามภาพสินค้า':'06 · Directions shown in the product artwork',
+    '07 · ระบบดูแลบ้านนกตามภาพสินค้า':'07 · Bird-home care routine shown in the product artwork',
+    'ภาพ LAB REPORT ลำดับ 05 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 04 หรือใบรับรอง Birbest ล็อตปัจจุบัน':'LAB REPORT image 05 is the 2020 SteriGlobe (PET) MIC report, not the AOAC report referenced in image 04 or certification of the current Birbest batch.',
     'ทำความสะอาด':'Cleaning',
     'เอกสารอ้างอิง MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่ผล AOAC ในภาพ 03':'SteriGlobe (PET) MIC reference report from 2020, not the AOAC results in image 03',
     'สเปรย์ทำความสะอาดพื้นที่และอุปกรณ์ของนก':'Cleaning spray for bird spaces and equipment',
