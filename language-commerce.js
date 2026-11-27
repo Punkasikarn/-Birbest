@@ -108,6 +108,7 @@
     });
   }
   Object.assign(copy, {
+    'ดู Bird Home Cleaner':'View Bird Home Cleaner',
     'ข้อมูลสินค้าและวิธีใช้':'Product information and directions',
     'สเปรย์ทำความสะอาดและฆ่าเชื้อ สำหรับพื้นที่และอุปกรณ์ของนก':'Cleaning and disinfecting spray for bird spaces and equipment',
     'เหมาะสำหรับ':'Suitable for',

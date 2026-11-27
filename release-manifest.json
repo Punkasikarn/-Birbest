@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-27T19:53:14.517Z",
+  "createdAt": "2026-11-27T21:00:33.508Z",
   "testsPassed": 58,
-  "sourceBytes": 512764059,
-  "publicBytes": 131697486,
+  "sourceBytes": 513058205,
+  "publicBytes": 131991632,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -37,8 +37,8 @@
   "files": [
     {
       "path": "banner-carousel.js",
-      "bytes": 5185,
-      "sha256": "cdbc02c748bc5ecec53b5695a93641994cc1d302e14b70c2b6b3527014f43a7d"
+      "bytes": 5449,
+      "sha256": "bea4d9a3335c6f7c54daec27a2aa3cdff8dbd93ff245e9dce5e0b8724a2b5c82"
     },
     {
       "path": "bird-match-scoring.js",
@@ -72,8 +72,8 @@
     },
     {
       "path": "crochet-catalog.js",
-      "bytes": 10606,
-      "sha256": "cc5fcb9e91ce2c21ed130811c2e2bb02518dcf5337543c8cf870379e1dee60ef"
+      "bytes": 10760,
+      "sha256": "4c304c1a2e27ad8edbb86f6a23ed8fbc766295bb4c3b2fa2a5425748da30e431"
     },
     {
       "path": "crochet-data.js",
@@ -183,7 +183,7 @@
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "ddef250b7d82198b9a59b804d35166ccb713692ca47d43aed00e1cbb8db003cd"
+      "sha256": "704c5d5dfd611ebbe4b890b5df913d2ac85c4c8103aec4cc461baabcd9765030"
     },
     {
       "path": "keychain-data.js",
@@ -192,8 +192,8 @@
     },
     {
       "path": "language-commerce.js",
-      "bytes": 40883,
-      "sha256": "8ff9c3a795b296eddcb19d19e62ad6a5d4f4159d53474811273ba7413bbafb39"
+      "bytes": 40941,
+      "sha256": "0ac9b9e4cac31298d3485337e94ab1f023aade9e86b8d808734982dd3588c4ba"
     },
     {
       "path": "language-interface.js",
@@ -3134,6 +3134,11 @@
       "path": "assets/cleaner/card-square-20261128.webp",
       "bytes": 240720,
       "sha256": "9e253fabbaf1a6e037d49b1148b9147e8e67bd7b640f58cfa3b1d83f650cba07"
+    },
+    {
+      "path": "assets/shop-bird-home-cleaner-banner-20261128.webp",
+      "bytes": 293670,
+      "sha256": "0e7d052682608710664dd06515aeac31a92f25166dd0224b47687f6d39a801fc"
     }
   ]
 }

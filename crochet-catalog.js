@@ -48,7 +48,8 @@
     host.innerHTML = `<div class="shop-tools"><label>ค้นหาสินค้า<input type="search" data-shop-query placeholder="ชื่อสินค้า / สายพันธุ์" autocomplete="off"></label><label>หมวดสินค้า<select data-shop-group><option value="">สินค้าทั้งหมด</option>Daily Pack</option>${groups.map(g=>`<option value="${escape(g)}">${escape(g === 'Other Birds' ? 'นกชนิดอื่น ๆ' : g)}</option>`).join('')}</select></label></div><p class="shop-count" role="status" aria-live="polite"></p><div class="crochet-grid"></div><div class="shop-empty" hidden><p>ยังไม่พบสินค้าที่ตรงกัน</p><button type="button" class="pill" data-shop-reset>ดูสินค้าทั้งหมด</button></div>`;
     const picks = [
       ['WINTER EDIT','รับลมหนาว',['cockatiel-hat','chirp-snug-hut'],['ดูหมวก','ดูเต็นท์นก'],'shop-fluffy-hat-banner-20261115.webp'],
-      ['BIRBEST PICKS','Chirp Snug Hut สำหรับนก',['chirp-snug-hut'],['ดูเต็นท์นก Chirp Snug Hut'],'shop-chirp-snug-hut-banner-20261115.webp']
+      ['BIRBEST PICKS','Chirp Snug Hut สำหรับนก',['chirp-snug-hut'],['ดูเต็นท์นก Chirp Snug Hut'],'shop-chirp-snug-hut-banner-20261115.webp'],
+      ['BIRD CARE','Bird Home Cleaner',['bird-home-cleaner'],['ดู Bird Home Cleaner'],'shop-bird-home-cleaner-banner-20261128.webp']
     ];
     const rail = document.createElement('section');
     rail.className = 'season-edit';
@@ -56,7 +57,7 @@
       const product = items.find(p=>p.slug===slug);
       if (!product) return '';
       return '<a href="#/shop/'+slug+'"><img src="assets/'+escape(product.shots[product.coverIndex ?? 0].file)+'" alt=""><span>'+names[i]+' →</span></a>';
-    }).join('')+'</div></article>').join('')+'</div><nav aria-label="เลือกแบนเนอร์"><button aria-label="ก่อนหน้า">←</button><output>1 / 2</output><button aria-label="ถัดไป">→</button></nav>';
+    }).join('')+'</div></article>').join('')+'</div><nav aria-label="เลือกแบนเนอร์"><button aria-label="ก่อนหน้า">←</button><output>1 / '+picks.length+'</output><button aria-label="ถัดไป">→</button></nav>';
     host.before(rail);
     window.BirbestBannerCarousel?.(rail);
     const query = host.querySelector('[data-shop-query]');

@@ -105,7 +105,7 @@
   if(home){
     const rail=document.createElement('section');
     rail.className='home-product-banner';
-    rail.innerHTML='<div class="season-track"><article class="season-artwork">'+home.outerHTML.replace('class="home-product-banner"','')+'</article><article class="season-artwork"><a href="#/shop/chirp-snug-hut" aria-label="ดูเต็นท์นก Chirp Snug Hut"><img src="assets/shop-chirp-snug-hut-banner-20261115.webp" alt="Chirp Snug Hut สำหรับนก" width="1536" height="1024" loading="lazy"></a></article></div>';
+    rail.innerHTML='<div class="season-track"><article class="season-artwork">'+home.outerHTML.replace('class="home-product-banner"','')+'</article><article class="season-artwork"><a href="#/shop/chirp-snug-hut" aria-label="ดูเต็นท์นก Chirp Snug Hut"><img src="assets/shop-chirp-snug-hut-banner-20261115.webp" alt="Chirp Snug Hut สำหรับนก" width="1536" height="1024" loading="lazy"></a></article><article class="season-artwork"><a href="#/shop/bird-home-cleaner" aria-label="ดู Bird Home Cleaner"><img src="assets/shop-bird-home-cleaner-banner-20261128.webp" alt="Bird Home Cleaner" width="1536" height="1024" loading="lazy" decoding="async"></a></article></div>';
     home.replaceWith(rail);mount(rail);
   }
   document.querySelectorAll('.season-edit').forEach(mount);
