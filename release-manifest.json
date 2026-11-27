@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-27T19:36:15.928Z",
+  "createdAt": "2026-11-27T19:53:14.517Z",
   "testsPassed": 58,
-  "sourceBytes": 512523242,
-  "publicBytes": 131456669,
+  "sourceBytes": 512764059,
+  "publicBytes": 131697486,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -72,8 +72,8 @@
     },
     {
       "path": "crochet-catalog.js",
-      "bytes": 10591,
-      "sha256": "aae3952ca0aa205a6ee2e01a6cc9ff4754f0b5445df5e75713296e4d19bb1911"
+      "bytes": 10606,
+      "sha256": "cc5fcb9e91ce2c21ed130811c2e2bb02518dcf5337543c8cf870379e1dee60ef"
     },
     {
       "path": "crochet-data.js",
@@ -183,7 +183,7 @@
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "adca0bb6579226d3d5b633916e7f22b3a965428be4d21dab35ee35a46b476231"
+      "sha256": "ddef250b7d82198b9a59b804d35166ccb713692ca47d43aed00e1cbb8db003cd"
     },
     {
       "path": "keychain-data.js",
@@ -3057,8 +3057,8 @@
     },
     {
       "path": "cleaner-data.js",
-      "bytes": 2833,
-      "sha256": "f3eacff4950025e46c25492c7194a8e01811154f75d62df56f303ca7cb38b35e"
+      "bytes": 2915,
+      "sha256": "3dcab46f867b1e9d51c477433e44315ebfb647d4548bce9430fe1f0a7ffcdeb0"
     },
     {
       "path": "assets/cleaner/250ml-20261123.webp",
@@ -3129,6 +3129,11 @@
       "path": "assets/cleaner/detail-07-20261128.webp",
       "bytes": 264650,
       "sha256": "7e852c313af62ab5ba4932fb826cfb7a81ce0eaa5ee1712c8b5ba4496993b8d8"
+    },
+    {
+      "path": "assets/cleaner/card-square-20261128.webp",
+      "bytes": 240720,
+      "sha256": "9e253fabbaf1a6e037d49b1148b9147e8e67bd7b640f58cfa3b1d83f650cba07"
     }
   ]
 }

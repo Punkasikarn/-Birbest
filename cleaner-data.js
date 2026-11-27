@@ -4,6 +4,7 @@ window.BirbestCleanerProducts = [{
   title: 'Bird Home Cleaner',
   subtitle: 'สเปรย์ทำความสะอาดพื้นที่และอุปกรณ์ของนก',
   kind: 'cleaner',
+  cardImage: {file:'cleaner/card-square-20261128.webp', width:1254, height:1254},
   group: 'ทำความสะอาด',
   keywords: 'HOCl cleaner cleaning สเปรย์ น้ำยา กรง คอน ถ้วย ของเล่น 250 500',
   description: 'Birbest Bird Home Cleaner สำหรับดูแลความสะอาดกรง คอน ถ้วยอาหารและน้ำ และอุปกรณ์ของนก',

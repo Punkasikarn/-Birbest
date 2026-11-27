@@ -15,7 +15,7 @@
   const daily = {slug:'daily-pack',title:'Mixed Seed',group:'Daily Pack',price:19,shots:[{file:'daily-mixed-sachet.jpg',width:941,height:941}]};
   const items = [daily, ...cleaners, ...birdToys, ...hats, ...shirts, ...pouches, ...stickers, ...keychains, ...products];
   function card(p) {
-    const photo = p.shots[p.coverIndex ?? 0];
+    const photo = p.cardImage || p.shots[p.coverIndex ?? 0];
     const isFood = p.slug === 'daily-pack';
     if (p.kind === 'pouch') {
       return `<a class="shop-product" href="#/shop/${escape(p.slug)}"><div class="shop-product-art"><img src="assets/${escape(photo.file)}" alt="กระเป๋าโครเชต์ ${escape(p.keywords)}" width="${photo.width}" height="${photo.height}" loading="lazy" decoding="async"></div><div class="shop-product-label"><div><p>BIRBEST CROCHET POUCH</p><h2>${escape(p.title)}</h2><span>กระเป๋าโครเชต์ลายนก</span></div><span class="shop-product-arrow" aria-hidden="true">→</span></div></a>`;
