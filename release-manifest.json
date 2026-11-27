@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-27T19:05:15.816Z",
+  "createdAt": "2026-11-27T19:11:39.926Z",
   "testsPassed": 58,
-  "sourceBytes": 512522516,
-  "publicBytes": 131455943,
+  "sourceBytes": 512523086,
+  "publicBytes": 131456513,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -172,18 +172,18 @@
     },
     {
       "path": "home-products.css",
-      "bytes": 12193,
-      "sha256": "87445fca0310991ad4a3a93a3d7b8fee4fba7e6fe8da4656cd29cac0c06b50af"
+      "bytes": 12495,
+      "sha256": "be6a6fc38c2f51097f8303019106dd0857b6a6a2e60c2193f389f37d1dd0e869"
     },
     {
       "path": "home-products.js",
-      "bytes": 31936,
-      "sha256": "e89cfc401b9128890988be1aa20ac31cc9e46f1772c391f004dba8a3ce52d9d8"
+      "bytes": 32204,
+      "sha256": "46b96dafdea5575ac241cb02c88f12acfcbad789a5cc3d8522ab7ed9d83f726a"
     },
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "dc00391692b63fd4a674472b0a33b82c9d4a36e3a602b84bc1d9dc042eeeebbb"
+      "sha256": "7f180fcfcf413e08025a1cf30526151a9972eef89b5b2cd22a3978c4ad5f21ec"
     },
     {
       "path": "keychain-data.js",

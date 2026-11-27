@@ -171,12 +171,17 @@
         <p>ไม่ต้องผสม ไม่ต้องตวง ไม่ต้องจำอัตราส่วน</p>
         <p>แค่ ทำความสะอาด → พ่นสเปรย์ → รอ 10 นาที</p>
         <p class="cleaner-copy-signoff">BIRBEST — ดูแลพื้นที่ที่นกของคุณสัมผัสทุกวัน</p>`;
-      cleanerSection.querySelector('.product-return').before(description);
+      const disclosure = document.createElement('details');
+      disclosure.className = 'cleaner-description';
+      disclosure.innerHTML = '<summary>รายละเอียดสินค้า</summary>';
+      disclosure.append(description);
+      const notes = cleanerSection.querySelector('.product-detail-notes');
+      notes.insertBefore(disclosure, notes.querySelector('details'));
       if (cleaner.details?.length) {
         const story = document.createElement('section');
         story.className = 'cleaner-story';
         story.setAttribute('aria-label', 'รายละเอียดสินค้า Bird Home Cleaner');
-        story.innerHTML = '<h2>รายละเอียดสินค้า</h2><div class="cleaner-story-images">'+cleaner.details.map(shot=>`<img src="assets/${shot.file}" alt="${shot.caption}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async">`).join('')+'</div><p class="footnote">ภาพ LAB REPORT ลำดับ 05 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 04 หรือใบรับรอง Birbest ล็อตปัจจุบัน</p>';
+        story.innerHTML = '<div class="cleaner-story-images">'+cleaner.details.map(shot=>`<img src="assets/${shot.file}" alt="${shot.caption}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async">`).join('')+'</div><p class="footnote">ภาพ LAB REPORT ลำดับ 05 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 04 หรือใบรับรอง Birbest ล็อตปัจจุบัน</p>';
         cleanerSection.querySelector('.product-return').before(story);
       }
     }
