@@ -88,7 +88,7 @@
     if (!shop) {
       section.dataset.gallery = 'catalog';
       const products = [
-        ['daily-pack', 'daily-mixed-sachet.jpg', 'DAILY PACK', 'Mixed Seed', 'เมล็ดผสมแบ่งซองสำหรับค็อกคาเทล', 'เริ่มต้น 19 บาท', 941],
+        ['bird-home-cleaner', 'cleaner/card-square-20261128.webp', 'BIRD CARE', 'Bird Home Cleaner', 'สเปรย์ทำความสะอาดพื้นที่และอุปกรณ์ของนก', '', 1254],
         ['cockatiel-crochet', 'crochet-cockatiel-pink-leaves.jpg', 'LITTLE GOODS', 'Cockatiel Crochet', 'พวงกุญแจค็อกคาเทล', '299 บาท', 2048],
         ['sun-conure-crochet', 'crochet-sun-conure-orange-flowers.jpg', 'LITTLE GOODS', 'Sun Conure Crochet', 'พวงกุญแจซันคอนัว', '299 บาท', 2048]
       ];

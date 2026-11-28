@@ -1,8 +1,8 @@
 {
-  "createdAt": "2026-11-27T21:00:33.508Z",
+  "createdAt": "2026-11-28T16:38:03.162Z",
   "testsPassed": 58,
-  "sourceBytes": 513058205,
-  "publicBytes": 131991632,
+  "sourceBytes": 513057716,
+  "publicBytes": 131991143,
   "optimized": 513,
   "excluded": [
     "assets/quiz-journey/intro.png",
@@ -37,8 +37,8 @@
   "files": [
     {
       "path": "banner-carousel.js",
-      "bytes": 5449,
-      "sha256": "bea4d9a3335c6f7c54daec27a2aa3cdff8dbd93ff245e9dce5e0b8724a2b5c82"
+      "bytes": 5508,
+      "sha256": "719a398548e9f287c7dd5db31cc52294f042bdc1a53b83aef2ea90c45dc5b170"
     },
     {
       "path": "bird-match-scoring.js",
@@ -72,8 +72,8 @@
     },
     {
       "path": "crochet-catalog.js",
-      "bytes": 10760,
-      "sha256": "4c304c1a2e27ad8edbb86f6a23ed8fbc766295bb4c3b2fa2a5425748da30e431"
+      "bytes": 10840,
+      "sha256": "003c223cc0fb8b23d53a3b0955a9b29ba9e31c648c25e9afaf79e59101c7c9fd"
     },
     {
       "path": "crochet-data.js",
@@ -92,8 +92,8 @@
     },
     {
       "path": "flow.js",
-      "bytes": 119425,
-      "sha256": "45d9901c535604ce318a78c94acbeb867d614c0412c0cead27de832897fd1768"
+      "bytes": 118146,
+      "sha256": "f146d25ff117fe5ae061a44e180ee93a46e0bca66fb402e287a58a1e1009cc6e"
     },
     {
       "path": "footer-social.css",
@@ -122,8 +122,8 @@
     },
     {
       "path": "home-chapters.js",
-      "bytes": 9740,
-      "sha256": "a1cd81a11dc2c429b4b2b8812f78838fcf049ee7959ec356951f4be495031e3c"
+      "bytes": 9505,
+      "sha256": "4e90470c00833868a69362933e58298095af90317566d26d949b95a5f07fc695"
     },
     {
       "path": "home-cloud-reveal.css",
@@ -177,13 +177,13 @@
     },
     {
       "path": "home-products.js",
-      "bytes": 31800,
-      "sha256": "724c230a3e9ded5ef740ca59b3986f44d71096abfc806c057eef62b8480c7c50"
+      "bytes": 31815,
+      "sha256": "4186279ee8d43feb0ca1dbdaad6bf7ee461033558b5e95dcf83caa3179485083"
     },
     {
       "path": "index.html",
       "bytes": 16378,
-      "sha256": "704c5d5dfd611ebbe4b890b5df913d2ac85c4c8103aec4cc461baabcd9765030"
+      "sha256": "faabbccd5377ae6e07709e193316fd274591a1537c985b1da911364291a3de97"
     },
     {
       "path": "keychain-data.js",
@@ -192,8 +192,8 @@
     },
     {
       "path": "language-commerce.js",
-      "bytes": 40941,
-      "sha256": "0ac9b9e4cac31298d3485337e94ab1f023aade9e86b8d808734982dd3588c4ba"
+      "bytes": 41812,
+      "sha256": "ccbf4d3a2904cadd065bd03f6d4cefd1a836735abc399e81953be610114a99d5"
     },
     {
       "path": "language-interface.js",

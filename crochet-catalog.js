@@ -12,8 +12,9 @@
   const pouches = window.BirbestPouchProducts || [];
   const groups = [...new Set([...products, ...hats, ...stickers, ...keychains, ...shirts, ...birdToys, ...cleaners, ...pouches].map(p => p.group))];
   const thaiNames = {'Cockatiel':'ค็อกคาเทล','Conure':'คอนัวร์ ซันคอนัว กรีนชีค','African Grey':'แอฟริกันเกรย์','Alexandrine':'อเล็กซานดรีน','Budgie':'หงส์หยก','Caique':'ไคค์','Cockatoo':'กระตั้ว','Eclectus':'อิเล็คตัส','Forpus':'ฟอพัส','Lovebird':'เลิฟเบิร์ด','Macaw':'มาคอว์','Monk':'ม็องค์','Rainbow Lorikeet':'เรนโบว์ ลอริคีท','Ringneck':'ริงเน็ค','Other Birds':'นกชนิดอื่น'};
-  const daily = {slug:'daily-pack',title:'Mixed Seed',group:'Daily Pack',price:19,shots:[{file:'daily-mixed-sachet.jpg',width:941,height:941}]};
-  const items = [daily, ...cleaners, ...birdToys, ...hats, ...shirts, ...pouches, ...stickers, ...keychains, ...products];
+  // Founder stopped sales while developing a new formula, 2026-11-28; retain legacy data.
+  const daily = {slug:'daily-pack',available:false,title:'Mixed Seed',group:'Daily Pack',price:19,shots:[{file:'daily-mixed-sachet.jpg',width:941,height:941}]};
+  const items = [daily, ...cleaners, ...birdToys, ...hats, ...shirts, ...pouches, ...stickers, ...keychains, ...products].filter(p=>p.available!==false);
   function card(p) {
     const photo = p.cardImage || p.shots[p.coverIndex ?? 0];
     const isFood = p.slug === 'daily-pack';
@@ -45,15 +46,15 @@
     const host = document.querySelector('#route-view .shop-catalog');
     if (!host || host.dataset.expanded) return;
     host.dataset.expanded = 'true';
-    host.innerHTML = `<div class="shop-tools"><label>ค้นหาสินค้า<input type="search" data-shop-query placeholder="ชื่อสินค้า / สายพันธุ์" autocomplete="off"></label><label>หมวดสินค้า<select data-shop-group><option value="">สินค้าทั้งหมด</option>Daily Pack</option>${groups.map(g=>`<option value="${escape(g)}">${escape(g === 'Other Birds' ? 'นกชนิดอื่น ๆ' : g)}</option>`).join('')}</select></label></div><p class="shop-count" role="status" aria-live="polite"></p><div class="crochet-grid"></div><div class="shop-empty" hidden><p>ยังไม่พบสินค้าที่ตรงกัน</p><button type="button" class="pill" data-shop-reset>ดูสินค้าทั้งหมด</button></div>`;
+    host.innerHTML = `<div class="shop-tools"><label>ค้นหาสินค้า<input type="search" data-shop-query placeholder="ชื่อสินค้า / สายพันธุ์" autocomplete="off"></label><label>หมวดสินค้า<select data-shop-group><option value="">สินค้าทั้งหมด</option>${groups.map(g=>`<option value="${escape(g)}">${escape(g === 'Other Birds' ? 'นกชนิดอื่น ๆ' : g)}</option>`).join('')}</select></label></div><p class="shop-count" role="status" aria-live="polite"></p><div class="crochet-grid"></div><div class="shop-empty" hidden><p>ยังไม่พบสินค้าที่ตรงกัน</p><button type="button" class="pill" data-shop-reset>ดูสินค้าทั้งหมด</button></div>`;
     const picks = [
-      ['WINTER EDIT','รับลมหนาว',['cockatiel-hat','chirp-snug-hut'],['ดูหมวก','ดูเต็นท์นก'],'shop-fluffy-hat-banner-20261115.webp'],
-      ['BIRBEST PICKS','Chirp Snug Hut สำหรับนก',['chirp-snug-hut'],['ดูเต็นท์นก Chirp Snug Hut'],'shop-chirp-snug-hut-banner-20261115.webp'],
-      ['BIRD CARE','Bird Home Cleaner',['bird-home-cleaner'],['ดู Bird Home Cleaner'],'shop-bird-home-cleaner-banner-20261128.webp']
+      ['BIRD CARE','Bird Home Cleaner',['bird-home-cleaner'],['ดู Bird Home Cleaner'],'shop-bird-home-cleaner-banner-20261128.webp'],
+      ['WINTER EDIT','Chirpy Fluffy Hat หมวกค็อกคาเทล Birbest',['cockatiel-hat','chirp-snug-hut'],['ดูหมวก','ดูเต็นท์นก'],'shop-fluffy-hat-banner-20261115.webp'],
+      ['BIRBEST PICKS','Chirp Snug Hut สำหรับนก',['chirp-snug-hut'],['ดูเต็นท์นก Chirp Snug Hut'],'shop-chirp-snug-hut-banner-20261115.webp']
     ];
     const rail = document.createElement('section');
     rail.className = 'season-edit';
-    rail.innerHTML = '<div class="season-track">' + picks.map(([label,title,slugs,names],index) => picks[index][4] ? '<article class="season-artwork"><a href="#/shop/'+escape(slugs[0])+'" aria-label="'+escape(names[0])+'"><img src="assets/'+picks[index][4]+'" alt="'+escape(index===0?'Chirpy Fluffy Hat หมวกค็อกคาเทล Birbest':title)+'" width="1536" height="1024"></a></article>' : '<article><div class="season-heading"><small>'+label+'</small><h2>'+title+'</h2></div><div class="season-pair">'+slugs.map((slug,i)=>{
+    rail.innerHTML = '<div class="season-track">' + picks.map(([label,title,slugs,names],index) => picks[index][4] ? '<article class="season-artwork"><a href="#/shop/'+escape(slugs[0])+'" aria-label="'+escape(names[0])+'"><img src="assets/'+picks[index][4]+'" alt="'+escape(title)+'" width="1536" height="1024"></a></article>' : '<article><div class="season-heading"><small>'+label+'</small><h2>'+title+'</h2></div><div class="season-pair">'+slugs.map((slug,i)=>{
       const product = items.find(p=>p.slug===slug);
       if (!product) return '';
       return '<a href="#/shop/'+slug+'"><img src="assets/'+escape(product.shots[product.coverIndex ?? 0].file)+'" alt=""><span>'+names[i]+' →</span></a>';

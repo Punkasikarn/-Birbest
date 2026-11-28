@@ -108,6 +108,10 @@
     });
   }
   Object.assign(copy, {
+    'อยู่ระหว่างพัฒนาสูตรใหม่':'A new formula is in development',
+    'Daily Pack ยังไม่เปิดจำหน่ายในขณะนี้ เรากำลังพัฒนาสูตรใหม่':'Daily Pack is not currently for sale. We are developing a new formula.',
+    'Birbest Daily Pack อยู่ระหว่างพัฒนาสูตรใหม่ และยังไม่เปิดจำหน่ายในขณะนี้':'Birbest Daily Pack is being reformulated and is not currently for sale.',
+    'Bird Home Cleaner มีจำหน่ายบน Shopee · งานฝีมือและงานอาร์ตมีทั้ง Shopee และ Etsy':'Bird Home Cleaner is available on Shopee. Crafts and artwork are available on Shopee and Etsy.',
     'ดู Bird Home Cleaner':'View Bird Home Cleaner',
     'ข้อมูลสินค้าและวิธีใช้':'Product information and directions',
     'สเปรย์ทำความสะอาดและฆ่าเชื้อ สำหรับพื้นที่และอุปกรณ์ของนก':'Cleaning and disinfecting spray for bird spaces and equipment',
