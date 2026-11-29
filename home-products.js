@@ -181,7 +181,7 @@
         const story = document.createElement('section');
         story.className = 'cleaner-story';
         story.setAttribute('aria-label', 'รายละเอียดสินค้า Bird Home Cleaner');
-        story.innerHTML = '<div class="cleaner-story-images">'+cleaner.details.map(shot=>`<img src="assets/${shot.file}" alt="${shot.caption}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async">`).join('')+'</div><p class="footnote">ภาพ LAB REPORT ลำดับ 05 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 04 หรือใบรับรอง Birbest ล็อตปัจจุบัน</p>';
+        story.innerHTML = '<div class="cleaner-story-images">'+cleaner.details.map(shot=>`<img src="assets/${shot.file}" alt="${shot.caption}" width="${shot.width}" height="${shot.height}" loading="lazy" decoding="async">`).join('')+'</div><p class="footnote">ภาพ LAB REPORT ลำดับ 06 เป็นรายงาน MIC ของ SteriGlobe (PET) ปี 2563 ไม่ใช่รายงาน AOAC ในภาพ 05 หรือใบรับรอง Birbest ล็อตปัจจุบัน</p>';
         cleanerSection.querySelector('.product-detail-layout').append(story);
       }
     }
